@@ -215,9 +215,6 @@
 "minecraft:sweet_berries": [
 "biomes:taiga,old_growth_pine_taiga,old_growth_spruce_taiga,snowy_taiga"
 ],
-"minecraft:sweet_berry_bush": [
-"biomes:taiga,old_growth_pine_taiga,old_growth_spruce_taiga,snowy_taiga"
-],
 "minecraft:tall_grass": [
 "biomes:plains,sunflower_plains,meadow,cherry_grove,savanna,savanna_plateau,lush_caves"
 ],

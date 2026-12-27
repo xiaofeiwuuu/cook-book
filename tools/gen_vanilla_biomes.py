@@ -108,7 +108,6 @@ for f in ["dandelion", "poppy", "blue_orchid", "allium", "azure_bluet", "red_tul
           "sculk_sensor", "sculk_catalyst", "sculk_shrieker", "pointed_dripstone", "dripstone_block", "turtle_egg", "red_sand", "fern", "large_fern"]:
     put(f, f)
 put("grass", "grass", "tall_grass"); put("tall_grass", "tall_grass"); put("sweet_berries", "sweet_berry_bush"); put("glow_berries", "cave_vines"); put("cocoa_beans", "cocoa")
-put("sweet_berry_bush", "sweet_berry_bush")
 for tree in ["oak", "spruce", "birch", "jungle", "acacia", "dark_oak", "mangrove", "cherry"]:
     put(tree + "_leaves", tree + "_leaves")
     put(tree + "_log", tree + "_log")
