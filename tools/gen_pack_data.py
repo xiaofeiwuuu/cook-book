@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Builds assets/cookbook/cookbook_sources/pack.json for the modpack the book is used with, by reading the mods' own data:
+Builds src/pack/resources/assets/cookbook/cookbook_sources/pack.json (and cookbook_recipes/pack.json, cookbook_sources/vanilla_chests.json beside it) for the modpack the book is used with, by reading the mods' own data:
   * where the raw ingredients of food recipes come from (block, mob, chest and fishing loot tables), and
   * the Crock Pot dishes, which have no ingredient list, only conditions.
 Usage: gen_pack_data.py <version folder>      (the folder that holds mods/ and kubejs/)
@@ -9,7 +9,7 @@ It is a best guess from the files: scripts that change loot or recipes at run ti
 import glob, json, re, sys, os, zipfile, collections
 
 root = sys.argv[1]
-out_path = os.path.join(os.path.dirname(__file__), "..", "src/main/resources/assets/cookbook/cookbook_sources/pack.json")
+out_path = os.path.join(os.path.dirname(__file__), "..", "src/pack/resources/assets/cookbook/cookbook_sources/pack.json")
 FOOD_TYPES = {"farmersdelight:cooking", "kaleidoscope_cookery:pot", "kaleidoscope_cookery:stockpot", "dungeonsdelight:monster_cooking",
               "farm_and_charm:stove", "farm_and_charm:mincer", "brewinandchewin:fermenting", "brewinandchewin:keg_pouring",
               "ltc2:latiao_oven", "kaleidoscope_tavern:barrel", "immortalers_delight:enchantal_cooler", "create:mixing"}
@@ -472,7 +472,7 @@ table = {}
 # items that have been researched by hand or from their mod's own data are not repeated by the automatic ones
 HAND = set()
 for hand_file in ("mods_notes.json", "starcatcher.json"):
-    hp = os.path.join(os.path.dirname(__file__), "..", "src/main/resources/assets/cookbook/cookbook_sources", hand_file)
+    hp = os.path.join(os.path.dirname(__file__), "..", "src/pack/resources/assets/cookbook/cookbook_sources", hand_file)
     if os.path.exists(hp):
         HAND |= set(json.load(open(hp, encoding="utf-8")))
 for it in sorted(relevant):
@@ -621,7 +621,7 @@ for t, j, ns in recipes:
     for res, count in results_at(j, rpath):
         extra_recipes.append({"result": res, "count": count if isinstance(count, int) else 1, "station": station, "ingredients": slots})
 
-recipes_path = os.path.join(os.path.dirname(__file__), "..", "src/main/resources/assets/cookbook/cookbook_recipes/pack.json")
+recipes_path = os.path.join(os.path.dirname(__file__), "..", "src/pack/resources/assets/cookbook/cookbook_recipes/pack.json")
 os.makedirs(os.path.dirname(recipes_path), exist_ok=True)
 json.dump(extra_recipes, open(recipes_path, "w"), indent=0, ensure_ascii=False)
 print("extra recipes:", len(extra_recipes), dict(collections.Counter(e["station"] for e in extra_recipes)))
@@ -633,7 +633,7 @@ for it, ents in hand.items():
         tids = loot.get(it, {}).get("loot_chest", set())
         if tids:
             vanilla_chests[it] = [chest_entry(tids)]
-json.dump(vanilla_chests, open(os.path.join(os.path.dirname(__file__), "..", "src/main/resources/assets/cookbook/cookbook_sources/vanilla_chests.json"), "w"), indent=0, ensure_ascii=False)
+json.dump(vanilla_chests, open(os.path.join(os.path.dirname(__file__), "..", "src/pack/resources/assets/cookbook/cookbook_sources/vanilla_chests.json"), "w"), indent=0, ensure_ascii=False)
 print("vanilla chest items:", vanilla_chests)
 
 os.makedirs(os.path.dirname(out_path), exist_ok=True)

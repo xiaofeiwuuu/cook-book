@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Starcatcher's fish say, in their own data files, where they are caught: biome, dimension, fluid, height, time of day, weather and bait.
-This writes assets/cookbook/cookbook_sources/starcatcher.json from them: "catch:key=value;key=value" entries that the book turns into words."""
+This writes src/pack/resources/assets/cookbook/cookbook_sources/starcatcher.json from them: "catch:key=value;key=value" entries that the book turns into words."""
 import glob, json, os, sys, zipfile, collections
 
 root = sys.argv[1]
@@ -54,7 +54,7 @@ for n in sorted(z.namelist()):
             add("bait", list(r.get("baits", {}).keys()))
     if parts:
         entries[item] = ["catch:" + ";".join("%s=%s" % kv for kv in parts.items())]
-p = os.path.join(os.path.dirname(__file__), "..", "src/main/resources/assets/cookbook/cookbook_sources/starcatcher.json")
+p = os.path.join(os.path.dirname(__file__), "..", "src/pack/resources/assets/cookbook/cookbook_sources/starcatcher.json")
 json.dump(entries, open(p, "w"), indent=0, ensure_ascii=False, sort_keys=True)
 print(len(entries), "fish")
 print("biome tags used:", dict(tags_used))

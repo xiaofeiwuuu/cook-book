@@ -110,7 +110,9 @@
  "minecraft:chorus_fruit": [
   "end_islands"
  ],
- "minecraft:enchanted_golden_apple": [],
+ "minecraft:enchanted_golden_apple": [
+  "loot_chest"
+ ],
  "minecraft:suspicious_stew": [
   "craft_suspicious_stew"
  ],
