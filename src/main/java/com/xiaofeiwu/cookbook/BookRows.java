@@ -25,6 +25,12 @@ import static com.xiaofeiwu.cookbook.CookBookScreen.colorOf;
  */
 final class BookRows {
 
+    /** A line centred on {@code x}, without the shadow the game's own centred text has: on paper that reads as a double image. */
+    static void centred(GuiGraphics g, net.minecraft.client.gui.Font font, Component text, int x, int y, int color) {
+        g.drawString(font, text, x - font.width(text) / 2, y, color, false);
+    }
+
+
     private BookRows() {
     }
 
@@ -461,6 +467,160 @@ final class BookRows {
     }
 
     /** A button across the page. */
+    /**
+     * One thing in the cabinet. Whether it has been collected is not in here: the server says that, and the shelf asks
+     * each time it is drawn.
+     *
+     * @param line  what will be written on it under the title
+     * @param shows the food it will show under its glass, if it has a glass
+     * @param have  how far the player is towards the goal, of {@code need}
+     */
+    record Prize(RewardPlan.Reward reward, ItemStack icon, Component title, Component line, List<Item> shows, Component goal, boolean reached, int have, int need) {
+        boolean collected() {
+            return Prizes.collected().contains(reward.id());
+        }
+
+        boolean open() {
+            return reached && !collected();
+        }
+
+        void claim() {
+            Prizes.claim(reward.id(), title.getString(), line.getString(), shows.stream().map(Progress::id).toList());
+        }
+    }
+
+    /**
+     * Shelves of the cabinet: the prizes stand in lines on wooden boards. One that is earned and not yet collected
+     * glows and is collected with a click; one that is not earned is only a pale shape.
+     */
+    static final class ShelfRow implements Row {
+        private static final int BOARD = 0xFF8A5A2B, BOARD_TOP = 0xFFB98A4E, BOARD_EDGE = 0xFF5E3B1A;
+        private final List<Prize> prizes;
+        private final int cell, size;
+
+        ShelfRow(List<Prize> prizes) {
+            this.prizes = prizes;
+            this.size = 16;
+            this.cell = size + 6;
+        }
+
+        private int perLine(int width) {
+            return Math.max(1, (width - 4) / cell);
+        }
+
+        @Override
+        public int height(Font font, int width) {
+            int lines = (prizes.size() + perLine(width) - 1) / perLine(width);
+            return lines * (size + 10) + 2;
+        }
+
+        @Override
+        public void draw(CookBookScreen s, GuiGraphics g, int x, int y, int width, int mx, int my) {
+            int per = perLine(width), left = x + (width - per * cell) / 2;
+            boolean inView = my >= s.scrollTop() && my < s.scrollBottom();
+            for (int i = 0; i < prizes.size(); i++) {
+                int line = i / per, top = y + 2 + line * (size + 10);
+                if (i % per == 0) {
+                    // the board this line stands on, with the two brackets that hold it
+                    int by = top + size + 1;
+                    g.fill(x, by, x + width, by + 3, BOARD);
+                    g.fill(x, by, x + width, by + 1, BOARD_TOP);
+                    g.fill(x, by + 3, x + width, by + 4, BOARD_EDGE);
+                    g.fill(x + 6, by + 4, x + 8, by + 6, BOARD_EDGE);
+                    g.fill(x + width - 8, by + 4, x + width - 6, by + 6, BOARD_EDGE);
+                }
+                Prize prize = prizes.get(i);
+                int px = left + (i % per) * cell + 3;
+                boolean over = inView && mx >= px - 3 && mx < px + size + 3 && my >= top - 1 && my < top + size + 1;
+                boolean collected = prize.collected(), open = prize.reached() && !collected;
+                if (open) {
+                    // a slow glow: this one is waiting to be taken
+                    int alpha = (int) (110 + 70 * Math.sin(Util.getMillis() / 260.0));
+                    g.fill(px - 2, top - 1, px + size + 2, top + size + 1, alpha << 24 | 0xF2C53A);
+                    g.fill(px - 1, top, px + size + 1, top + size, 0xFFF8EFC8);
+                } else if (over) {
+                    g.fill(px - 2, top - 1, px + size + 2, top + size + 1, 0x40B9A57A);
+                }
+                g.renderFakeItem(prize.icon(), px, top);
+                if (prize.reward().kind() == RewardPlan.Kind.CLOCHE && !prize.shows().isEmpty() && prize.reached()) {
+                    // the food that will stand under the glass, small, where the glass is
+                    g.pose().pushPose();
+                    g.pose().translate(px + 4.5F, top + 2.5F, 120);
+                    g.pose().scale(0.45F, 0.45F, 1);
+                    g.renderFakeItem(new ItemStack(prize.shows().get(0)), 0, 0);
+                    g.pose().popPose();
+                }
+                g.pose().pushPose();
+                g.pose().translate(0, 0, 300);      // above the item, which is drawn well in front of the page
+                if (!prize.reached()) {
+                    g.fill(px - 1, top, px + size + 1, top + size + 1, 0xC8EFE3C2);
+                    // how far along, as a thin line under the shape
+                    int bar = prize.need() <= 0 ? 0 : Math.min(size, size * prize.have() / prize.need());
+                    g.fill(px, top + size - 1, px + size, top + size, 0xFFD9CBA3);
+                    g.fill(px, top + size - 1, px + bar, top + size, 0xFF9A8A62);
+                } else if (collected) {
+                    g.drawString(s.font(), "\u2714", px + size - 5, top - 1, GREEN, false);
+                } else {
+                    g.drawString(s.font(), Component.literal("!").withStyle(ChatFormatting.BOLD), px + size - 3, top - 2, 0xFFC0392B, false);
+                }
+                g.pose().popPose();
+                if (over) {
+                    List<Component> lines = new java.util.ArrayList<>();
+                    lines.add(prize.title().copy().withStyle(prize.reached() ? ChatFormatting.GOLD : ChatFormatting.WHITE));
+                    if (prize.reward().kind() != RewardPlan.Kind.BANNER) {
+                        lines.add(prize.icon().getItem().getDescription().copy().withStyle(ChatFormatting.GRAY));
+                    }
+                    lines.add(prize.goal().copy().withStyle(ChatFormatting.GRAY));
+                    if (prize.reached() && !prize.line().getString().isEmpty()) {
+                        lines.add(prize.line().copy().withStyle(ChatFormatting.AQUA));
+                    }
+                    if (prize.reward().kind() == RewardPlan.Kind.BANNER) {
+                        lines.add(Component.translatable("gui.cookbook.prize_with_pattern").withStyle(ChatFormatting.DARK_GRAY));
+                    }
+                    lines.add(open ? Component.translatable("gui.cookbook.prize_claim").withStyle(ChatFormatting.YELLOW)
+                            : collected ? Component.translatable("gui.cookbook.prize_claimed").withStyle(ChatFormatting.GREEN)
+                            : Component.translatable("gui.cookbook.prize_locked", prize.have(), prize.need()).withStyle(ChatFormatting.RED));
+                    s.lines(lines);
+                }
+                if (open) {
+                    s.action(px - 3, top - 1, size + 6, size + 2, prize::claim);
+                }
+            }
+        }
+    }
+
+    /** The line at the head of the cabinet: a button that collects everything that is waiting, or a word on what the cabinet is for. */
+    static final class ClaimAllRow implements Row {
+        private final List<Prize> prizes;
+
+        ClaimAllRow(List<Prize> prizes) {
+            this.prizes = prizes;
+        }
+
+        @Override
+        public int height(Font font, int width) {
+            return Math.max(18, font.split(Component.translatable("gui.cookbook.cabinet_hint"), width).size() * 9 + 4);
+        }
+
+        @Override
+        public void draw(CookBookScreen s, GuiGraphics g, int x, int y, int width, int mx, int my) {
+            int open = (int) prizes.stream().filter(Prize::open).count();
+            if (open == 0) {
+                int line = y + 1;
+                for (FormattedCharSequence part : s.font().split(Component.translatable("gui.cookbook.cabinet_hint"), width)) {
+                    g.drawString(s.font(), part, x, line, SOFT, false);
+                    line += 9;
+                }
+                return;
+            }
+            boolean over = mx >= x && mx < x + width && my >= y && my < y + 13 && my >= s.scrollTop() && my < s.scrollBottom();
+            g.fill(x, y, x + width, y + 13, over ? 0xFFE0B23A : 0xFFF2C53A);
+            g.fill(x, y + 12, x + width, y + 13, 0xFFB98A1E);
+            centred(g, s.font(), Component.translatable("gui.cookbook.cabinet_claim_all", open), x + width / 2, y + 3, INK);
+            s.action(x, y, width, 13, () -> prizes.stream().filter(Prize::open).forEach(Prize::claim));
+        }
+    }
+
     static final class ButtonRow implements Row {
         private final Component label;
         private final Runnable run;
@@ -479,7 +639,7 @@ final class BookRows {
         public void draw(CookBookScreen s, GuiGraphics g, int x, int y, int width, int mx, int my) {
             boolean over = mx >= x && mx < x + width && my >= y && my < y + 13 && my >= s.scrollTop() && my < s.scrollBottom();
             g.fill(x, y, x + width, y + 13, over ? 0xFFB9A57A : 0xFFC9B88A);
-            g.drawCenteredString(s.font(), label, x + width / 2, y + 3, INK);
+            centred(g, s.font(), label, x + width / 2, y + 3, INK);
             s.action(x, y, width, 13, run);
         }
     }

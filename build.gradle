@@ -16,6 +16,15 @@ base {
 java.toolchain.languageVersion = JavaLanguageVersion.of(17)
 
 println "Java: ${System.getProperty 'java.version'}, JVM: ${System.getProperty 'java.vm.version'} (${System.getProperty 'java.vendor'}), Arch: ${System.getProperty 'os.arch'}"
+// The prizes are a second mod in a source set of their own (src/rewards): real blocks, needed on the server too, while
+// the book stays a client mod. It is compiled against the book and reaches it through one small interface.
+sourceSets {
+    rewards {
+        compileClasspath += sourceSets.main.output + sourceSets.main.compileClasspath
+        runtimeClasspath += sourceSets.main.output + sourceSets.main.runtimeClasspath
+    }
+}
+
 minecraft {
     // The mappings can be changed at any time and must be in the following format.
     // Channel:   Version:
@@ -77,6 +86,12 @@ minecraft {
             mods {
                 "${mod_id}" {
                     source sourceSets.main
+                }
+                // -PbookOnly runs the book by itself, as on a server that has not got the prizes
+                if (!project.hasProperty('bookOnly')) {
+                    cookbook_rewards {
+                        source sourceSets.rewards
+                    }
                 }
             }
         }
@@ -158,7 +173,8 @@ test {
 // A missing property will result in an error. Properties are expanded using ${} Groovy notation.
 // When "copyIdeResources" is enabled, this will also run before the game launches in IDE environments.
 // See https://docs.gradle.org/current/dsl/org.gradle.language.jvm.tasks.ProcessResources.html
-tasks.named('processResources', ProcessResources).configure {
+tasks.withType(ProcessResources).matching { it.name in ['processResources', 'processRewardsResources'] }.configureEach {
+    filteringCharset = 'UTF-8'
     var replaceProperties = [
             minecraft_version: minecraft_version, minecraft_version_range: minecraft_version_range,
             forge_version: forge_version, forge_version_range: forge_version_range,
@@ -220,12 +236,24 @@ tasks.register('fullJar', Jar) {
     finalizedBy 'reobfFullJar'
 }
 
+tasks.register('rewardsJar', Jar) {
+    group = 'build'
+    description = 'The prizes: a mod of their own, for the client and the server.'
+    archiveBaseName = "cook-book-rewards-forge-" + minecraft_version
+    from sourceSets.rewards.output
+    manifest {
+        attributes(modManifest + ['Specification-Title': 'cookbook_rewards'])
+    }
+    finalizedBy 'reobfRewardsJar'
+}
+
 reobf {
     fullJar {}
+    rewardsJar {}
 }
 
 tasks.named('assemble').configure {
-    dependsOn 'packData', 'fullJar'
+    dependsOn 'packData', 'fullJar', 'rewardsJar'
 }
 
 // However if you are in a multi-project build, dev time needs unobfed jar files, so you can delay the obfuscation until publishing by doing:

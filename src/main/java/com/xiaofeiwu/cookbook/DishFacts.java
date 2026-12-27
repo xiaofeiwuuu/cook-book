@@ -161,7 +161,7 @@ final class DishFacts {
     }
 
     /** Which collections of one kind a dish belongs to. */
-    private static java.util.function.Function<FoodCatalog.Entry, java.util.Collection<String>> groups(String kind, List<FoodCatalog.Entry> dishes) {
+    static java.util.function.Function<FoodCatalog.Entry, java.util.Collection<String>> groups(String kind, List<FoodCatalog.Entry> dishes) {
         switch (kind) {
             case CATEGORY:
                 return e -> List.of(e.category().name().toLowerCase(Locale.ROOT));

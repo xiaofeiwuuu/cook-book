@@ -5,11 +5,11 @@ license="${mod_license}"
 [[mods]]
 modId="${mod_id}"
 version="${mod_version}"
+# Client side only: a server without this mod accepts clients that have it, and the other way round.
+displayTest="IGNORE_SERVER_VERSION"
 displayName="${mod_name}"
 authors="${mod_authors}"
 description='''${mod_description}'''
-# Client side only: a server without this mod accepts clients that have it, and the other way round.
-displayTest="IGNORE_SERVER_VERSION"
 
 [[dependencies.${mod_id}]]
     modId="forge"

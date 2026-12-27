@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "cookbook_rewards:block/cup_chef"
+    },
+    "facing=east": {
+      "model": "cookbook_rewards:block/cup_chef",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "cookbook_rewards:block/cup_chef",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "cookbook_rewards:block/cup_chef",
+      "y": 270
+    }
+  }
+}

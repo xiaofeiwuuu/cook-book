@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "cookbook_rewards:cup_copper",
+    "cookbook_rewards:cup_silver",
+    "cookbook_rewards:cup_gold",
+    "cookbook_rewards:cup_chef",
+    "cookbook_rewards:cloche"
+  ]
+}

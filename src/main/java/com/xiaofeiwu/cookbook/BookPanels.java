@@ -104,6 +104,106 @@ final class BookPanels {
         return new Goals(out, done, total);
     }
 
+    /** The rows of the cabinet, and the prizes on them, for the heading and for the mark on the cabinet's tab. */
+    record Cabinet(List<Row> rows, List<BookRows.Prize> prizes) {
+        int collected() {
+            return (int) prizes.stream().filter(BookRows.Prize::collected).count();
+        }
+
+        int open() {
+            return (int) prizes.stream().filter(BookRows.Prize::open).count();
+        }
+    }
+
+    private static Component goalText(Milestones.Milestone m, int total) {
+        String track = m.track() == Milestones.Track.EATEN ? "eaten" : "obtained";
+        return Component.translatable("milestone.cookbook.desc_" + (m.all() ? "all_" : "") + track, m.target(total));
+    }
+
+    /** The cabinet: every prize there is, on shelves by kind. What is earned is known here; what is collected, the server says. */
+    static Cabinet cabinet(Minecraft minecraft) {
+        List<FoodCatalog.Entry> dishes = dishes();
+        StatsCounter stats = minecraft.player.getStats();
+        int[] counts = FoodCatalog.counts(stats, dishes);
+        int total = dishes.size();
+        java.util.Map<FoodCatalog.Entry, Boolean> ate = new java.util.IdentityHashMap<>();
+        for (FoodCatalog.Entry e : dishes) {
+            ate.put(e, FoodCatalog.status(stats, e) == FoodStatus.EATEN);
+        }
+        List<BookRows.Prize> papers = new ArrayList<>(), cups = new ArrayList<>(), pennants = new ArrayList<>(), cloches = new ArrayList<>(), banners = new ArrayList<>();
+        java.util.Map<String, Milestones.Milestone> byId = new java.util.HashMap<>();
+        for (Milestones.Milestone m : Milestones.list(total)) {
+            byId.put(m.id(), m);
+            RewardPlan.Reward reward = RewardPlan.forMilestone(m.id());
+            boolean reached = Milestones.reached(m, counts[0], counts[1], total);
+            int have = Milestones.progress(m, counts[0], counts[1]), need = m.target(total);
+            Component title, line;
+            List<BookRows.Prize> shelf;
+            switch (reward.kind()) {
+                case CERTIFICATE -> {
+                    // the rank is what is written large; the count is what it was given for
+                    title = Component.translatable("reward.cookbook.rank_" + RewardPlan.rank(m.id()));
+                    line = Component.translatable("reward.cookbook.line_tasted", need);
+                    shelf = papers;
+                }
+                case CUP -> {
+                    title = Component.translatable("reward.cookbook.award_" + reward.what());
+                    line = Component.translatable("reward.cookbook.line_cup", Component.translatable("reward.cookbook.rank_" + RewardPlan.rank(m.id())), need);
+                    shelf = cups;
+                }
+                default -> {
+                    title = Component.translatable("reward.cookbook.praise_" + RewardPlan.praise(m.id()));
+                    line = Component.translatable("reward.cookbook.line_made", need);
+                    shelf = pennants;
+                }
+            }
+            shelf.add(new BookRows.Prize(reward, Prizes.icon(reward), title, line, List.of(), goalText(m, total), reached, have, need));
+        }
+        for (String kind : List.of(DishFacts.CATEGORY, DishFacts.STATION, DishFacts.MOD)) {
+            var groups = DishFacts.groups(kind, dishes);
+            for (FoodSets.FoodSet set : DishFacts.sets(kind, dishes, ate::get)) {
+                // under the glass goes the collection's showpiece: the dish in it that is hardest to make
+                Item best = null;
+                if (set.complete()) {
+                    List<Item> inSet = new ArrayList<>();
+                    for (FoodCatalog.Entry e : dishes) {
+                        if (groups.apply(e).contains(set.key())) {
+                            inSet.add(e.item());
+                        }
+                    }
+                    best = RewardPlan.showpiece(inSet, item -> DishFacts.rating(item).score());
+                }
+                RewardPlan.Reward reward = RewardPlan.forSet(set.id());
+                cloches.add(new BookRows.Prize(reward, Prizes.icon(reward), Component.translatable("reward.cookbook.showpiece", DishFacts.setName(set)),
+                        best == null ? Component.empty() : ItemNames.of(new net.minecraft.world.item.ItemStack(best)), best == null ? List.of() : List.of(best),
+                        Component.translatable("gui.cookbook.prize_set_goal", DishFacts.setName(set)), set.complete(), set.eaten(), set.total()));
+            }
+        }
+        for (RewardPlan.Reward reward : RewardPlan.banners(total)) {
+            Milestones.Milestone m = byId.get(reward.goal());
+            if (m != null) {
+                banners.add(new BookRows.Prize(reward, Prizes.icon(reward), Component.translatable("reward.cookbook.banner." + reward.what()), Component.empty(), List.of(),
+                        Component.translatable("gui.cookbook.prize_banner_goal", AchievementTracker.name(m)),
+                        Milestones.reached(m, counts[0], counts[1], total), Milestones.progress(m, counts[0], counts[1]), m.target(total)));
+            }
+        }
+        List<BookRows.Prize> all = new ArrayList<>();
+        List<Row> out = new ArrayList<>();
+        out.add(new BookRows.ClaimAllRow(all));
+        Object[][] shelves = {{"gui.cookbook.cabinet_papers", papers}, {"gui.cookbook.cabinet_cups", cups}, {"gui.cookbook.cabinet_pennants", pennants},
+                {"gui.cookbook.cabinet_cloches", cloches}, {"gui.cookbook.cabinet_banners", banners}};
+        for (Object[] shelf : shelves) {
+            @SuppressWarnings("unchecked")
+            List<BookRows.Prize> prizes = (List<BookRows.Prize>) shelf[1];
+            if (!prizes.isEmpty()) {
+                all.addAll(prizes);
+                out.add(new BookRows.HeadingRow(Component.translatable((String) shelf[0])));
+                out.add(new BookRows.ShelfRow(prizes));
+            }
+        }
+        return new Cabinet(out, all);
+    }
+
     /** The page of the player's own numbers: a card to show around, the wishes, what was tasted lately, the favourites. */
     static List<Row> stats(Minecraft minecraft, Host host) {
         List<FoodCatalog.Entry> dishes = dishes();

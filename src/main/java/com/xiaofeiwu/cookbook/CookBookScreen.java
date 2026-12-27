@@ -58,10 +58,16 @@ public class CookBookScreen extends Screen {
     private final int[] categoryTotal = new int[FoodCategory.values().length];
     private final int[] categoryEaten = new int[FoodCategory.values().length];
     /** What the right page shows instead of a food: nothing, the goals and collections, or the player's own numbers. */
-    private static final int FOOD = 0, GOALS = 1, STATS = 2;
+    private static final int FOOD = 0, GOALS = 1, STATS = 2, CABINET = 3;
+    private boolean prizes;                      // the prize mod is here, and on the server too: only then is there a cabinet
+    private BookPanels.Cabinet cabinet;          // the prizes, once they have been looked up; the tab shows whether one is waiting
+    private List<Component> hoverLines;          // what a row wants said about the thing under the mouse, this frame
     private int panel = FOOD;
     private int[] lack = new int[0];             // for each food, how many ingredients the inventory is short of; -1 if unknown
-    private boolean byDifficulty;                // the list goes from the easiest dish to the hardest
+    /** The orders the list can be in: the book's own, by how hard a dish is to make, by how much it fills. */
+    private static final String[] SORTS = {"book", "easy", "hard", "hunger_up", "hunger_down", "saturation_up", "saturation_down"};
+    private int sort;                            // an index into SORTS
+    private boolean sortOpen;                    // the list of orders hangs open under its button
     private int[] filterX = new int[0];          // where each filter tab starts, and where the last one ends
     private int goalsDone, goalsTotal;
     private boolean saveCard;
@@ -91,7 +97,7 @@ public class CookBookScreen extends Screen {
      * narrowed to. Kept for as long as the player stays in the world.
      */
     private record View(Item selected, Item held, int panel, Filter filter, FoodCategory category, String station, int stationScroll,
-                        String search, int page, boolean byDifficulty, int scroll) {
+                        String search, int page, int sort, int scroll) {
     }
 
     private static View lastView;
@@ -147,7 +153,7 @@ public class CookBookScreen extends Screen {
         if (back != null) {
             filter = back.filter();
             category = back.category();
-            byDifficulty = back.byDifficulty();
+            sort = back.sort();
             page = back.page();
             if (filter == Filter.INGREDIENTS) {
                 foods = FoodCatalog.ingredients();
@@ -159,7 +165,7 @@ public class CookBookScreen extends Screen {
             }
         }
         String old = search != null ? search.getValue() : back != null ? back.search() : "";
-        search = new EditBox(font, x0 + 13, y0 + 31, PAGE_W - 26, 12, Component.translatable("gui.cookbook.search"));
+        search = new EditBox(new PlainFont(font), x0 + 13, y0 + 31, PAGE_W - 26, 12, Component.translatable("gui.cookbook.search"));
         search.setBordered(false);                       // drawn by the page instead, in the colours of the paper
         search.setTextColor(0xFF3B2A1A);
         search.setHint(Component.translatable("gui.cookbook.search").withStyle(ChatFormatting.DARK_GRAY));
@@ -177,6 +183,14 @@ public class CookBookScreen extends Screen {
         }
         requestStats();
         recount();
+        prizes = Prizes.on();
+        if (!prizes && panel == CABINET) {
+            panel = FOOD;      // remembered from a world that had prizes
+        }
+        cabinet = null;
+        if (prizes && panel != CABINET && minecraft != null && minecraft.player != null) {
+            cabinet = BookPanels.cabinet(minecraft);     // for the mark on its tab
+        }
         if (panel != FOOD) {
             rows = panelRows();
         } else if (selected != null) {
@@ -235,7 +249,7 @@ public class CookBookScreen extends Screen {
     @Override
     public void removed() {
         lastView = new View(selected, held, panel, filter, category, station, stationScroll,
-                chainMode || search == null ? "" : search.getValue(), chainMode ? 0 : page, byDifficulty, scroll);
+                chainMode || search == null ? "" : search.getValue(), chainMode ? 0 : page, sort, scroll);
         Progress.save();
         super.removed();
     }
@@ -302,13 +316,32 @@ public class CookBookScreen extends Screen {
                 shown.add(i);
             }
         }
-        if (byDifficulty && filter != Filter.INGREDIENTS) {
-            shown.sort(java.util.Comparator.comparingInt(i -> DishFacts.rating(foods.get(i).item()).score()));
+        if ((sort == 1 || sort == 2) && filter != Filter.INGREDIENTS) {
+            java.util.Comparator<Integer> order = java.util.Comparator.comparingInt(i -> DishFacts.rating(foods.get(i).item()).score());
+            shown.sort(sort == 1 ? order : order.reversed());
+        } else if (sort >= 3) {
+            // both numbers are worked out once for each food, not once for each comparison
+            float[] key = new float[foods.size()];
+            for (int i : shown) {
+                float[] fills = fills(foods.get(i).item());
+                key[i] = sort <= 4 ? fills[0] * 1000 + fills[1] : fills[1] * 1000 + fills[0];
+            }
+            java.util.Comparator<Integer> order = (a, b) -> Float.compare(key[a], key[b]);
+            shown.sort(sort % 2 == 1 ? order : order.reversed());
         }
         if (filter == Filter.READY) {
             shown.sort(java.util.Comparator.comparingInt(i -> lack[i]));     // what can be made right now comes first
         }
         page = Math.min(page, pageCount() - 1);
+    }
+
+    /** How many points of hunger a food restores, and how much saturation. A cake is eaten slice by slice: the whole of it counts. */
+    private static float[] fills(Item item) {
+        if (item == net.minecraft.world.item.Items.CAKE) {
+            return new float[] {14, 2.8F};
+        }
+        net.minecraft.world.food.FoodProperties props = new ItemStack(item).getFoodProperties(null);
+        return props == null ? new float[] {0, 0} : new float[] {props.getNutrition(), props.getNutrition() * props.getSaturationModifier() * 2.0F};
     }
 
     /** A dish that is this many ingredients short still counts as "nearly there". */
@@ -452,6 +485,9 @@ public class CookBookScreen extends Screen {
             g.flush();
             saveCardPicture();
         } else {
+            if (sortOpen) {
+                drawSortMenu(g, mouseX, mouseY);
+            }
             drawTooltips(g, mouseX, mouseY);
         }
         g.pose().popPose();
@@ -634,8 +670,8 @@ public class CookBookScreen extends Screen {
 
     /** The left page in this mode: a search for ingredients instead of foods. */
     private void drawChainLeft(GuiGraphics g, int mx, int my) {
-        g.drawCenteredString(font, Component.translatable("gui.cookbook.chain_tab").withStyle(ChatFormatting.BOLD), x0 + PAGE_W / 2, y0 + 8, INK);
-        g.drawCenteredString(font, Component.translatable("gui.cookbook.chain_hint"), x0 + PAGE_W / 2, y0 + 19, SOFT);
+        BookRows.centred(g, font, Component.translatable("gui.cookbook.chain_tab").withStyle(ChatFormatting.BOLD), x0 + PAGE_W / 2, y0 + 8, INK);
+        BookRows.centred(g, font, Component.translatable("gui.cookbook.chain_hint"), x0 + PAGE_W / 2, y0 + 19, SOFT);
         g.fill(x0 + 10, y0 + 30, x0 + PAGE_W - 10, y0 + 44, 0xFFA8946A);
         g.fill(x0 + 11, y0 + 31, x0 + PAGE_W - 11, y0 + 43, 0xFFF3E9CD);
         int gx = x0 + 13, gy = y0 + 62;
@@ -649,12 +685,12 @@ public class CookBookScreen extends Screen {
             g.renderItem(new ItemStack(e.item()), cx + 1, cy + 1);
         }
         if (chain.shown.isEmpty()) {
-            g.drawCenteredString(font, Component.translatable("gui.cookbook.empty"), x0 + PAGE_W / 2, y0 + 100, SOFT);
+            BookRows.centred(g, font, Component.translatable("gui.cookbook.empty"), x0 + PAGE_W / 2, y0 + 100, SOFT);
         }
         int py = y0 + BOOK_H - 14;
         g.drawString(font, "<", x0 + 14, py, page > 0 ? INK : 0xFFC9B88A, false);
         g.drawString(font, ">", x0 + PAGE_W - 20, py, page < pageCount() - 1 ? INK : 0xFFC9B88A, false);
-        g.drawCenteredString(font, Component.translatable("gui.cookbook.page", page + 1, pageCount()), x0 + PAGE_W / 2, py, SOFT);
+        BookRows.centred(g, font, Component.translatable("gui.cookbook.page", page + 1, pageCount()), x0 + PAGE_W / 2, py, SOFT);
     }
 
     private boolean chainTooltip(GuiGraphics g, int mx, int my) {
@@ -681,7 +717,7 @@ public class CookBookScreen extends Screen {
     private void drawChainRight(GuiGraphics g, int mx, int my) {
         int rx = rightX(), rw = rightW();
         if (chain.item == null) {
-            g.drawCenteredString(font, Component.translatable("gui.cookbook.chain_pick"), x0 + PAGE_W + PAGE_W / 2, y0 + 70, SOFT);
+            BookRows.centred(g, font, Component.translatable("gui.cookbook.chain_pick"), x0 + PAGE_W + PAGE_W / 2, y0 + 70, SOFT);
             return;
         }
         ItemStack stack = new ItemStack(chain.item);
@@ -780,16 +816,22 @@ public class CookBookScreen extends Screen {
             drawChainLeft(g, mx, my);
             return;
         }
-        g.drawCenteredString(font, Component.translatable("gui.cookbook.title").withStyle(ChatFormatting.BOLD), x0 + PAGE_W / 2, y0 + 8, INK);
-        g.drawCenteredString(font, Component.translatable("gui.cookbook.progress", eaten, foods.size(), obtained), x0 + PAGE_W / 2, y0 + 19, SOFT);
+        BookRows.centred(g, font, Component.translatable("gui.cookbook.title").withStyle(ChatFormatting.BOLD), x0 + PAGE_W / 2, y0 + 8, INK);
+        BookRows.centred(g, font, Component.translatable("gui.cookbook.progress", eaten, foods.size(), obtained), x0 + PAGE_W / 2, y0 + 19, SOFT);
         // the search box's own page-coloured frame
         g.fill(x0 + 10, y0 + 30, x0 + PAGE_W - 10, y0 + 44, 0xFFA8946A);
         g.fill(x0 + 11, y0 + 31, x0 + PAGE_W - 11, y0 + 43, 0xFFF3E9CD);
         // the corner that turns the list from the book's order to "easiest first" and back
-        Component sort = Component.translatable(byDifficulty ? "gui.cookbook.sort_easy" : "gui.cookbook.sort_book");
-        int sortW = font.width(sort) + 6;
-        g.fill(x0 + 2, y0 + 1, x0 + 2 + sortW, y0 + 12, byDifficulty ? INK : overSort(mx, my) ? 0xFFB9A57A : 0xFFC9B88A);
-        g.drawString(font, sort, x0 + 5, y0 + 3, byDifficulty ? 0xFFFFFFFF : INK, false);
+        Component sortName = Component.translatable("gui.cookbook.sort_" + SORTS[sort]);
+        boolean sorted = sort != 0 || sortOpen;
+        g.fill(x0 + 2, y0 + 1, x0 + 2 + sortW(), y0 + 12, sorted ? INK : overSort(mx, my) ? 0xFFB9A57A : 0xFFC9B88A);
+        g.drawString(font, sortName, x0 + 5, y0 + 3, sorted ? 0xFFFFFFFF : INK, false);
+        // a small triangle: the list opens downwards
+        int ax = x0 + 7 + font.width(sortName), ay = y0 + 5, arrow = sorted ? 0xFFFFFFFF : INK;
+        for (int i = 0; i < 3; i++) {
+            int row = sortOpen ? 2 - i : i;
+            g.fill(ax + i, ay + row, ax + 5 - i, ay + row + 1, arrow);
+        }
         // filter tabs
         Filter[] all = Filter.values();
         for (int i = 0; i < all.length; i++) {
@@ -857,11 +899,54 @@ public class CookBookScreen extends Screen {
         int py = y0 + BOOK_H - 14;
         g.drawString(font, "<", x0 + 14, py, page > 0 ? INK : 0xFFC9B88A, false);
         g.drawString(font, ">", x0 + PAGE_W - 20, py, page < pageCount() - 1 ? INK : 0xFFC9B88A, false);
-        g.drawCenteredString(font, Component.translatable("gui.cookbook.page", page + 1, pageCount()), x0 + PAGE_W / 2, py, SOFT);
+        BookRows.centred(g, font, Component.translatable("gui.cookbook.page", page + 1, pageCount()), x0 + PAGE_W / 2, py, SOFT);
+    }
+
+    private int sortW() {
+        return font.width(Component.translatable("gui.cookbook.sort_" + SORTS[sort])) + 13;
     }
 
     private boolean overSort(double mx, double my) {
-        return !chainMode && mx >= x0 + 2 && mx < x0 + 2 + font.width(Component.translatable(byDifficulty ? "gui.cookbook.sort_easy" : "gui.cookbook.sort_book")) + 6 && my >= y0 + 1 && my < y0 + 12;
+        return !chainMode && mx >= x0 + 2 && mx < x0 + 2 + sortW() && my >= y0 + 1 && my < y0 + 12;
+    }
+
+    private int sortMenuW() {
+        int w = 0;
+        for (String key : SORTS) {
+            w = Math.max(w, font.width(Component.translatable("gui.cookbook.sort_" + key + "_long")));
+        }
+        return w + 16;
+    }
+
+    /** The order under the mouse in the open list, or -1. */
+    private int sortAt(double mx, double my) {
+        if (!sortOpen || mx < x0 + 2 || mx >= x0 + 2 + sortMenuW() || my < y0 + 13) {
+            return -1;
+        }
+        int i = (int) (my - y0 - 14) / 11;
+        return i >= 0 && i < SORTS.length && my >= y0 + 14 ? i : -1;
+    }
+
+    /** The open list of orders: it lies over the page, so it is drawn last. */
+    private void drawSortMenu(GuiGraphics g, int mx, int my) {
+        int w = sortMenuW(), h = SORTS.length * 11 + 2, x = x0 + 2, y = y0 + 13;
+        g.pose().pushPose();
+        g.pose().translate(0, 0, 350);
+        g.fill(x + 1, y + 1, x + w + 1, y + h + 1, 0x55000000);
+        g.fill(x, y, x + w, y + h, INK);
+        g.fill(x + 1, y + 1, x + w - 1, y + h - 1, 0xFFF3E9CD);
+        int over = sortAt(mx, my);
+        for (int i = 0; i < SORTS.length; i++) {
+            int ly = y + 1 + i * 11;
+            if (i == over) {
+                g.fill(x + 1, ly, x + w - 1, ly + 11, 0xFFDCCB9C);
+            }
+            if (i == sort) {
+                g.drawString(font, "\u2713", x + 3, ly + 2, GREEN, false);
+            }
+            g.drawString(font, Component.translatable("gui.cookbook.sort_" + SORTS[i] + "_long"), x + 12, ly + 2, INK, false);
+        }
+        g.pose().popPose();
     }
 
     /** True if one of these foods is on the list of wishes. */
@@ -878,8 +963,8 @@ public class CookBookScreen extends Screen {
         return false;
     }
 
-    // the corner tabs of the right page, from the right: the player's numbers, the goals, the food chain
-    private static final int[] CORNER_X = {-30, -56, -92}, CORNER_W = {24, 24, 34};
+    // the corner tabs of the right page, from the right: the player's numbers, the goals, the food chain, the cabinet
+    private static final int[] CORNER_X = {-30, -56, -92, -124}, CORNER_W = {24, 24, 34, 30};
 
     private boolean overCorner(int which, double mx, double my) {
         int x = x0 + BOOK_W + CORNER_X[which];
@@ -922,6 +1007,15 @@ public class CookBookScreen extends Screen {
         drawCorner(g, 0, "gui.cookbook.stats", panel == STATS, mx, my);
         drawCorner(g, 1, "gui.cookbook.achievements", panel == GOALS, mx, my);
         drawCorner(g, 2, "gui.cookbook.chain_tab", chainMode, mx, my);
+        if (prizes) {
+            drawCorner(g, 3, "gui.cookbook.cabinet", panel == CABINET, mx, my);
+        }
+        if (panel != CABINET && cabinet != null && cabinet.open() > 0) {
+            // a prize is waiting: a red dot on the tab
+            int dx = x0 + BOOK_W + CORNER_X[3] + CORNER_W[3] - 3;
+            g.fill(dx, y0, dx + 4, y0 + 4, 0xFF7A1A12);
+            g.fill(dx + 1, y0 + 1, dx + 3, y0 + 3, 0xFFE0402E);
+        }
         if (panel != FOOD) {
             drawPanel(g, mx, my);
             return;
@@ -931,7 +1025,7 @@ public class CookBookScreen extends Screen {
             return;
         }
         if (selected == null) {
-            g.drawCenteredString(font, Component.translatable("gui.cookbook.pick"), x0 + PAGE_W + PAGE_W / 2, y0 + 70, SOFT);
+            BookRows.centred(g, font, Component.translatable("gui.cookbook.pick"), x0 + PAGE_W + PAGE_W / 2, y0 + 70, SOFT);
             int line = 0;
             for (FormattedCharSequence seq : font.split(Component.translatable("gui.cookbook.hold_hint"), rw)) {
                 g.drawString(font, seq, rx, y0 + 90 + line * 10, SOFT, false);
@@ -1002,6 +1096,11 @@ public class CookBookScreen extends Screen {
         BookRows.star(g, x, y, full ? BookRows.STAR_GOLD : hover ? 0xFFB9A57A : BookRows.STAR_EMPTY, full ? BookRows.STAR_GOLD_RIM : hover ? 0xFFA8946A : BookRows.STAR_EMPTY_RIM);
     }
 
+    /** A row says several lines about what the mouse is on; they are shown this frame. */
+    void lines(List<Component> lines) {
+        hoverLines = lines;
+    }
+
     /** Marks a part of the right page that says what it is when the mouse is on it. */
     void hint(int x, int y, int w, int h, Component text) {
         zones.hint(x, y, w, h, text);
@@ -1010,8 +1109,17 @@ public class CookBookScreen extends Screen {
     /** The right page when it shows no food: the goals and collections, or the player's own numbers. */
     private void drawPanel(GuiGraphics g, int mx, int my) {
         int rx = rightX();
-        g.drawString(font, Component.translatable(panel == GOALS ? "gui.cookbook.achievements" : "gui.cookbook.stats").copy().withStyle(ChatFormatting.BOLD), rx, y0 + 4, INK, false);
-        if (panel == GOALS) {
+        hoverLines = null;
+        Component title = Component.translatable(panel == GOALS ? "gui.cookbook.achievements" : panel == CABINET ? "gui.cookbook.cabinet_title" : "gui.cookbook.stats")
+                .copy().withStyle(ChatFormatting.BOLD);
+        if (rx + font.width(title) + 2 <= x0 + BOOK_W + CORNER_X[prizes ? 3 : 2]) {
+            g.drawString(font, title, rx, y0 + 4, INK, false);      // only where the tabs leave room: the dark tab says the same
+        }
+        if (panel == CABINET && cabinet != null) {
+            int open = cabinet.open();
+            g.drawString(font, open > 0 ? Component.translatable("gui.cookbook.cabinet_open", open)
+                    : Component.translatable("gui.cookbook.cabinet_count", cabinet.collected(), cabinet.prizes().size()), rx, y0 + 15, open > 0 ? 0xFFB9770E : SOFT, false);
+        } else if (panel == GOALS) {
             g.drawString(font, Component.translatable("gui.cookbook.achievement_count", goalsDone, goalsTotal), rx, y0 + 15, SOFT, false);
         } else if (notice != null && System.currentTimeMillis() - noticeAt < 6000) {
             g.drawString(font, net.minecraft.locale.Language.getInstance().getVisualOrder(font.substrByWidth(notice, rightW())), rx, y0 + 15, GREEN, false);
@@ -1070,6 +1178,10 @@ public class CookBookScreen extends Screen {
             goalsDone = goals.done();
             goalsTotal = goals.total();
             return goals.rows();
+        }
+        if (panel == CABINET) {
+            cabinet = BookPanels.cabinet(minecraft);
+            return cabinet.rows();
         }
         return BookPanels.stats(minecraft, panelHost);
     }
@@ -1146,6 +1258,9 @@ public class CookBookScreen extends Screen {
         if (chainMode && chainTooltip(g, mx, my)) {
             return;
         }
+        if (sortOpen) {
+            return;
+        }
         if (overSort(mx, my)) {
             tip(g, List.of(Component.translatable("gui.cookbook.sort_hint")));
             return;
@@ -1186,6 +1301,10 @@ public class CookBookScreen extends Screen {
             }
             return;
         }
+        if (hoverLines != null && panel == CABINET) {
+            tip(g, hoverLines);
+            return;
+        }
         Component hint = zones.hintAt(mx, my, scrollTop(), scrollBottom());
         if (hint != null) {
             tip(g, List.of(hint));
@@ -1209,6 +1328,17 @@ public class CookBookScreen extends Screen {
     @Override
     public boolean mouseClicked(double realX, double realY, int button) {
         double mx = realX / zoom, my = realY / zoom;
+        if (sortOpen) {
+            // the open list takes the click, wherever it lands: on an order, or beside the list to shut it
+            int picked = sortAt(mx, my);
+            sortOpen = false;
+            if (picked >= 0 && picked != sort) {
+                sort = picked;
+                page = 0;
+                refilter();
+            }
+            return true;
+        }
         if (super.mouseClicked(mx, my, button)) {
             return true;
         }
@@ -1271,14 +1401,16 @@ public class CookBookScreen extends Screen {
             openPanel(GOALS);
             return true;
         }
+        if (prizes && overCorner(3, mx, my)) {
+            openPanel(CABINET);
+            return true;
+        }
         if (overCorner(0, mx, my)) {
             openPanel(STATS);
             return true;
         }
         if (overSort(mx, my)) {
-            byDifficulty = !byDifficulty;
-            page = 0;
-            refilter();
+            sortOpen = !sortOpen;
             return true;
         }
         if (overWish(mx, my)) {

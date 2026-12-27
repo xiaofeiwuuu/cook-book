@@ -1,5 +1,7 @@
 package com.xiaofeiwu.cookbook;
 
+import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.item.Items;
 import com.google.gson.Gson;
 import com.google.gson.JsonArray;
 import com.google.gson.JsonObject;
@@ -10,7 +12,6 @@ import net.minecraft.client.multiplayer.ServerData;
 import net.minecraft.client.player.LocalPlayer;
 import net.minecraft.network.chat.Component;
 import net.minecraft.network.protocol.game.ServerboundClientCommandPacket;
-import net.minecraft.world.item.Items;
 import net.minecraftforge.fml.loading.FMLPaths;
 
 import java.nio.charset.StandardCharsets;
@@ -97,12 +98,13 @@ final class AchievementTracker {
             boolean firstTime = announced == null;
             Set<String> seen = announced == null ? new HashSet<>() : announced;
             boolean changed = firstTime;
+            boolean prizes = Prizes.on();
             for (Milestones.Milestone m : Milestones.reachedBy(counts[0], counts[1], foods.size())) {
                 if (seen.add(m.id())) {
                     changed = true;
                     if (!firstTime) {
-                        mc.getToasts().addToast(new MilestoneToast(name(m), new net.minecraft.world.item.ItemStack(
-                                m.track() == Milestones.Track.EATEN ? Items.COOKED_BEEF : Items.BREAD)));
+                        mc.getToasts().addToast(new MilestoneToast(name(m), prizes ? Prizes.icon(RewardPlan.forMilestone(m.id()))
+                                : new ItemStack(m.track() == Milestones.Track.EATEN ? Items.COOKED_BEEF : Items.BREAD), prizes));
                     }
                 }
             }
@@ -121,7 +123,7 @@ final class AchievementTracker {
                         changed = true;
                         if (!firstTime) {
                             mc.getToasts().addToast(new MilestoneToast(Component.translatable("milestone.cookbook.set", DishFacts.setName(set)),
-                                    new net.minecraft.world.item.ItemStack(Items.GOLDEN_CARROT)));
+                                    prizes ? Prizes.icon(RewardPlan.forSet(set.id())) : new ItemStack(Items.GOLDEN_CARROT), prizes));
                         }
                     }
                 }

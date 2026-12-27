@@ -1,0 +1,31 @@
+modLoader="javafml"
+loaderVersion="${loader_version_range}"
+license="${mod_license}"
+
+[[mods]]
+modId="cookbook_rewards"
+version="${mod_version}"
+displayName="厨神宝典 · 奖品 | Chef's Codex Rewards"
+authors="${mod_authors}"
+description='''给「厨神宝典」的成就发奖：奖状、奖杯、锦旗和罩着招牌菜的玻璃罩，都是能摆出来的方块。客户端和服务端都要装，并且需要厨神宝典本体。 | Prizes for the goals of the Chef's Codex: certificates, cups, pennants and showpieces under glass, all of them blocks to put on display. Needed on both the client and the server, together with the Chef's Codex itself.'''
+
+[[dependencies.cookbook_rewards]]
+    modId="forge"
+    mandatory=true
+    versionRange="${forge_version_range}"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.cookbook_rewards]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="${minecraft_version_range}"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.cookbook_rewards]]
+    modId="${mod_id}"
+    mandatory=true
+    versionRange="[${mod_version},)"
+    ordering="AFTER"
+    side="BOTH"
