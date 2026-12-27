@@ -13,7 +13,6 @@ import net.minecraft.util.FormattedCharSequence;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
 
-import com.xiaofeiwu.cookbook.BookRows.MilestoneRow;
 import com.xiaofeiwu.cookbook.BookRows.Row;
 
 import java.util.ArrayDeque;
@@ -38,41 +37,18 @@ public class CookBookScreen extends Screen {
 
     private enum Filter {ALL, UNEATEN, EATEN, READY, INGREDIENTS}
 
-    private record CopyZone(int x, int y, int w, int h, String text) {
-        boolean contains(double mx, double my) {
-            return mx >= x && mx < x + w && my >= y && my < y + h;
-        }
-    }
-
-    private record Action(int x, int y, int w, int h, Runnable run) {
-        boolean contains(double mx, double my) {
-            return mx >= x && mx < x + w && my >= y && my < y + h;
-        }
-    }
-
-    private record Hit(int x, int y, int w, int h, Item item) {
-        boolean contains(double mx, double my) {
-            return mx >= x && mx < x + w && my >= y && my < y + h;
-        }
-    }
-
-    // the dishes; or, while the "ingredients" tab is open, what can be eaten but is no dish
     private List<FoodCatalog.Entry> foods = FoodCatalog.listed(CookBookConfig.HIDE_RAW_FOODS.get());
     private FoodStatus[] statuses = new FoodStatus[foods.size()];
     private final List<Integer> shown = new ArrayList<>();       // indexes into foods, after the filter and the search
-    private final List<Hit> hits = new ArrayList<>();             // the clickable icons on the right page, rebuilt every frame
+    private final BookZones zones = new BookZones();              // what on the right page answers to the mouse, rebuilt every frame
     private final Deque<Item> history = new ArrayDeque<>();
 
     private FoodCategory category = FoodCategory.ALL;
     // the food chain: from an ingredient to everything that can be made of it
     private boolean chainMode;
-    private Item chainItem;
-    private List<FoodCatalog.Entry> chainAll;
-    private final List<FoodCatalog.Entry> chainShown = new ArrayList<>();
-    private Map<Item, FoodCatalog.Entry> everyFood;
+    private final BookChain chain = new BookChain();
     private boolean fromHistory;     // an item opened from the history row stays where it is in the row
-    private CopyZone headerZone;
-    private final List<CopyZone> copyZones = new ArrayList<>();   // text on the right page that copies itself when clicked, rebuilt every frame
+    private BookZones.Zone<String> headerZone;
     private String copied;
     private long copiedAt;
     // cookware: the stations (pots, grills, ...) the foods are made at, by the name shown to the player
@@ -84,7 +60,6 @@ public class CookBookScreen extends Screen {
     /** What the right page shows instead of a food: nothing, the goals and collections, or the player's own numbers. */
     private static final int FOOD = 0, GOALS = 1, STATS = 2;
     private int panel = FOOD;
-    private final List<Action> actions = new ArrayList<>();      // the clickable rows of the right page, rebuilt every frame
     private int[] lack = new int[0];             // for each food, how many ingredients the inventory is short of; -1 if unknown
     private boolean byDifficulty;                // the list goes from the easiest dish to the hardest
     private int[] filterX = new int[0];          // where each filter tab starts, and where the last one ends
@@ -296,13 +271,7 @@ public class CookBookScreen extends Screen {
 
     private void refilter() {
         if (chainMode) {
-            chainShown.clear();
-            String cq = FoodSearch.query(search == null ? null : search.getValue());
-            for (FoodCatalog.Entry e : chainAll == null ? List.<FoodCatalog.Entry>of() : chainAll) {
-                if (e.matches(cq)) {
-                    chainShown.add(e);
-                }
-            }
+            chain.filter(FoodSearch.query(search == null ? null : search.getValue()));
             page = Math.min(page, pageCount() - 1);
             return;
         }
@@ -380,7 +349,7 @@ public class CookBookScreen extends Screen {
     }
 
     private int pageCount() {
-        int n = chainMode ? chainShown.size() : shown.size();
+        int n = chainMode ? chain.shown.size() : shown.size();
         return Math.max(1, (n + PER_PAGE - 1) / PER_PAGE);
     }
 
@@ -424,7 +393,7 @@ public class CookBookScreen extends Screen {
 
     /** Marks a stretch of text on the right page as one that copies {@code text} when it is clicked, and underlines it. */
     void copyZone(GuiGraphics g, int x, int y, int w, int h, String text) {
-        copyZones.add(new CopyZone(x, y, w, h, text));
+        zones.copy(new BookZones.Zone<>(x, y, w, h, text));
         for (int ly = y + 9; ly < y + h; ly += 10) {
             g.fill(x, ly, x + Math.min(w, 100), ly + 1, 0x802F5D8A);
         }
@@ -432,7 +401,7 @@ public class CookBookScreen extends Screen {
 
     /** Marks a part of the right page as one that does something when it is clicked. */
     void action(int x, int y, int w, int h, Runnable run) {
-        actions.add(new Action(x, y, w, h, run));
+        zones.action(x, y, w, h, run);
     }
 
     /** The font the rows of the page are written in. */
@@ -442,7 +411,7 @@ public class CookBookScreen extends Screen {
 
     /** Remembers that an icon of this item is drawn here, so a click on it can open that item. */
     void hit(int x, int y, int w, int h, Item item) {
-        hits.add(new Hit(x, y, w, h, item));
+        zones.icon(x, y, w, h, item);
     }
 
     /** Draws an icon on the right page and remembers where it is so a click can open that item. */
@@ -491,21 +460,7 @@ public class CookBookScreen extends Screen {
     /** Writes the right page, as it is on screen this moment, to a picture among the screenshots. */
     private void saveCardPicture() {
         double scale = minecraft.getWindow().getGuiScale() * zoom;
-        try (com.mojang.blaze3d.platform.NativeImage whole = net.minecraft.client.Screenshot.takeScreenshot(minecraft.getMainRenderTarget())) {
-            int left = Math.max(0, (int) ((x0 + PAGE_W + 1) * scale)), top = Math.max(0, (int) ((y0 - 6) * scale));
-            int w = Math.min(whole.getWidth() - left, (int) ((PAGE_W + 5) * scale)), h = Math.min(whole.getHeight() - top, (int) ((BOOK_H + 12) * scale));
-            java.io.File dir = new java.io.File(minecraft.gameDirectory, "screenshots");
-            dir.mkdirs();
-            String name = "cookbook-" + new java.text.SimpleDateFormat("yyyy-MM-dd_HH.mm.ss").format(new java.util.Date()) + ".png";
-            try (com.mojang.blaze3d.platform.NativeImage card = new com.mojang.blaze3d.platform.NativeImage(w, h, false)) {
-                whole.copyRect(card, left, top, 0, 0, w, h, false, false);
-                card.writeToFile(new java.io.File(dir, name));
-            }
-            notice = Component.translatable("gui.cookbook.card_saved", "screenshots/" + name);
-        } catch (Exception e) {
-            com.mojang.logging.LogUtils.getLogger().warn("Chef's Codex: could not save the card", e);
-            notice = Component.translatable("gui.cookbook.card_failed");
-        }
+        notice = BookPanels.savePicture(minecraft, (int) ((x0 + PAGE_W + 1) * scale), (int) ((y0 - 6) * scale), (int) ((PAGE_W + 5) * scale), (int) ((BOOK_H + 12) * scale));
         noticeAt = System.currentTimeMillis();
     }
 
@@ -643,27 +598,14 @@ public class CookBookScreen extends Screen {
 
     // ===================================================== the food chain =====================================================
 
-    /** Every food in the game, also the raw ones the list leaves out, by item. */
-    private Map<Item, FoodCatalog.Entry> everyFood() {
-        if (everyFood == null) {
-            everyFood = new java.util.LinkedHashMap<>();
-            for (FoodCatalog.Entry e : FoodCatalog.all()) {
-                everyFood.put(e.item(), e);
-            }
-        }
-        return everyFood;
-    }
-
     private void enterChain() {
         chainMode = true;
         panel = FOOD;
-        if (chainAll == null) {
-            buildChainCandidates();
-        }
+        chain.prepare();
         page = 0;
         scroll = 0;
         refilter();
-        rows = chainItem == null ? List.of() : BookPages.chain(chainItem, everyFood(), category);
+        rows = chain.item == null ? List.of() : BookPages.chain(chain.item, chain.everyFood(), category);
     }
 
     private void exitChain() {
@@ -674,36 +616,15 @@ public class CookBookScreen extends Screen {
         rows = selected == null ? List.of() : BookPages.of(selected, minecraft == null ? null : minecraft.player);
     }
 
-    /** The ingredients worth searching for: everything the foods are made of, up to three steps back, the most useful first. */
-    private void buildChainCandidates() {
-        Map<Item, Integer> uses = new java.util.HashMap<>();
-        List<FoodCatalog.Entry> entries = new ArrayList<>();
-        for (Item item : RecipeIndex.upstream(everyFood().keySet(), 3)) {
-            int n = 0;
-            for (Item made : RecipeIndex.madeWith(item)) {
-                if (everyFood().containsKey(made)) {
-                    n++;
-                }
-            }
-            uses.put(item, n);
-            entries.add(FoodCatalog.entryOf(item));
-        }
-        entries.sort((a, b) -> {
-            int c = Integer.compare(uses.get(b.item()), uses.get(a.item()));
-            return c != 0 ? c : a.nameLower().compareTo(b.nameLower());
-        });
-        chainAll = entries;
-    }
-
     private void selectChain(Item item) {
-        chainItem = item;
+        chain.item = item;
         scroll = 0;
-        rows = BookPages.chain(item, everyFood(), category);
+        rows = BookPages.chain(item, chain.everyFood(), category);
     }
 
     /** A click on an icon of the chain: a food opens its page, anything else shows what can be made of it in turn. */
     private void chainOpen(Item item) {
-        if (everyFood().containsKey(item)) {
+        if (chain.everyFood().containsKey(item)) {
             exitChain();
             select(item, false);
         } else {
@@ -719,15 +640,15 @@ public class CookBookScreen extends Screen {
         g.fill(x0 + 11, y0 + 31, x0 + PAGE_W - 11, y0 + 43, 0xFFF3E9CD);
         int gx = x0 + 13, gy = y0 + 62;
         int first = page * PER_PAGE;
-        for (int n = 0; n < PER_PAGE && first + n < chainShown.size(); n++) {
-            FoodCatalog.Entry e = chainShown.get(first + n);
+        for (int n = 0; n < PER_PAGE && first + n < chain.shown.size(); n++) {
+            FoodCatalog.Entry e = chain.shown.get(first + n);
             int cx = gx + (n % COLS) * CELL, cy = gy + (n / COLS) * CELL;
-            boolean sel = e.item() == chainItem;
+            boolean sel = e.item() == chain.item;
             g.fill(cx, cy, cx + 18, cy + 18, sel ? INK : 0xFFC9B88A);
             g.fill(cx + 1, cy + 1, cx + 17, cy + 17, 0xFFF3E9CD);
             g.renderItem(new ItemStack(e.item()), cx + 1, cy + 1);
         }
-        if (chainShown.isEmpty()) {
+        if (chain.shown.isEmpty()) {
             g.drawCenteredString(font, Component.translatable("gui.cookbook.empty"), x0 + PAGE_W / 2, y0 + 100, SOFT);
         }
         int py = y0 + BOOK_H - 14;
@@ -740,11 +661,11 @@ public class CookBookScreen extends Screen {
         int gx = x0 + 13, gy = y0 + 62;
         if (mx >= gx && my >= gy && mx < gx + COLS * CELL && my < gy + ROWS * CELL) {
             int idx = page * PER_PAGE + (my - gy) / CELL * COLS + (mx - gx) / CELL;
-            if (idx < chainShown.size()) {
-                Item item = chainShown.get(idx).item();
+            if (idx < chain.shown.size()) {
+                Item item = chain.shown.get(idx).item();
                 int n = 0;
                 for (Item made : RecipeIndex.madeWith(item)) {
-                    if (everyFood().containsKey(made)) {
+                    if (chain.everyFood().containsKey(made)) {
                         n++;
                     }
                 }
@@ -759,11 +680,11 @@ public class CookBookScreen extends Screen {
     /** The right page in this mode: what can be made of the chosen ingredient, step by step. */
     private void drawChainRight(GuiGraphics g, int mx, int my) {
         int rx = rightX(), rw = rightW();
-        if (chainItem == null) {
+        if (chain.item == null) {
             g.drawCenteredString(font, Component.translatable("gui.cookbook.chain_pick"), x0 + PAGE_W + PAGE_W / 2, y0 + 70, SOFT);
             return;
         }
-        ItemStack stack = new ItemStack(chainItem);
+        ItemStack stack = new ItemStack(chain.item);
         g.fill(rx, y0 + 12, rx + 36, y0 + 48, 0xFFC9B88A);
         g.fill(rx + 1, y0 + 13, rx + 35, y0 + 47, 0xFFF3E9CD);
         g.pose().pushPose();
@@ -778,11 +699,11 @@ public class CookBookScreen extends Screen {
             }
             line++;
         }
-        headerZone = new CopyZone(rx + 42, y0 + 14, rw - 42, Math.min(line, 2) * 10, ItemNames.copyable(stack));
+        headerZone = new BookZones.Zone<>(rx + 42, y0 + 14, rw - 42, Math.min(line, 2) * 10, ItemNames.copyable(stack));
         g.fill(headerZone.x(), headerZone.y() + headerZone.h() - 1, headerZone.x() + Math.min(headerZone.w(), 100), headerZone.y() + headerZone.h(), 0x802F5D8A);
         drawScrollRows(g, mx, my);
         if (headerZone != null) {
-            copyZones.add(headerZone);
+            zones.copy(headerZone);
             headerZone = null;
         }
     }
@@ -811,9 +732,7 @@ public class CookBookScreen extends Screen {
             g.fill(rx + rw + 1, top, rx + rw + 3, bottom, 0xFFD9C99A);
             g.fill(rx + rw + 1, barY, rx + rw + 3, barY + barH, 0xFF8A7650);
         }
-        hits.removeIf(h -> h.y() + h.h() <= top || h.y() >= bottom);
-        copyZones.removeIf(z -> z.y() + z.h() <= top || z.y() >= bottom);
-        actions.removeIf(a -> a.y() + a.h() <= top || a.y() >= bottom);
+        zones.clip(top, bottom);
     }
 
     /** Clicks in this mode: the left page is a list of ingredients, the icons on the right follow the chain. @return true if the click was used */
@@ -822,9 +741,9 @@ public class CookBookScreen extends Screen {
         for (int i = 0; i < cats.size(); i++) {
             if (overTab(true, i, mx, my)) {
                 category = cats.get(i);
-                if (chainItem != null) {
+                if (chain.item != null) {
                     scroll = 0;
-                    rows = BookPages.chain(chainItem, everyFood(), category);
+                    rows = BookPages.chain(chain.item, chain.everyFood(), category);
                 }
                 return true;
             }
@@ -833,8 +752,8 @@ public class CookBookScreen extends Screen {
             int gx = x0 + 13, gy = y0 + 62;
             if (mx >= gx && my >= gy && mx < gx + COLS * CELL && my < gy + ROWS * CELL) {
                 int idx = page * PER_PAGE + (int) ((my - gy) / CELL) * COLS + (int) ((mx - gx) / CELL);
-                if (idx < chainShown.size()) {
-                    selectChain(chainShown.get(idx).item());
+                if (idx < chain.shown.size()) {
+                    selectChain(chain.shown.get(idx).item());
                 }
                 return true;
             }
@@ -848,11 +767,10 @@ public class CookBookScreen extends Screen {
             }
             return true;       // nothing else on this page works in this mode
         }
-        for (Hit h : hits) {
-            if (h.contains(mx, my)) {
-                chainOpen(h.item());
-                return true;
-            }
+        Item icon = zones.iconAt(mx, my);
+        if (icon != null) {
+            chainOpen(icon);
+            return true;
         }
         return false;
     }
@@ -998,10 +916,7 @@ public class CookBookScreen extends Screen {
     }
 
     private void drawRight(GuiGraphics g, int mx, int my) {
-        hits.clear();
-        copyZones.clear();
-        actions.clear();
-        hints.clear();
+        zones.clear();
         int rx = rightX(), rw = rightW();
         // the tabs in the corner: the player's numbers, the goals, the food chain
         drawCorner(g, 0, "gui.cookbook.stats", panel == STATS, mx, my);
@@ -1040,7 +955,7 @@ public class CookBookScreen extends Screen {
             }
             line++;
         }
-        headerZone = new CopyZone(rx + 42, y0 + 14, rw - 54, Math.min(line, 2) * 10, ItemNames.copyable(stack));
+        headerZone = new BookZones.Zone<>(rx + 42, y0 + 14, rw - 54, Math.min(line, 2) * 10, ItemNames.copyable(stack));
         g.fill(headerZone.x(), headerZone.y() + headerZone.h() - 1, headerZone.x() + Math.min(headerZone.w(), 100), headerZone.y() + headerZone.h(), 0x802F5D8A);
         if (FoodCatalog.isFood(selected)) {
             // the star that puts this dish on the list of wishes
@@ -1060,33 +975,9 @@ public class CookBookScreen extends Screen {
         if (!history.isEmpty()) {
             g.drawString(font, "< " + Component.translatable("gui.cookbook.back").getString(), rx, y0 + 1 + 0, SOFT, false);
         }
-        // the scrolling part
-        int top = scrollTop(), bottom = scrollBottom();
-        scissor(g, rx - 2, top, rx + rw + 4, bottom);
-        int y = top - scroll;
-        int total = 0;
-        for (Row row : rows) {
-            int h = row.height(font, rw - 6);
-            if (y + h > top && y < bottom) {
-                row.draw(this, g, rx, y, rw - 6, mx, my);
-            }
-            y += h;
-            total += h;
-        }
-        g.disableScissor();
-        contentHeight = total;
-        int visible = bottom - top;
-        if (total > visible) {
-            int barH = Math.max(12, visible * visible / total);
-            int barY = top + (visible - barH) * scroll / Math.max(1, total - visible);
-            g.fill(rx + rw + 1, top, rx + rw + 3, bottom, 0xFFD9C99A);
-            g.fill(rx + rw + 1, barY, rx + rw + 3, barY + barH, 0xFF8A7650);
-        }
-        hits.removeIf(h -> h.y() + h.h() <= top || h.y() >= bottom); // icons scrolled out of the page cannot be clicked
-        copyZones.removeIf(z -> z.y() + z.h() <= top || z.y() >= bottom);
-        actions.removeIf(a -> a.y() + a.h() <= top || a.y() >= bottom);
+        drawScrollRows(g, mx, my);
         if (headerZone != null) {
-            copyZones.add(headerZone);
+            zones.copy(headerZone);
             headerZone = null;
         }
         if (copied != null && System.currentTimeMillis() - copiedAt < 2500) {
@@ -1111,14 +1002,9 @@ public class CookBookScreen extends Screen {
         BookRows.star(g, x, y, full ? BookRows.STAR_GOLD : hover ? 0xFFB9A57A : BookRows.STAR_EMPTY, full ? BookRows.STAR_GOLD_RIM : hover ? 0xFFA8946A : BookRows.STAR_EMPTY_RIM);
     }
 
-    private record Hint(int x, int y, int w, int h, Component text) {
-    }
-
-    private final List<Hint> hints = new ArrayList<>();       // parts of the right page that explain themselves under the mouse, rebuilt every frame
-
     /** Marks a part of the right page that says what it is when the mouse is on it. */
     void hint(int x, int y, int w, int h, Component text) {
-        hints.add(new Hint(x, y, w, h, text));
+        zones.hint(x, y, w, h, text);
     }
 
     /** The right page when it shows no food: the goals and collections, or the player's own numbers. */
@@ -1146,72 +1032,46 @@ public class CookBookScreen extends Screen {
         rows = panel != FOOD ? panelRows() : selected != null ? BookPages.of(selected, minecraft == null ? null : minecraft.player) : List.of();
     }
 
+    /** What the rows of the goals page and of the player's page may ask of the book. */
+    private final BookPanels.Host panelHost = new BookPanels.Host() {
+        @Override
+        public void openSet(FoodSets.FoodSet set) {
+            CookBookScreen.this.openSet(set);
+        }
+
+        @Override
+        public void track(FoodSets.FoodSet set) {
+            CookBookScreen.this.track(set);
+        }
+
+        @Override
+        public void saveCard() {
+            scroll = 0;
+            saveCard = true;
+        }
+
+        @Override
+        public void settingChanged(boolean foods) {
+            if (foods) {
+                FoodCatalog.clear();
+                DishFacts.clear();
+                reloadFoods();
+            }
+            rows = panelRows();
+        }
+    };
+
     private List<Row> panelRows() {
         if (minecraft == null || minecraft.player == null) {
             return List.of();
         }
-        return panel == GOALS ? goalRows() : statRows();
-    }
-
-    /** The dishes, whatever the left page lists at the moment, and how many of them are eaten and had. */
-    private List<FoodCatalog.Entry> dishes() {
-        return FoodCatalog.listed(CookBookConfig.HIDE_RAW_FOODS.get());
-    }
-
-    /** The goals page: what to aim for next, the collections by shelf, cookware and mod, then every goal there is. */
-    private List<Row> goalRows() {
-        List<FoodCatalog.Entry> dishes = dishes();
-        StatsCounter stats = minecraft.player.getStats();
-        int[] counts = FoodCatalog.counts(stats, dishes);
-        java.util.Map<FoodCatalog.Entry, Boolean> ate = new java.util.IdentityHashMap<>();
-        for (FoodCatalog.Entry e : dishes) {
-            ate.put(e, FoodCatalog.status(stats, e) == FoodStatus.EATEN);
+        if (panel == GOALS) {
+            BookPanels.Goals goals = BookPanels.goals(minecraft, panelHost);
+            goalsDone = goals.done();
+            goalsTotal = goals.total();
+            return goals.rows();
         }
-        List<Row> out = new ArrayList<>();
-        List<Milestones.Milestone> all = Milestones.list(dishes.size());
-        int done = 0;
-        String following = Progress.journal().tracked();
-        FoodSets.FoodSet followed = null;
-        out.add(new BookRows.HeadingRow(Component.translatable("gui.cookbook.goal_next")));
-        java.util.Set<Milestones.Track> shownTracks = new java.util.HashSet<>();
-        for (Milestones.Milestone m : all) {
-            if (Milestones.reached(m, counts[0], counts[1], dishes.size())) {
-                done++;
-            } else if (shownTracks.add(m.track())) {
-                out.add(new MilestoneRow(m, counts[0], counts[1], dishes.size()));
-            }
-        }
-        int total = all.size();
-        String[][] kinds = {{DishFacts.CATEGORY, "gui.cookbook.sets_category"}, {DishFacts.STATION, "gui.cookbook.sets_station"}, {DishFacts.MOD, "gui.cookbook.sets_mod"}};
-        for (String[] kind : kinds) {
-            List<FoodSets.FoodSet> sets = DishFacts.sets(kind[0], dishes, ate::get);
-            if (sets.isEmpty()) {
-                continue;
-            }
-            done += FoodSets.completed(sets);
-            total += sets.size();
-            out.add(new BookRows.HeadingRow(Component.translatable(kind[1], FoodSets.completed(sets), sets.size())));
-            for (FoodSets.FoodSet set : sets) {
-                boolean on = set.id().equals(following);
-                if (on) {
-                    followed = set;
-                }
-                out.add(new BookRows.SetRow(DishFacts.setName(set), set, () -> openSet(set), on, () -> track(set)));
-            }
-        }
-        if (followed != null) {
-            // the one the player is working on stands first, so that it need not be looked for
-            FoodSets.FoodSet set = followed;
-            out.add(0, new BookRows.HeadingRow(Component.translatable("gui.cookbook.tracked_set")));
-            out.add(1, new BookRows.SetRow(DishFacts.setName(set), set, () -> openSet(set), true, () -> track(set)));
-        }
-        out.add(new BookRows.HeadingRow(Component.translatable("gui.cookbook.goal_all")));
-        for (Milestones.Milestone m : all) {
-            out.add(new MilestoneRow(m, counts[0], counts[1], dishes.size()));
-        }
-        goalsDone = done;
-        goalsTotal = total;
-        return out;
+        return BookPanels.stats(minecraft, panelHost);
     }
 
     /** Follows a collection, or stops following it: the one followed stands first here and shows on the screen while playing. */
@@ -1248,97 +1108,6 @@ public class CookBookScreen extends Screen {
             search.setValue(mod);       // which filters again by itself
         } else {
             refilter();
-        }
-    }
-
-    /** The page of the player's own numbers: a card to show around, the wishes, what was tasted lately, the favourites. */
-    private List<Row> statRows() {
-        List<FoodCatalog.Entry> dishes = dishes();
-        StatsCounter stats = minecraft.player.getStats();
-        int[] counts = FoodCatalog.counts(stats, dishes);
-        java.util.Map<FoodCatalog.Entry, Boolean> ate = new java.util.IdentityHashMap<>();
-        for (FoodCatalog.Entry e : dishes) {
-            ate.put(e, FoodCatalog.status(stats, e) == FoodStatus.EATEN);
-        }
-        int setsDone = 0, setsAll = 0;
-        for (String kind : List.of(DishFacts.CATEGORY, DishFacts.STATION, DishFacts.MOD)) {
-            List<FoodSets.FoodSet> sets = DishFacts.sets(kind, dishes, ate::get);
-            setsDone += FoodSets.completed(sets);
-            setsAll += sets.size();
-        }
-        Journal journal = Progress.journal();
-        String world = minecraft.getSingleplayerServer() != null ? minecraft.getSingleplayerServer().getWorldData().getLevelName()
-                : minecraft.getCurrentServer() != null ? minecraft.getCurrentServer().name : "";
-        List<Row> out = new ArrayList<>();
-        out.add(new BookRows.CardRow(minecraft.player.getGameProfile().getName(), world, counts[0], counts[1], dishes.size(), setsDone, setsAll));
-        out.add(new BookRows.ButtonRow(Component.translatable("gui.cookbook.card_save"), () -> {
-            scroll = 0;
-            saveCard = true;
-        }));
-        // the wishes
-        List<Item> wishes = new ArrayList<>();
-        for (String id : journal.wishes()) {
-            Item item = Progress.item(id);
-            if (item != null) {
-                wishes.add(item);
-            }
-        }
-        out.add(new BookRows.HeadingRow(Component.translatable("gui.cookbook.wishes_count", wishes.size())));
-        if (wishes.isEmpty()) {
-            out.add(new BookRows.TextRow(Component.translatable("gui.cookbook.wishes_empty"), SOFT));
-        } else {
-            out.add(new BookRows.IconGridRow(wishes));
-        }
-        // tasted lately
-        out.add(new BookRows.HeadingRow(Component.translatable("gui.cookbook.latest")));
-        List<String> latest = journal.latest(8);
-        java.text.SimpleDateFormat when = new java.text.SimpleDateFormat("yyyy-MM-dd HH:mm");
-        for (String id : latest) {
-            Item item = Progress.item(id);
-            if (item != null) {
-                out.add(new BookRows.FactRow(item, Component.literal(when.format(new java.util.Date(journal.firstEaten(id))))));
-            }
-        }
-        if (latest.isEmpty()) {
-            out.add(new BookRows.TextRow(Component.translatable("gui.cookbook.latest_empty"), SOFT));
-        }
-        // eaten most often
-        List<FoodCatalog.Entry> most = new ArrayList<>();
-        for (FoodCatalog.Entry e : FoodCatalog.all()) {
-            if (Progress.timesEaten(stats, e.item()) > 0) {
-                most.add(e);
-            }
-        }
-        most.sort((a, b) -> Integer.compare(Progress.timesEaten(stats, b.item()), Progress.timesEaten(stats, a.item())));
-        out.add(new BookRows.HeadingRow(Component.translatable("gui.cookbook.most")));
-        for (FoodCatalog.Entry e : most.subList(0, Math.min(5, most.size()))) {
-            out.add(new BookRows.FactRow(e.item(), Component.translatable("gui.cookbook.most_times", Progress.timesEaten(stats, e.item()))));
-        }
-        if (most.isEmpty()) {
-            out.add(new BookRows.TextRow(Component.translatable("gui.cookbook.most_empty"), SOFT));
-        }
-        // the two switches
-        out.add(new BookRows.HeadingRow(Component.translatable("gui.cookbook.settings")));
-        out.add(new BookRows.ToggleRow(Component.translatable("gui.cookbook.setting_merge"), CookBookConfig.MERGE_SAME_NAME.get(), () -> {
-            flip(CookBookConfig.MERGE_SAME_NAME);
-            FoodCatalog.clear();
-            DishFacts.clear();
-            reloadFoods();
-            rows = panelRows();
-        }));
-        out.add(new BookRows.ToggleRow(Component.translatable("gui.cookbook.setting_hud"), CookBookConfig.WISH_HUD.get(), () -> {
-            flip(CookBookConfig.WISH_HUD);
-            rows = panelRows();
-        }));
-        return out;
-    }
-
-    private static void flip(net.minecraftforge.common.ForgeConfigSpec.BooleanValue value) {
-        try {
-            value.set(!value.get());
-            value.save();
-        } catch (RuntimeException e) {
-            com.mojang.logging.LogUtils.getLogger().warn("Chef's Codex: could not save the setting", e);
         }
     }
 
@@ -1417,25 +1186,21 @@ public class CookBookScreen extends Screen {
             }
             return;
         }
-        for (Hint h : hints) {
-            if (mx >= h.x() && mx < h.x() + h.w() && my >= h.y() && my < h.y() + h.h() && my >= scrollTop() && my < scrollBottom()) {
-                tip(g, List.of(h.text()));
-                return;
-            }
+        Component hint = zones.hintAt(mx, my, scrollTop(), scrollBottom());
+        if (hint != null) {
+            tip(g, List.of(hint));
+            return;
         }
-        for (CopyZone z : copyZones) {
-            if (z.contains(mx, my)) {
-                tip(g, List.of(Component.translatable("gui.cookbook.copy_hint", z.text())));
-                return;
-            }
+        String copy = zones.copyAt(mx, my);
+        if (copy != null) {
+            tip(g, List.of(Component.translatable("gui.cookbook.copy_hint", copy)));
+            return;
         }
-        for (Hit h : hits) {
-            if (h.contains(mx, my)) {
-                List<Component> tip = new ArrayList<>(getTooltipFromItem(minecraft, new ItemStack(h.item())));
-                tip.add(Component.translatable("gui.cookbook.click_hint").withStyle(ChatFormatting.DARK_GRAY));
-                tip(g, tip);
-                return;
-            }
+        Item icon = zones.iconAt(mx, my);
+        if (icon != null) {
+            List<Component> tip = new ArrayList<>(getTooltipFromItem(minecraft, new ItemStack(icon)));
+            tip.add(Component.translatable("gui.cookbook.click_hint").withStyle(ChatFormatting.DARK_GRAY));
+            tip(g, tip);
         }
     }
 
@@ -1555,29 +1320,26 @@ public class CookBookScreen extends Screen {
             show(history.pop());
             return true;
         }
-        for (Action a : List.copyOf(actions)) {
-            if (a.contains(mx, my)) {
-                a.run().run();
-                return true;
-            }
+        Runnable action = zones.actionAt(mx, my);
+        if (action != null) {
+            action.run();
+            return true;
         }
-        for (CopyZone z : copyZones) {
-            if (z.contains(mx, my)) {
-                if (minecraft != null) {
-                    minecraft.keyboardHandler.setClipboard(z.text());
-                }
-                copied = z.text();
-                copiedAt = System.currentTimeMillis();
-                return true;
+        String copy = zones.copyAt(mx, my);
+        if (copy != null) {
+            if (minecraft != null) {
+                minecraft.keyboardHandler.setClipboard(copy);
             }
+            copied = copy;
+            copiedAt = System.currentTimeMillis();
+            return true;
         }
-        for (Hit h : hits) {
-            if (h.contains(mx, my)) {
-                if (h.item() != selected) {
-                    select(h.item(), true);
-                }
-                return true;
+        Item icon = zones.iconAt(mx, my);
+        if (icon != null) {
+            if (icon != selected) {
+                select(icon, true);
             }
+            return true;
         }
         return false;
     }
