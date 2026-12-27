@@ -19,6 +19,11 @@ final class ClientSetup {
     }
 
     @SubscribeEvent
+    static void overlays(net.minecraftforge.client.event.RegisterGuiOverlaysEvent event) {
+        event.registerAboveAll("wishes", WishHud::render);
+    }
+
+    @SubscribeEvent
     static void reload(RegisterClientReloadListenersEvent event) {
         event.registerReloadListener((ResourceManagerReloadListener) manager -> {
             SourceTable.clear();
@@ -27,6 +32,8 @@ final class ClientSetup {
             PinyinTable.clear();
             GrayIcons.clear();
             FoodCatalog.clear();
+            DishFacts.clear();
+            HungerIcons.clear();
         });
     }
 }

@@ -16,8 +16,8 @@ class MilestonesTest {
 
     @Test
     void aBigBookGetsEveryStepAndTheAllGoals() {
-        assertEquals(List.of("eaten_1", "eaten_5", "eaten_10", "eaten_25", "eaten_50", "eaten_100", "eaten_all",
-                "obtained_10", "obtained_50", "obtained_all"), ids(Milestones.list(300)));
+        assertEquals(List.of("eaten_1", "eaten_5", "eaten_10", "eaten_25", "eaten_50", "eaten_100", "eaten_250", "eaten_all",
+                "obtained_10", "obtained_50", "obtained_200", "obtained_all"), ids(Milestones.list(300)));
     }
 
     @Test

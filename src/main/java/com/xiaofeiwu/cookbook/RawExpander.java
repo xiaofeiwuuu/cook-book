@@ -59,15 +59,25 @@ final class RawExpander<K> {
     /** The raw materials needed for {@code amount} of {@code target}, in the order they were found. */
     Map<K, Integer> expand(K target, int amount) {
         Map<K, Integer> raw = new LinkedHashMap<>();
-        walk(target, Math.max(1, amount), new HashSet<>(), 0, raw);
+        walk(target, Math.max(1, amount), new HashSet<>(), 0, raw, null);
         return raw;
     }
 
-    private void walk(K key, int amount, Set<K> path, int depth, Map<K, Integer> raw) {
+    /** How many things have to be made to get {@code target}, itself among them; 0 if it is a raw material. */
+    int steps(K target) {
+        Set<K> made = new HashSet<>();
+        walk(target, 1, new HashSet<>(), 0, new LinkedHashMap<>(), made);
+        return made.size();
+    }
+
+    private void walk(K key, int amount, Set<K> path, int depth, Map<K, Integer> raw, Set<K> made) {
         Plan<K> plan = depth >= MAX_DEPTH || path.contains(key) ? null : plan(key, path, depth);
         if (plan == null || plan.option() == null) {
             raw.merge(key, amount, Integer::sum);
             return;
+        }
+        if (made != null) {
+            made.add(key);
         }
         int crafts = (amount + plan.option().outputCount() - 1) / plan.option().outputCount();
         Map<K, Integer> needed = new LinkedHashMap<>();
@@ -76,7 +86,7 @@ final class RawExpander<K> {
         }
         path.add(key);
         for (Map.Entry<K, Integer> e : needed.entrySet()) {
-            walk(e.getKey(), e.getValue(), path, depth + 1, raw);
+            walk(e.getKey(), e.getValue(), path, depth + 1, raw, made);
         }
         path.remove(key);
     }

@@ -21,4 +21,9 @@ enum FoodStatus {
         }
         return used > 0 || crafted > 0 || pickedUp > 0 ? OBTAINED : UNSEEN;
     }
+
+    /** This, or {@code other} if that is further along. */
+    FoodStatus atLeast(FoodStatus other) {
+        return other.ordinal() > ordinal() ? other : this;
+    }
 }

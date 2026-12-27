@@ -25,7 +25,8 @@ import java.util.TreeMap;
 /**
  * The book's two commands. {@code /cookbook export} is {@link ExportWriter}'s. {@code /cookbook dump} writes what the book
  * sees to {@code cookbook-dump.txt} in the game folder: every food, which of them it lists and why, every kind of recipe
- * with how many give food, and where the book's own tables and the game no longer agree. For finding out which foods a
+ * with how many give food, where the book's own tables and the game no longer agree, and what the book read from a world
+ * by itself. {@code /cookbook learn} reads the world again. For finding out which foods a
  * pack's mods add are missing from the book, and whether the tables need to be made again after the pack changed.
  * Client only.
  */
@@ -57,6 +58,15 @@ final class DumpCommand {
                 ctx.getSource().sendFailure(Component.literal("Chef's Codex: " + e));
                 return 0;
             }
+        })).then(Commands.literal("learn").executes(ctx -> {
+            // the world is read by itself on entering it; this is for after a pack's scripts were changed and reloaded
+            if (WorldScan.start()) {
+                ctx.getSource().sendSuccess(() -> Component.translatable("message.cookbook.learn_started"), false);
+                return Command.SINGLE_SUCCESS;
+            }
+            ctx.getSource().sendFailure(Component.translatable(Minecraft.getInstance().getSingleplayerServer() == null
+                    ? "message.cookbook.learn_remote" : "message.cookbook.learn_busy"));
+            return 0;
         })));
     }
 
@@ -181,6 +191,26 @@ final class DumpCommand {
         }
         unknown.entrySet().stream().sorted((a, b) -> b.getValue() - a.getValue())
                 .forEach(e -> out.add(String.format("%-52s %5d", e.getKey(), e.getValue())));
+
+        // 6. what the book read from a world by itself
+        Learned learned = WorldScan.learned();
+        out.add("");
+        out.add("== learned from a world: " + WorldScan.file());
+        out.add("this session: " + WorldScan.lastReport);
+        out.add("in use: sources for " + learned.sources.size() + " items, " + learned.recipes.size() + " recipes the game cannot list"
+                + (learned.isEmpty() ? "" : learned.mods.equals(WorldScan.modsNow()) ? "  (read with the mods installed now)" : "  (READ WITH OTHER MODS OR VERSIONS: enter a world of your own to read it again)"));
+        Map<String, Integer> kinds = new TreeMap<>();
+        for (List<String> lines : learned.sources.values()) {
+            for (String line : lines) {
+                kinds.merge(line.contains(":") ? line.substring(0, line.indexOf(':')) : line, 1, Integer::sum);
+            }
+        }
+        out.add("lines by kind: " + kinds);
+        Map<String, Integer> stations = new TreeMap<>();
+        for (com.google.gson.JsonObject r : learned.recipes) {
+            stations.merge(r.get("station").getAsString(), 1, Integer::sum);
+        }
+        out.add("recipes by station: " + stations);
 
         Path file = FMLPaths.GAMEDIR.get().resolve("cookbook-dump.txt");
         Files.write(file, out, StandardCharsets.UTF_8);

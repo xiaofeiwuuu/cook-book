@@ -55,4 +55,23 @@ class StationsTest {
         assertFalse(s.makes("table", "sword"));
         assertEquals(0, s.count("anvil"));
     }
+
+    @Test
+    void aKindOfRecipeIsMadeAtTheBlockNamedMostLikeIt() {
+        assertEquals("ice_cream_machine", Stations.blockByName("ice_cream_making", List.of("cornet_block", "ice_cream_machine", "ice_block")));
+        assertEquals("cutting_board", Stations.blockByName("cutting", List.of("cooking_pot", "cutting_board")));
+    }
+
+    @Test
+    void noGuessWhereNothingOrTooMuchFits() {
+        assertEquals(null, Stations.blockByName("bolok_trading", List.of("warped_stone", "bolok_scale_block")));
+        assertEquals(null, Stations.blockByName("tea_brewing", List.of("tea_kettle", "tea_table")));
+    }
+
+    @Test
+    void cookwareThatMakesOneDishGetsNoTabOfItsOwn() {
+        Stations<String> s = new Stations<>(List.of("a", "b", "c", "d"), k -> k.equals("d") ? List.of("odd") : List.of("pot"));
+        assertEquals(List.of("pot"), s.names(3));
+        assertEquals(List.of("pot", "odd"), s.names());
+    }
 }

@@ -106,6 +106,37 @@ final class AchievementTracker {
                     }
                 }
             }
+            // the smaller collections: every dish of a shelf, of a cookware, of a mod
+            java.util.Map<FoodCatalog.Entry, Boolean> ate = new java.util.IdentityHashMap<>();
+            for (FoodCatalog.Entry e : foods) {
+                ate.put(e, FoodCatalog.status(player.getStats(), e) == FoodStatus.EATEN);
+            }
+            for (String kind : List.of(DishFacts.CATEGORY, DishFacts.STATION, DishFacts.MOD)) {
+                for (FoodSets.FoodSet set : DishFacts.sets(kind, foods, ate::get)) {
+                    if (set.complete() && set.id().equals(Progress.journal().tracked())) {
+                        Progress.journal().track(null);      // done: nothing left to follow
+                        DishFacts.retrack();
+                    }
+                    if (set.complete() && seen.add(set.id())) {
+                        changed = true;
+                        if (!firstTime) {
+                            mc.getToasts().addToast(new MilestoneToast(Component.translatable("milestone.cookbook.set", DishFacts.setName(set)),
+                                    new net.minecraft.world.item.ItemStack(Items.GOLDEN_CARROT)));
+                        }
+                    }
+                }
+            }
+            // when each food was first eaten, and the wishes that came true
+            Progress.noteEaten(player.getStats());
+            Journal journal = Progress.journal();
+            for (String id : List.copyOf(journal.wishes())) {
+                net.minecraft.world.item.Item item = Progress.item(id);
+                if (item != null && FoodCatalog.status(player.getStats(), item) == FoodStatus.EATEN && journal.dropWish(id)) {
+                    mc.getToasts().addToast(new MilestoneToast(Component.translatable("milestone.cookbook.wish", ItemNames.of(new net.minecraft.world.item.ItemStack(item))),
+                            new net.minecraft.world.item.ItemStack(item)));
+                }
+            }
+            Progress.save();
             announced = seen;
             if (changed) {
                 save();
@@ -126,7 +157,7 @@ final class AchievementTracker {
     }
 
     /** One list for each world (single player) or server, and each player: statistics are kept per world. */
-    private static String keyOf(Minecraft mc, LocalPlayer player) {
+    static String keyOf(Minecraft mc, LocalPlayer player) {
         String where;
         if (mc.getSingleplayerServer() != null) {
             where = "world:" + mc.getSingleplayerServer().getWorldPath(net.minecraft.world.level.storage.LevelResource.ROOT).toAbsolutePath().normalize().getParent().getFileName();

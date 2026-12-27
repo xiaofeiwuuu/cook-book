@@ -66,6 +66,23 @@ final class RecipeIndex {
         expander = null;
     }
 
+    /** Read the recipes again the next time they are asked for: the recipes the book learned by itself changed. */
+    static void invalidate() {
+        builtFor = null;
+        expander = null;
+    }
+
+    private static Map<String, Item> symbols = Map.of();
+
+    /**
+     * The block a kind of recipe is made at, as the game itself shows it when a recipe is unlocked: most mods set it to
+     * their pot or board. Null if the recipes of this kind do not say (they then show a crafting table, which says nothing).
+     */
+    static Item stationItem(String type) {
+        refresh();
+        return symbols.get(type);
+    }
+
     /** What it takes to make one of this, all the way down to what has to be found or mined. */
     static Map<Item, Integer> raw(Item item, int amount) {
         refresh();
@@ -105,6 +122,12 @@ final class RecipeIndex {
         return expander.expand(item, amount);
     }
 
+    /** How many things have to be made on the way to this item, itself among them. */
+    static int steps(Item item) {
+        raw(item, 1);
+        return expander.steps(item);
+    }
+
     private static void refresh() {
         Minecraft mc = Minecraft.getInstance();
         if (mc.level == null) {
@@ -119,7 +142,20 @@ final class RecipeIndex {
         expander = null;
         RegistryAccess access = mc.level.registryAccess();
         Map<Item, List<Entry>> index = new HashMap<>();
+        Map<String, Map<Item, Integer>> symbolVotes = new HashMap<>();
         for (Recipe<?> recipe : manager.getRecipes()) {
+            String type = typeOf(recipe);
+            Map<Item, Integer> votes = symbolVotes.computeIfAbsent(type, k -> new HashMap<>());
+            if (votes.values().stream().mapToInt(Integer::intValue).sum() < 20) {     // a few recipes of a kind are enough to tell
+                try {
+                    ItemStack symbol = recipe.getToastSymbol();
+                    if (!symbol.isEmpty()) {
+                        votes.merge(symbol.getItem(), 1, Integer::sum);
+                    }
+                } catch (RuntimeException e) {
+                    // a mod's recipe that cannot say: the others of its kind will
+                }
+            }
             ItemStack result = recipe.getResultItem(access);
             if (result.isEmpty()) {
                 continue;
@@ -129,6 +165,15 @@ final class RecipeIndex {
                 index.computeIfAbsent(result.getItem(), k -> new ArrayList<>()).add(entry);
             }
         }
+        Map<String, Item> stationItems = new HashMap<>();
+        for (Map.Entry<String, Map<Item, Integer>> e : symbolVotes.entrySet()) {
+            e.getValue().entrySet().stream().max(Map.Entry.comparingByValue()).ifPresent(best -> {
+                if (best.getKey() != net.minecraft.world.item.Items.CRAFTING_TABLE || e.getKey().equals("minecraft:crafting")) {
+                    stationItems.put(e.getKey(), best.getKey());
+                }
+            });
+        }
+        symbols = stationItems;
         addExtra(index);
         for (List<Entry> list : index.values()) {
             list.sort((a, b) -> Integer.compare(rank(a.type()), rank(b.type())));
@@ -151,6 +196,35 @@ final class RecipeIndex {
             }
         }
         usedIn = reverse;
+        java.util.Set<Item> cooked = new java.util.HashSet<>();
+        for (Map.Entry<Item, List<Entry>> e : index.entrySet()) {
+            if (!e.getKey().isEdible()) {
+                continue;
+            }
+            for (Entry recipe : e.getValue()) {
+                if (HEAT.contains(recipe.type())) {
+                    for (Slot slot : recipe.slots()) {
+                        if (slot.choices().size() <= 4) {      // one thing or its few kinds, not "anything of this tag"
+                            for (ItemStack choice : slot.choices()) {
+                                if (choice.getItem() != e.getKey()) {
+                                    cooked.add(choice.getItem());
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+        cookable = cooked;
+    }
+
+    private static final java.util.Set<String> HEAT = java.util.Set.of("minecraft:smelting", "minecraft:smoking", "minecraft:campfire_cooking");
+    private static java.util.Set<Item> cookable = java.util.Set.of();
+
+    /** True if a furnace, a smoker or a campfire turns this item into something to eat. */
+    static boolean cookable(Item item) {
+        refresh();
+        return cookable.contains(item);
     }
 
     /** What can be made with this item, straight away: the results of the recipes that use it. */
@@ -189,7 +263,8 @@ final class RecipeIndex {
 
     /**
      * Recipes of stations whose recipe class cannot tell the game its ingredients (barbecue grill, Kitchen Karrot's
-     * machines, the butcher's block...), read from {@code assets/<namespace>/cookbook_recipes/*.json} (a list of
+     * machines, the butcher's block...): the ones the book read from the recipe files of a world itself ({@link WorldScan}),
+     * and before them any written down in {@code assets/<namespace>/cookbook_recipes/*.json} (a list of
      * {@code {"result", "count", "station", "ingredients": [[item ids that will do], ...]}}). Added only where the game
      * has not already given one for that station.
      */
@@ -205,6 +280,23 @@ final class RecipeIndex {
                 com.mojang.logging.LogUtils.getLogger().warn("Chef's Codex: could not read {}", file.getKey(), e);
             }
         }
+        // then what the book read from a world by itself: the hand-made files above win where both know a recipe
+        for (com.google.gson.JsonObject json : WorldScan.learned().recipes) {
+            try {
+                addExtraEntry(index, json);
+            } catch (RuntimeException e) {
+                // an entry of an older or damaged file: the rest still counts
+            }
+        }
+    }
+
+    private static String typeOf(Recipe<?> recipe) {
+        ResourceLocation key = BuiltInRegistries.RECIPE_TYPE.getKey(recipe.getType());
+        if (key == null) {
+            // some mods never register their recipe type; the serializer is registered, and has the same name
+            key = BuiltInRegistries.RECIPE_SERIALIZER.getKey(recipe.getSerializer());
+        }
+        return key == null ? "unknown" : key.toString();
     }
 
     private static void addExtraEntry(Map<Item, List<Entry>> index, com.google.gson.JsonObject json) {
@@ -266,12 +358,7 @@ final class RecipeIndex {
         if (grouped.isEmpty()) {
             return null;
         }
-        ResourceLocation key = BuiltInRegistries.RECIPE_TYPE.getKey(recipe.getType());
-        if (key == null) {
-            // some mods never register their recipe type; the serializer is registered, and has the same name
-            key = BuiltInRegistries.RECIPE_SERIALIZER.getKey(recipe.getSerializer());
-        }
-        String type = key == null ? "unknown" : key.toString();
+        String type = typeOf(recipe);
         return new Entry(type, result.getItem(), result.getCount(), new ArrayList<>(grouped.values()), gridOf(recipe, type));
     }
 

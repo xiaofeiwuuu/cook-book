@@ -26,6 +26,14 @@ final class ClientEvents {
     static void loggedIn(ClientPlayerNetworkEvent.LoggingIn event) {
         hintPending = !CookBookConfig.HINT_SHOWN.get();
         AchievementTracker.onLogin();
+        Progress.onLogin();
+        CookBookScreen.forget();
+        WorldScan.start();     // only does anything when this game runs the world itself
+    }
+
+    @SubscribeEvent
+    static void loggedOut(ClientPlayerNetworkEvent.LoggingOut event) {
+        Progress.save();
     }
 
     @SubscribeEvent
@@ -39,6 +47,8 @@ final class ClientEvents {
             return;
         }
         AchievementTracker.tick(mc, player);
+        Progress.tick(player);
+        Crafter.tick(mc);
         while (ModKeys.OPEN.consumeClick()) {
             if (mc.screen == null) {
                 mc.setScreen(new CookBookScreen(heldFood(player)));

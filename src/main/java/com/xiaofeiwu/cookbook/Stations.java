@@ -43,6 +43,50 @@ final class Stations<K> {
         names = List.copyOf(sorted);
     }
 
+    /**
+     * The block a kind of recipe is most likely made at, going by the names alone: "ice_cream_making" is made at the
+     * "ice_cream_machine", "cutting" at the "cutting_board". It is the block whose name starts with the most of the same
+     * words, at least two of them or the whole name of the kind; null if there is none, or if two share as many.
+     *
+     * @param kind   the name of the kind of recipe, without the mod
+     * @param blocks the names of that mod's blocks
+     */
+    static String blockByName(String kind, Collection<String> blocks) {
+        String[] want = kind.split("_");
+        String best = null;
+        int bestShared = 0;
+        boolean tie = false;
+        for (String block : blocks) {
+            String[] have = block.split("_");
+            int shared = 0;
+            while (shared < want.length && shared < have.length && want[shared].equals(have[shared])) {
+                shared++;
+            }
+            if (shared > bestShared) {
+                best = block;
+                bestShared = shared;
+                tie = false;
+            } else if (shared == bestShared && shared > 0) {
+                tie = true;
+            }
+        }
+        if (bestShared < 2 && bestShared < want.length) {
+            return null;        // one word in common is not enough, unless it is the whole name: "bolok_trading" is not made at the "bolok_scale_block"
+        }
+        return tie ? null : best;
+    }
+
+    /** The cookware that makes at least {@code min} foods, the busiest first: one that makes a single dish is no way to browse. */
+    List<String> names(int min) {
+        List<String> out = new ArrayList<>();
+        for (String name : names) {
+            if (counts.get(name) >= min) {
+                out.add(name);
+            }
+        }
+        return out;
+    }
+
     /** Every cookware, the one that makes the most foods first; {@link #NONE} last, if any food has none. */
     List<String> names() {
         return names;
@@ -51,6 +95,12 @@ final class Stations<K> {
     /** How many foods are made at this one. */
     int count(String name) {
         return counts.getOrDefault(name, 0);
+    }
+
+    /** The cookware this food is made at; {@link #NONE} alone if it is made nowhere. Empty for a food that was never given. */
+    Set<String> of(K food) {
+        Set<String> set = byFood.get(food);
+        return set == null ? Set.of() : java.util.Collections.unmodifiableSet(set);
     }
 
     boolean makes(String name, K food) {

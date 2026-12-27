@@ -20,8 +20,8 @@ final class Milestones {
         }
     }
 
-    private static final int[] EATEN_STEPS = {1, 5, 10, 25, 50, 100};
-    private static final int[] OBTAINED_STEPS = {10, 50};
+    private static final int[] EATEN_STEPS = {1, 5, 10, 25, 50, 100, 250, 500, 1000, 2000, 3000};
+    private static final int[] OBTAINED_STEPS = {10, 50, 200, 1000};
 
     private Milestones() {
     }

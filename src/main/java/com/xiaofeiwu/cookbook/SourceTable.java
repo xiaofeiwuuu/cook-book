@@ -17,8 +17,9 @@ import java.util.List;
 import java.util.Map;
 
 /**
- * Where the things that cannot be crafted come from: a hand-written table, read from every resource pack's
- * {@code assets/<namespace>/cookbook_sources/*.json} so that another mod, or a resource pack, can add to it.
+ * Where the things that cannot be crafted come from. What the book read from a world by itself ({@link WorldScan}) is the
+ * base; tables written by hand, read from every resource pack's {@code assets/<namespace>/cookbook_sources/*.json}, go
+ * before it, so that the game's own items, a mod, or a resource pack can say it better.
  * Each entry is {@code "item id": ["type", "type:argument", ...]}; {@code mob} takes an entity and {@code trade} a villager
  * profession, every other type is a line of text in the language file ({@code source.cookbook.<type>}).
  */
@@ -59,6 +60,24 @@ final class SourceTable {
         List<String> entries = load().getOrDefault(BuiltInRegistries.ITEM.getKey(item), List.of());
         for (String entry : entries) {
             if (!entry.startsWith("craft")) {
+                return true;
+            }
+        }
+        return false;
+    }
+
+    /** Ways of coming by a thing that say nothing about what it is: bread lies in chests too. */
+    private static final java.util.Set<String> NOT_NATURE = java.util.Set.of("chest", "chests", "loot_chest", "trade", "wandering_trader", "note");
+
+    /**
+     * True if the item is taken from the world as it is: dropped by a mob, harvested, mined, caught. An edible thing of
+     * that kind is an ingredient, not a dish, even where some recipe also gives it (a butcher's block gives raw beef).
+     */
+    static boolean foundInNature(Item item) {
+        for (String entry : load().getOrDefault(BuiltInRegistries.ITEM.getKey(item), List.of())) {
+            int colon = entry.indexOf(':');
+            String type = colon < 0 ? entry : entry.substring(0, colon);
+            if (!type.startsWith("craft") && !NOT_NATURE.contains(type)) {
                 return true;
             }
         }
@@ -119,7 +138,8 @@ final class SourceTable {
         return switch (type) {
             case "mob", "lay" -> Component.translatable("source.cookbook." + type,
                     BuiltInRegistries.ENTITY_TYPE.getOptional(new ResourceLocation(arg)).map(t -> t.getDescription()).orElse(Component.literal(arg)));
-            case "trade" -> Component.translatable("source.cookbook.trade", Component.translatable("entity.minecraft.villager." + arg));
+            case "trade" -> Component.translatable("source.cookbook.trade", profession(arg));
+            case "chests" -> describeChests(arg);
             case "harvest" -> Component.translatable("source.cookbook.harvest",
                     BuiltInRegistries.BLOCK.getOptional(new ResourceLocation(arg)).map(b -> b.getName()).orElse(Component.literal(arg)));
             case "cp" -> describeCrockPot(arg);
@@ -129,6 +149,68 @@ final class SourceTable {
             case "catch" -> describeCatch(arg);
             default -> Component.translatable("source.cookbook." + type);
         };
+    }
+
+    /** A villager's trade, by the name the game shows over its trades; a mod's is {@code namespace:name}. */
+    private static Component profession(String arg) {
+        String key = "entity.minecraft.villager." + arg.replace(':', '.');
+        if (net.minecraft.client.resources.language.I18n.exists(key)) {
+            return Component.translatable(key);
+        }
+        return Component.literal(arg.substring(arg.indexOf(':') + 1).replace('_', ' '));
+    }
+
+    /**
+     * Chest loot tables as places: the game's own structures by name, a mod's as "structures of that mod", since a loot
+     * table says what is in a chest and not what the building around it is called. A last {@code +} means there are more.
+     */
+    private static Component describeChests(String arg) {
+        List<String> seen = new ArrayList<>();
+        net.minecraft.network.chat.MutableComponent list = Component.empty();
+        boolean more = false;
+        for (String id : arg.split(",")) {
+            if (id.equals("+")) {
+                more = true;
+                continue;
+            }
+            int colon = id.indexOf(':');
+            String ns = colon < 0 ? "minecraft" : id.substring(0, colon);
+            String key = chestKey(id.substring(colon + 1));
+            Component name;
+            String token;
+            if (ns.equals("minecraft") && key != null) {
+                token = key;
+                name = Component.translatable(key);
+            } else {
+                String mod = net.minecraftforge.fml.ModList.get().getModContainerById(ns).map(c -> c.getModInfo().getDisplayName()).orElse(ns);
+                token = "mod " + mod;
+                name = Component.translatable("chest.cookbook.of_mod", mod);
+            }
+            if (!seen.contains(token)) {
+                list.append(seen.isEmpty() ? Component.empty() : Component.literal("\u3001")).append(name);
+                seen.add(token);
+            }
+        }
+        return Component.translatable(more ? "source.cookbook.chests_more" : "source.cookbook.chests", list);
+    }
+
+    /** The language key for a chest table's structure: {@code chests/shipwreck_supply} is a shipwreck. Null if it has no name. */
+    private static String chestKey(String path) {
+        String name = path.startsWith("chests/") ? path.substring(7) : path;
+        if (name.startsWith("village/")) {
+            name = "village";
+        }
+        while (true) {
+            String key = "chest.cookbook." + name.replace('/', '.');
+            if (net.minecraft.client.resources.language.I18n.exists(key)) {
+                return key;
+            }
+            int cut = name.lastIndexOf('_');
+            if (cut <= 0) {
+                return null;
+            }
+            name = name.substring(0, cut);
+        }
     }
 
     /** The biomes a plant or block generates in, by the names the game shows, the familiar ones first and at most eight of them. */
@@ -286,6 +368,25 @@ final class SourceTable {
             } catch (Exception ex) {
                 // one bad file from a resource pack must not take the book down with it
                 com.mojang.logging.LogUtils.getLogger().warn("Chef's Codex: could not read {}", file.getKey(), ex);
+            }
+        }
+        // what the book read from a world by itself fills in what nobody wrote down, and names the chests where a table
+        // only says "in chests"; an item somebody described by hand keeps that description
+        for (Map.Entry<String, List<String>> e : WorldScan.learned().sources.entrySet()) {
+            ResourceLocation id = ResourceLocation.tryParse(e.getKey());
+            if (id == null || !BuiltInRegistries.ITEM.containsKey(id)) {
+                continue;
+            }
+            List<String> known = loaded.get(id);
+            if (known == null || known.isEmpty()) {
+                loaded.put(id, new ArrayList<>(e.getValue()));
+            } else if (known.contains("loot_chest")) {
+                for (String line : e.getValue()) {
+                    if (line.startsWith("chests:")) {
+                        known.set(known.indexOf("loot_chest"), line);
+                        break;
+                    }
+                }
             }
         }
         // a loot table is not always an entity or a block (a mod's "random item" tables, for one): drop what points at nothing

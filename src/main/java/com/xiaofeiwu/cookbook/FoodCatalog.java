@@ -27,8 +27,11 @@ final class FoodCatalog {
     // Working these lists out means going through every item of the game, so they are kept: the first until the resources
     // reload (names, shelves and spellings come from them), the second also until the recipes change.
     private static List<Entry> all;
+    private static List<Entry> every;
     private static List<Entry> made;
+    private static List<Entry> raw;
     private static int madeForRecipes = -1;
+    private static java.util.Map<Item, List<Item>> sameName = java.util.Map.of();
 
     private FoodCatalog() {
     }
@@ -36,7 +39,26 @@ final class FoodCatalog {
     /** Forget the lists: a language, a resource pack or one of the book's tables changed. */
     static void clear() {
         all = null;
+        every = null;
         made = null;
+        raw = null;
+    }
+
+    /**
+     * The foods that go by the same name as this one, itself among them: the list has one place for them all, and the
+     * page says which is which. Just the item for a name of its own, or for something that is no food.
+     */
+    static List<Item> sameName(Item item) {
+        all();
+        return sameName.getOrDefault(item, List.of(item));
+    }
+
+    /**
+     * The foods that share this one's place in the list and are counted as one with it: those of its name, or just
+     * itself where the player chose to have every food counted.
+     */
+    static List<Item> counted(Item item) {
+        return CookBookConfig.MERGE_SAME_NAME.get() ? sameName(item) : List.of(item);
     }
 
     /** One item as an entry of the book, for the ones that are not on the list of foods: an ingredient such as wheat. */
@@ -65,37 +87,76 @@ final class FoodCatalog {
                 String name = ItemNames.plain(stack);
                 String id = BuiltInRegistries.ITEM.getKey(item).toString().toLowerCase(Locale.ROOT);
                 FoodProperties props = stack.getFoodProperties(null);
-                FoodCategory category = FoodCategory.classify(id, props != null && props.isMeat(), stack.is(ItemTags.FISHES), CategoryTable.overrides());
+                FoodCategory category = FoodCategory.classify(id, name, props != null && props.isMeat(), stack.is(ItemTags.FISHES),
+                        stack.getUseAnimation() == net.minecraft.world.item.UseAnim.DRINK, CategoryTable.overrides());
                 list.add(new Entry(item, name, name.toLowerCase(Locale.ROOT), id, item != Items.CAKE, category, Pinyin.keys(name, PinyinTable.get())));
             }
         }
         all = List.copyOf(list);
+        java.util.Map<Item, String> names = new java.util.HashMap<>();
+        List<Item> items = new ArrayList<>();
+        for (Entry e : list) {
+            names.put(e.item(), e.name());
+            items.add(e.item());
+        }
+        sameName = SameName.groups(items, names::get);
         return all;
     }
 
     /**
-     * The foods the book lists. With {@code hideRaw} only the ones that have to be made: something with a recipe
-     * (crafting, smelting, smoking, campfire, or any kind a mod adds), or that the source table marks as made by hand.
-     * Raw beef, raw cod and apples have none, so they are left out; they still show up as ingredients, one click away.
+     * The foods the book lists and counts. With {@code hideRaw} only the dishes: something with a recipe (crafting,
+     * smelting, smoking, campfire, or any kind a mod adds) or that the source table marks as made by hand, and that is
+     * not found in the world as it is. Raw beef, raw cod and apples are left out; they are {@link #ingredients()}.
      */
     static List<Entry> listed(boolean hideRaw) {
-        List<Entry> every = all();
+        List<Entry> each = all();
         if (!hideRaw) {
+            if (every == null) {
+                every = onePerName(each, e -> true);
+            }
             return every;
         }
         int recipes = RecipeIndex.version();
         if (made != null && madeForRecipes == recipes) {
             return made;
         }
-        List<Entry> list = new ArrayList<>();
-        for (Entry e : every) {
-            if (!RecipeIndex.recipesFor(e.item()).isEmpty() || SourceTable.madeByHand(e.item())) {
-                list.add(e);
-            }
-        }
-        made = List.copyOf(list);
+        made = onePerName(each, FoodCatalog::dish);
+        raw = onePerName(each, e -> !dish(e));
         madeForRecipes = recipes;
         return made;
+    }
+
+    /**
+     * A dish is something somebody has to make, and that is not simply taken from the world: bread, a stew, a steak. Raw
+     * beef and apples can be eaten, but they are what dishes are made of. So is what is called raw and can be cooked,
+     * however it was made: minced meat, a raw patty.
+     */
+    private static boolean dish(Entry e) {
+        if (RecipeIndex.cookable(e.item()) && FoodCategory.looksRaw(e.name(), e.idLower())) {
+            return false;       // raw minced beef comes out of a grinder, and is still something to cook, not to serve
+        }
+        return (!RecipeIndex.recipesFor(e.item()).isEmpty() || SourceTable.madeByHand(e.item())) && !SourceTable.foundInNature(e.item());
+    }
+
+    /** What can be eaten but is no dish: raw meat, fruit, anything found, caught or harvested. The book keeps them on a page of their own. */
+    static List<Entry> ingredients() {
+        listed(true);
+        return raw;
+    }
+
+    /** One entry for each name: foods of the same name share a place on the list, the one that is {@code wanted} standing for them. */
+    private static List<Entry> onePerName(List<Entry> each, java.util.function.Predicate<Entry> wanted) {
+        java.util.Map<Item, Entry> byItem = new java.util.HashMap<>();
+        List<Item> items = new ArrayList<>();
+        for (Entry e : each) {
+            byItem.put(e.item(), e);
+            items.add(e.item());
+        }
+        List<Entry> out = new ArrayList<>();
+        for (Item item : SameName.representatives(items, CookBookConfig.MERGE_SAME_NAME.get() ? sameName : java.util.Map.of(), i -> wanted.test(byItem.get(i)), i -> wanted.test(byItem.get(i)))) {
+            out.add(byItem.get(item));
+        }
+        return List.copyOf(out);
     }
 
     /** {eaten, obtained}: how many of these foods have been eaten, and how many have been had at all (eaten counts as had). */
@@ -119,19 +180,26 @@ final class FoodCatalog {
 
     /** From the statistics the game already keeps, so it is right for a world that was started long ago. */
     static FoodStatus status(StatsCounter stats, Entry entry) {
-        return status(stats, entry.item(), entry.eatable());
+        return status(stats, entry.item());
     }
 
-    /** The same for any food, on the list or not (a raw one reached through a recipe). */
+    /**
+     * The same for any food, on the list or not (a raw one reached through a recipe). Foods of one name count as one:
+     * whoever drank the strong green tea has had green tea.
+     */
     static FoodStatus status(StatsCounter stats, Item item) {
-        return status(stats, item, item != Items.CAKE);
+        return SameName.best(counted(item), i -> statusOfOne(stats, i));
     }
 
-    private static FoodStatus status(StatsCounter stats, Item item, boolean eatable) {
-        return FoodStatus.of(
-                stats.getValue(Stats.ITEM_USED.get(item)),
-                stats.getValue(Stats.ITEM_CRAFTED.get(item)),
-                stats.getValue(Stats.ITEM_PICKED_UP.get(item)),
-                eatable);
+    /**
+     * A cake is eaten as a block, slice by slice: the game counts the slices apart, and using the item only puts it down.
+     * What was seen in the player's inventory was had, whatever the statistics say: they miss what came from a chest.
+     */
+    private static FoodStatus statusOfOne(StatsCounter stats, Item item) {
+        int used = stats.getValue(Stats.ITEM_USED.get(item));
+        FoodStatus s = item == Items.CAKE
+                ? FoodStatus.of(Progress.timesEaten(stats, item), stats.getValue(Stats.ITEM_CRAFTED.get(item)) + used, stats.getValue(Stats.ITEM_PICKED_UP.get(item)), true)
+                : FoodStatus.of(used, stats.getValue(Stats.ITEM_CRAFTED.get(item)), stats.getValue(Stats.ITEM_PICKED_UP.get(item)), true);
+        return s == FoodStatus.UNSEEN && Progress.seen(item) ? FoodStatus.OBTAINED : s;
     }
 }

@@ -38,7 +38,7 @@ final class BookPages {
             FoodProperties props = stack.getFoodProperties(player);
             if (props != null) {
                 float saturation = props.getNutrition() * props.getSaturationModifier() * 2.0F;
-                out.add(new TextRow(Component.translatable("gui.cookbook.hunger", props.getNutrition(), String.format(Locale.ROOT, "%.1f", saturation)), INK));
+                out.add(new BookRows.HungerRow(props.getNutrition(), saturation));
                 for (Pair<MobEffectInstance, Float> e : props.getEffects()) {
                     MobEffectInstance effect = e.getFirst();
                     int seconds = effect.getDuration() / 20;
@@ -46,6 +46,20 @@ final class BookPages {
                             String.format(Locale.ROOT, "%d:%02d", seconds / 60, seconds % 60), Math.round(e.getSecond() * 100)), SOFT));
                 }
             }
+        }
+        if (FoodCatalog.isFood(item) && !RecipeIndex.recipesFor(item).isEmpty()) {
+            Difficulty.Rating rating = DishFacts.rating(item);
+            out.add(new BookRows.StarsRow(rating));
+            out.add(new BookRows.LarderRow(item));
+            out.add(new BookRows.TrackRow(item));
+        }
+        List<Item> sameName = FoodCatalog.sameName(item);
+        if (sameName.size() > 1) {
+            // one place on the list for all of them; here is which one this page is about, and the way to the others
+            String mod = SourceTable.modName(item);
+            out.add(new TextRow(Component.translatable("gui.cookbook.same_name", sameName.size(),
+                    mod == null ? Component.translatable("gui.cookbook.vanilla") : Component.literal(mod)), SOFT));
+            out.add(new IconGridRow(sameName, item));
         }
         List<RecipeIndex.Entry> recipes = RecipeIndex.recipesFor(item);
         out.add(new HeadingRow(Component.translatable("gui.cookbook.how")));
@@ -60,7 +74,7 @@ final class BookPages {
                 label = label.copy().append(" \u00b7 ").append(Component.translatable(r.grid() == null || r.grid().ordered() ? "gui.cookbook.shaped" : "gui.cookbook.shapeless"));
             }
             out.add(new TextRow(label, SOFT));
-            out.add(r.grid() != null ? new GridRow(r.grid(), r.result(), r.resultCount()) : new IconsRow(r.slots()));
+            out.add(r.grid() != null ? new GridRow(r.grid(), r.result(), r.resultCount(), crafting) : new IconsRow(r.slots()));
             if (r.resultCount() > 1) {
                 out.add(new TextRow(Component.translatable("gui.cookbook.makes", r.resultCount()), SOFT));
             }
@@ -96,6 +110,18 @@ final class BookPages {
                     out.add(new RawRow(e.getKey(), e.getValue(), from, unknown ? SourceTable.modName(e.getKey()) : null));
                 }
             }
+        }
+        return out;
+    }
+
+    /** The names of these items in a row, as they are said in a sentence: "sugar, egg". */
+    static Component names(List<Item> items) {
+        net.minecraft.network.chat.MutableComponent out = Component.empty();
+        for (int i = 0; i < items.size(); i++) {
+            if (i > 0) {
+                out.append(Component.translatable("gui.cookbook.list_comma"));
+            }
+            out.append(ItemNames.of(new ItemStack(items.get(i))));
         }
         return out;
     }

@@ -20,8 +20,9 @@ import java.util.Map;
  * The name of the place a recipe is made at (a pot, a grill, a crafting table). The table in
  * {@code assets/<namespace>/cookbook_stations/*.json} says which block each recipe type belongs to ({@code "type": ["block id", ...]},
  * the first that exists is used) and the name is that block's name in the game's own language, which is what the player
- * sees on the block. Without an entry: a block or item with the same id as the recipe type, then a language entry of ours,
- * and only then the plain id. Client only.
+ * sees on the block. Without an entry, which is the usual case: a language entry of ours, then the block the recipes of that
+ * type name themselves as the place they are made at, then a block or item with the same id as the recipe type, and only
+ * then the mod's name and the type's. Client only.
  */
 final class RecipeStations {
 
@@ -41,13 +42,36 @@ final class RecipeStations {
                 return name;
             }
         }
+        // the mod's own name for it, where it has one: the title of the cookware's window
+        String own = "container." + typeId.replace(':', '.').replace('/', '.');
+        if (I18n.exists(own)) {
+            return Component.translatable(own);
+        }
         String key = "recipe.cookbook." + typeId.replace(':', '.').replace('/', '.');
         if (I18n.exists(key)) {
             return Component.translatable(key);
         }
+        net.minecraft.world.item.Item symbol = RecipeIndex.stationItem(typeId);
+        if (symbol != null) {
+            return symbol.getDescription();
+        }
         Component same = nameOf(typeId);
         if (same != null) {
             return same;
+        }
+        // a block of the same mod with nearly the same name: "ice_cream_making" is made at the "ice_cream_machine"
+        if (typeId.contains(":")) {
+            String mod = typeId.substring(0, typeId.indexOf(':'));
+            List<String> blocks = new ArrayList<>();
+            for (ResourceLocation block : BuiltInRegistries.BLOCK.keySet()) {
+                if (block.getNamespace().equals(mod)) {
+                    blocks.add(block.getPath());
+                }
+            }
+            String guess = Stations.blockByName(typeId.substring(typeId.indexOf(':') + 1), blocks);
+            if (guess != null) {
+                return BuiltInRegistries.BLOCK.get(new ResourceLocation(mod, guess)).getName();
+            }
         }
         // nothing known: the mod's name and the type's own name in words, not "namespace:path"
         String ns = typeId.contains(":") ? typeId.substring(0, typeId.indexOf(':')) : "minecraft";

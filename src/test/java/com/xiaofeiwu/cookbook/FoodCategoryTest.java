@@ -58,4 +58,46 @@ class FoodCategoryTest {
         assertEquals(FoodCategory.SEAFOOD, FoodCategory.byName("seafood"));
         assertNull(FoodCategory.byName("nonsense"));
     }
+
+    @Test
+    void aChineseNameGoesByItsLastWord() {
+        assertEquals(FoodCategory.SOUP, FoodCategory.byChineseName("鱼汤"));
+        assertEquals(FoodCategory.STAPLE, FoodCategory.byChineseName("牛肉面"));
+        assertEquals(FoodCategory.BAKED, FoodCategory.byChineseName("苹果派"));
+        assertEquals(FoodCategory.SEAFOOD, FoodCategory.byChineseName("烤鳕鱼片"));
+        assertEquals(FoodCategory.SEASONING, FoodCategory.byChineseName("草莓果酱"));
+    }
+
+    @Test
+    void theLongerWordWinsWhereTwoEndTogether() {
+        assertEquals(FoodCategory.DRINK, FoodCategory.byChineseName("牛奶"));
+        assertEquals(FoodCategory.SWEET, FoodCategory.byChineseName("红豆羊羹"));
+    }
+
+    @Test
+    void aStewIsAStewWhateverGoesIntoIt() {
+        assertEquals(FoodCategory.SOUP, FoodCategory.byChineseName("土豆炖牛肉"));
+        assertEquals(FoodCategory.STAPLE, FoodCategory.byChineseName("鱼汤面"));
+    }
+
+    @Test
+    void aNameWithoutAnyOfTheWordsFallsBackOnTheId() {
+        assertEquals(null, FoodCategory.byChineseName("Slop Bowl"));
+        assertEquals(FoodCategory.SOUP, FoodCategory.classify("mod:mystery_stew", "Slop Bowl", false, false, false, java.util.Map.of()));
+        assertEquals(FoodCategory.DRINK, FoodCategory.classify("mod:mystery", "Mystery", false, false, true, java.util.Map.of()));
+    }
+
+    @Test
+    void whatIsSortedByHandStaysWhereItWasPut() {
+        assertEquals(FoodCategory.SWEET, FoodCategory.classify("mod:fish_candy", "鱼汤", false, false, false, java.util.Map.of("mod:fish_candy", FoodCategory.SWEET)));
+    }
+
+    @Test
+    void aFoodThatCallsItselfRawLooksRaw() {
+        assertEquals(true, FoodCategory.looksRaw("Raw Ground Rabbit", "butchercraft:ground_rabbit"));
+        assertEquals(true, FoodCategory.looksRaw("\u751f\u788e\u725b\u8089", "butchercraft:ground_beef"));
+        assertEquals(true, FoodCategory.looksRaw("Patty", "mod:raw_patty"));
+        assertEquals(false, FoodCategory.looksRaw("Strawberry Cake", "mod:strawberry_cake"));
+        assertEquals(false, FoodCategory.looksRaw("\u70e4\u725b\u6392", "mod:drawn_butter"));
+    }
 }
