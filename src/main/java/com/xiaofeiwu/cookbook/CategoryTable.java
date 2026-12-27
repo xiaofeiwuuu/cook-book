@@ -12,7 +12,8 @@ import java.util.Map;
 
 /**
  * Foods sorted by hand: read from every resource pack's {@code assets/<namespace>/cookbook_categories/*.json}, each file
- * {@code {"item id": "baked" | "soup" | "sweet" | "meat" | "fish" | "produce" | "other"}}. They win over the automatic sorting,
+ * {@code {"item id": "shelf"}}, the shelf being one of {@link FoodCategory} in lower case ({@code "baked"}, {@code "soup"},
+ * {@code "seafood"}...). They win over the automatic sorting,
  * so another mod, or a resource pack, can correct a food that was put on the wrong shelf. Client only.
  */
 final class CategoryTable {

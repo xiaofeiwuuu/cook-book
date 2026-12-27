@@ -33,6 +33,12 @@ final class SourceTable {
     static void clear() {
         table = null;
         RecipeIndex.reset();
+        FoodCatalog.clear();   // which foods are "made by hand" comes from this table
+    }
+
+    /** Every item id the table has an entry for, for checking the table against the game. */
+    static java.util.Set<ResourceLocation> ids() {
+        return java.util.Collections.unmodifiableSet(load().keySet());
     }
 
     /** One line for each place the item is found. Empty if nothing is known. */
@@ -85,6 +91,25 @@ final class SourceTable {
             }
         }
         return false;
+    }
+
+    /** The entries that say a food is made by hand at some cookware, and the recipe type that cookware is known by. */
+    private static final Map<String, String> HAND_STATIONS = Map.of(
+            "craft_crockpot", "crockpot:crock_pot_cooking",
+            "craft_suspicious_stew", "minecraft:crafting");
+
+    /**
+     * Where a food that is made by hand is made, as the recipe type of that cookware, or null if the table does not say:
+     * a note such as "cut it with a knife" names no cookware.
+     */
+    static String handStation(Item item) {
+        for (String entry : load().getOrDefault(BuiltInRegistries.ITEM.getKey(item), List.of())) {
+            String type = HAND_STATIONS.get(entry);
+            if (type != null) {
+                return type;
+            }
+        }
+        return null;
     }
 
     static Component describe(String entry) {

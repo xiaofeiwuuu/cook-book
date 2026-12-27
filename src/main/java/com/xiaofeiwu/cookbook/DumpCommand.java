@@ -23,9 +23,11 @@ import java.util.Map;
 import java.util.TreeMap;
 
 /**
- * {@code /cookbook dump}: writes what the book sees (every food, which of them it lists and why, and every kind of recipe
- * with how many give food) to {@code cookbook-dump.txt} in the game folder. For finding out which foods a pack's mods add
- * are missing from the book, and why. Client only.
+ * The book's two commands. {@code /cookbook export} is {@link ExportWriter}'s. {@code /cookbook dump} writes what the book
+ * sees to {@code cookbook-dump.txt} in the game folder: every food, which of them it lists and why, every kind of recipe
+ * with how many give food, and where the book's own tables and the game no longer agree. For finding out which foods a
+ * pack's mods add are missing from the book, and whether the tables need to be made again after the pack changed.
+ * Client only.
  */
 @Mod.EventBusSubscriber(modid = CookBookMod.MODID, value = Dist.CLIENT, bus = Mod.EventBusSubscriber.Bus.FORGE)
 final class DumpCommand {
@@ -56,6 +58,22 @@ final class DumpCommand {
                 return 0;
             }
         })));
+    }
+
+    private static void staleSection(List<String> out, String table, java.util.Collection<String> ids) {
+        TableCheck.Report report = TableCheck.check(ids,
+                ns -> ns.equals("minecraft") || net.minecraftforge.fml.ModList.get().isLoaded(ns),
+                id -> {
+                    ResourceLocation rl = ResourceLocation.tryParse(id);
+                    return rl != null && BuiltInRegistries.ITEM.containsKey(rl);
+                });
+        out.add(table + ": " + ids.size() + " ids, " + report.stale().size() + " out of date");
+        for (String id : report.stale()) {
+            out.add("  STALE " + id);
+        }
+        if (!report.absentMods().isEmpty()) {
+            out.add("  for mods that are not installed (nothing to fix): " + report.absentMods());
+        }
     }
 
     private static Path write() throws Exception {
@@ -135,6 +153,35 @@ final class DumpCommand {
             }
             out.add(String.format("%-7s %-8s %s  %s  %s", isListed ? "LISTED" : "hidden", e.category(), e.idLower(), kinds, producedBy.getOrDefault(e.item(), java.util.Set.of())));
         }
+        // 4. the tables against the game: lines left behind by an item that is gone
+        out.add("");
+        out.add("== tables out of date: ids the tables name that the game does not have");
+        List<String> sourceIds = new ArrayList<>();
+        SourceTable.ids().forEach(id -> sourceIds.add(id.toString()));
+        staleSection(out, "cookbook_sources", sourceIds);
+        staleSection(out, "cookbook_categories", CategoryTable.overrides().keySet());
+
+        // 5. the game against the tables: what a listed food needs that the book cannot say where to find
+        out.add("");
+        out.add("== missing from the tables: raw materials of listed foods with no known source  (how many foods need it)");
+        Map<String, Integer> unknown = new TreeMap<>();
+        for (FoodCatalog.Entry e : listed) {
+            if (RecipeIndex.recipesFor(e.item()).isEmpty()) {
+                continue;
+            }
+            for (net.minecraft.world.item.Item raw : RecipeIndex.raw(e.item(), 1).keySet()) {
+                ResourceLocation id = BuiltInRegistries.ITEM.getKey(raw);
+                if (!id.getNamespace().equals("minecraft") && SourceTable.sourcesOf(raw).isEmpty()) {
+                    unknown.merge(id.toString(), 1, Integer::sum);
+                }
+            }
+        }
+        if (unknown.isEmpty()) {
+            out.add("none");
+        }
+        unknown.entrySet().stream().sorted((a, b) -> b.getValue() - a.getValue())
+                .forEach(e -> out.add(String.format("%-52s %5d", e.getKey(), e.getValue())));
+
         Path file = FMLPaths.GAMEDIR.get().resolve("cookbook-dump.txt");
         Files.write(file, out, StandardCharsets.UTF_8);
         return file;
