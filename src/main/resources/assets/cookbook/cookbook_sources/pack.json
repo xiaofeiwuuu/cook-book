@@ -1,0 +1,5616 @@
+{
+"abnormals_delight:chocolate_cake_slice": [
+"chest:丛林神庙"
+],
+"alexscaves:amber": [
+"loot_chest"
+],
+"alexscaves:amber_curiosity": [
+"harvest:alexscaves:amber"
+],
+"alexscaves:ancient_sapling": [
+"harvest:alexscaves:ancient_leaves",
+"harvest:alexscaves:potted_ancient_sapling"
+],
+"alexscaves:archaic_vine": [
+"harvest:alexscaves:archaic_vine_plant"
+],
+"alexscaves:bioluminesscence": [
+"mob:alexscaves:gossamer_worm"
+],
+"alexscaves:block_of_chocolate": [
+"harvest:alexscaves:block_of_frosted_chocolate"
+],
+"alexscaves:caramel": [
+"mob:alexscaves:caramel_cube"
+],
+"alexscaves:chocolate_ice_cream_scoop": [
+"mob:alexscaves:licowitch",
+"harvest:alexscaves:chocolate_ice_cream"
+],
+"alexscaves:curly_fern": [
+"harvest:alexscaves:potted_curly_fern"
+],
+"alexscaves:dark_tatters": [
+"mob:alexscaves:underzealot",
+"mob:alexscaves:watcher"
+],
+"alexscaves:dinosaur_chop": [
+"mob:alexscaves:atlatitan",
+"mob:alexscaves:grottoceratops"
+],
+"alexscaves:dinosaur_nugget": [
+"loot_chest"
+],
+"alexscaves:fiddlehead": [
+"harvest:alexscaves:potted_fiddlehead"
+],
+"alexscaves:flytrap": [
+"harvest:alexscaves:potted_flytrap"
+],
+"alexscaves:galena": [
+"harvest:alexscaves:energized_galena_azure",
+"harvest:alexscaves:energized_galena_neutral"
+],
+"alexscaves:gelatin_red": [
+"mob:alexscaves:gummy_bear"
+],
+"alexscaves:gingerbread_crumbs": [
+"mob:alexscaves:gingerbread_man"
+],
+"alexscaves:green_soylent": [
+"mob:alexscaves:brainiac"
+],
+"alexscaves:guano": [
+"mob:alexscaves:vesper",
+"harvest:alexscaves:guano_block",
+"harvest:alexscaves:guano_layer"
+],
+"alexscaves:heavy_bone": [
+"mob:alexscaves:atlatitan",
+"mob:alexscaves:relicheirus"
+],
+"alexscaves:immortal_embryo": [
+"mob:alexscaves:hullbreaker"
+],
+"alexscaves:lanternfish": [
+"mob:alexscaves:lanternfish"
+],
+"alexscaves:pewen_sapling": [
+"harvest:alexscaves:pewen_branch",
+"harvest:alexscaves:pewen_pines"
+],
+"alexscaves:pewen_sign": [
+"harvest:alexscaves:pewen_wall_sign"
+],
+"alexscaves:pine_nuts": [
+"harvest:alexscaves:pewen_branch",
+"harvest:alexscaves:pewen_pines"
+],
+"alexscaves:primordial_helmet": [
+"loot_chest"
+],
+"alexscaves:pure_darkness": [
+"mob:alexscaves:forsaken"
+],
+"alexscaves:purple_soda_bottle": [
+"loot_chest"
+],
+"alexscaves:radgill": [
+"mob:alexscaves:radgill"
+],
+"alexscaves:radon_bottle": [
+"loot_chest"
+],
+"alexscaves:sea_glass_shards": [
+"mob:alexscaves:hullbreaker",
+"harvest:alexscaves:muck"
+],
+"alexscaves:sea_pig": [
+"mob:alexscaves:sea_pig"
+],
+"alexscaves:slam": [
+"loot_chest"
+],
+"alexscaves:spelunkie": [
+"loot_chest"
+],
+"alexscaves:sulfur_dust": [
+"harvest:alexscaves:sulfur",
+"harvest:alexscaves:sulfur_bud_large"
+],
+"alexscaves:sweet_puff": [
+"mob:alexscaves:candicorn"
+],
+"alexscaves:sweetberry_ice_cream_scoop": [
+"mob:alexscaves:licowitch",
+"harvest:alexscaves:sweetberry_ice_cream"
+],
+"alexscaves:sweetish_fish_red": [
+"mob:alexscaves:gummy_bear",
+"mob:alexscaves:sweetish_fish"
+],
+"alexscaves:tectonic_shard": [
+"mob:alexscaves:luxtructosaurus"
+],
+"alexscaves:thin_bone": [
+"harvest:cavedelight:roasted_dino_chop"
+],
+"alexscaves:thornwood_branch": [
+"harvest:alexscaves:potted_thornwood_branch"
+],
+"alexscaves:thornwood_sign": [
+"harvest:alexscaves:thornwood_wall_sign"
+],
+"alexscaves:tough_hide": [
+"mob:alexscaves:grottoceratops"
+],
+"alexscaves:toxic_paste": [
+"mob:alexscaves:gammaroach"
+],
+"alexscaves:tree_star": [
+"loot_chest"
+],
+"alexscaves:trilocaris_tail": [
+"mob:alexscaves:trilocaris"
+],
+"alexscaves:tripodfish": [
+"mob:alexscaves:tripodfish"
+],
+"alexscaves:uranium": [
+"mob:alexscaves:tremorzilla",
+"harvest:alexscaves:radrock_uranium_ore"
+],
+"alexscaves:uranium_shard": [
+"mob:alexscaves:tremorzilla"
+],
+"alexscaves:vanilla_ice_cream_scoop": [
+"mob:alexscaves:licowitch",
+"harvest:alexscaves:vanilla_ice_cream"
+],
+"alexscaves:vesper_wing": [
+"mob:alexscaves:vesper"
+],
+"alexsmobs:acacia_blossom": [
+"harvest:alexsmobsdelight:acacia_blossom_block"
+],
+"alexsmobs:banana": [
+"harvest:alexsmobsdelight:banana_block"
+],
+"alexsmobs:banana_slug_slime": [
+"mob:alexsmobs:banana_slug"
+],
+"alexsmobs:bison_fur": [
+"mob:alexsmobs:bison"
+],
+"alexsmobs:blobfish": [
+"mob:alexsmobs:blobfish"
+],
+"alexsmobs:centipede_leg": [
+"mob:alexsmobs:centipede_head"
+],
+"alexsmobs:cockroach_ootheca": [
+"chest:要塞"
+],
+"alexsmobs:cockroach_wing_fragment": [
+"mob:alexsmobs:cockroach",
+"mob:alexsmobs:cockroach_maracas"
+],
+"alexsmobs:crocodile_egg": [
+"mob:alexsmobs:crocodile"
+],
+"alexsmobs:crocodile_scute": [
+"mob:alexsmobs:crocodile"
+],
+"alexsmobs:fish_bones": [
+"mob:alexsmobs:skelewag"
+],
+"alexsmobs:flying_fish": [
+"mob:alexsmobs:flying_fish"
+],
+"alexsmobs:kangaroo_hide": [
+"mob:alexsmobs:kangaroo"
+],
+"alexsmobs:kangaroo_meat": [
+"mob:alexsmobs:kangaroo"
+],
+"alexsmobs:lobster_tail": [
+"mob:alexsmobs:lobster"
+],
+"alexsmobs:lost_tentacle": [
+"mob:alexsmobs:giant_squid"
+],
+"alexsmobs:maggot": [
+"mob:alexsmobs:fly"
+],
+"alexsmobs:moose_antler": [
+"mob:alexsmobs:moose",
+"harvest:alexsmobsdelight:moose_sausage_with_salmon"
+],
+"alexsmobs:moose_ribs": [
+"mob:alexsmobs:moose"
+],
+"alexsmobs:raccoon_tail": [
+"mob:alexsmobs:raccoon"
+],
+"alexsmobs:rainbow_jelly": [
+"mob:alexsmobs:comb_jelly"
+],
+"alexsmobs:rattlesnake_rattle": [
+"mob:alexsmobs:rattlesnake"
+],
+"alexsmobs:raw_catfish": [
+"mob:alexsmobs:catfish",
+"mob:alexsmobs:catfish_large"
+],
+"alexsmobs:tarantula_hawk_wing_fragment": [
+"mob:alexsmobs:tarantula_hawk"
+],
+"alexsmobsdelight:alligator_snapping_turtle_shell": [
+"mob:alexsmobs:alligator_snapping_turtle"
+],
+"alexsmobsdelight:leafcutter_ant": [
+"mob:alexsmobs:leafcutter_ant"
+],
+"alexsmobsdelight:lobster_head": [
+"mob:alexsmobs:lobster"
+],
+"alexsmobsdelight:mantis_shrimp_scythe": [
+"mob:alexsmobs:mantis_shrimp"
+],
+"alexsmobsdelight:mantis_shrimp_tail_green": [
+"mob:alexsmobs:mantis_shrimp"
+],
+"alexsmobsdelight:mantis_shrimp_tail_lime": [
+"mob:alexsmobs:mantis_shrimp"
+],
+"alexsmobsdelight:mantis_shrimp_tail_red": [
+"mob:alexsmobs:mantis_shrimp"
+],
+"alexsmobsdelight:mantis_shrimp_tail_white": [
+"mob:alexsmobs:mantis_shrimp"
+],
+"alexsmobsdelight:mimic_octopus_tentacle": [
+"mob:alexsmobs:mimic_octopus"
+],
+"alexsmobsdelight:raw_anaconda": [
+"mob:alexsmobs:anaconda"
+],
+"alexsmobsdelight:raw_bear_meat": [
+"mob:alexsmobs:grizzly_bear",
+"mob:minecraft:polar_bear"
+],
+"alexsmobsdelight:raw_bison_meat": [
+"mob:alexsmobs:bison"
+],
+"alexsmobsdelight:raw_crocodile_meat": [
+"mob:alexsmobs:caiman",
+"mob:alexsmobs:crocodile"
+],
+"alexsmobsdelight:raw_devils_hole_pupfish": [
+"mob:alexsmobs:devils_hole_pupfish"
+],
+"alexsmobsdelight:raw_mudskipper": [
+"mob:alexsmobs:mudskipper"
+],
+"alexsmobsdelight:raw_turtle_meat": [
+"mob:alexsmobs:alligator_snapping_turtle",
+"mob:alexsmobs:terrapin"
+],
+"alexsmobsdelight:raw_tusklin_meat": [
+"mob:alexsmobs:tusklin"
+],
+"alexsmobsdelight:seal_leather_brown": [
+"mob:alexsmobs:seal"
+],
+"alexsmobsdelight:seal_leather_gray": [
+"mob:alexsmobs:seal"
+],
+"alexsmobsdelight:seal_meat": [
+"mob:alexsmobs:seal"
+],
+"alexsmobsdelight:terrapin_shell": [
+"mob:alexsmobs:terrapin"
+],
+"alexsmobsdelight:whale_meat": [
+"mob:alexsmobs:cachalot_whale"
+],
+"aquaculture:algae": [
+"fishing"
+],
+"aquaculture:arapaima": [
+"mob:aquaculture:arapaima",
+"fishing"
+],
+"aquaculture:arrau_turtle": [
+"mob:aquaculture:arrau_turtle",
+"fishing"
+],
+"aquaculture:atlantic_cod": [
+"mob:aquaculture:atlantic_cod",
+"fishing"
+],
+"aquaculture:atlantic_halibut": [
+"mob:aquaculture:atlantic_halibut",
+"fishing"
+],
+"aquaculture:atlantic_herring": [
+"mob:aquaculture:atlantic_herring",
+"fishing"
+],
+"aquaculture:bayad": [
+"mob:aquaculture:bayad",
+"fishing"
+],
+"aquaculture:blackfish": [
+"mob:aquaculture:blackfish",
+"fishing"
+],
+"aquaculture:bluegill": [
+"mob:aquaculture:bluegill",
+"fishing"
+],
+"aquaculture:boulti": [
+"mob:aquaculture:boulti",
+"fishing"
+],
+"aquaculture:box_turtle": [
+"mob:aquaculture:box_turtle",
+"fishing"
+],
+"aquaculture:brown_shrooma": [
+"mob:aquaculture:brown_shrooma",
+"fishing"
+],
+"aquaculture:brown_trout": [
+"mob:aquaculture:brown_trout",
+"fishing"
+],
+"aquaculture:capitaine": [
+"mob:aquaculture:capitaine",
+"fishing"
+],
+"aquaculture:carp": [
+"mob:aquaculture:carp",
+"fishing"
+],
+"aquaculture:catfish": [
+"mob:aquaculture:catfish",
+"fishing"
+],
+"aquaculture:driftwood": [
+"fishing"
+],
+"aquaculture:fish_bones": [
+"fishing"
+],
+"aquaculture:gar": [
+"mob:aquaculture:gar",
+"fishing"
+],
+"aquaculture:goldfish": [
+"fishing"
+],
+"aquaculture:jellyfish": [
+"mob:aquaculture:jellyfish",
+"fishing"
+],
+"aquaculture:leech": [
+"fishing"
+],
+"aquaculture:minnow": [
+"mob:aquaculture:minnow",
+"fishing"
+],
+"aquaculture:muskellunge": [
+"mob:aquaculture:muskellunge",
+"fishing"
+],
+"aquaculture:neptunium_ingot": [
+"chest:埋藏的宝藏、水下废墟、刻律涅牝鹿的尸骨、提丰遗迹、独角兽大帆船、胜利护卫舰1"
+],
+"aquaculture:neptunium_nugget": [
+"fishing"
+],
+"aquaculture:pacific_halibut": [
+"mob:aquaculture:pacific_halibut",
+"fishing"
+],
+"aquaculture:perch": [
+"mob:aquaculture:perch",
+"fishing"
+],
+"aquaculture:pink_salmon": [
+"mob:aquaculture:pink_salmon",
+"fishing"
+],
+"aquaculture:piranha": [
+"mob:aquaculture:piranha",
+"fishing"
+],
+"aquaculture:pollock": [
+"mob:aquaculture:pollock",
+"fishing"
+],
+"aquaculture:rainbow_trout": [
+"mob:aquaculture:rainbow_trout",
+"fishing"
+],
+"aquaculture:red_grouper": [
+"mob:aquaculture:red_grouper",
+"fishing"
+],
+"aquaculture:red_shrooma": [
+"mob:aquaculture:red_shrooma",
+"fishing"
+],
+"aquaculture:smallmouth_bass": [
+"mob:aquaculture:smallmouth_bass",
+"fishing"
+],
+"aquaculture:starshell_turtle": [
+"mob:aquaculture:starshell_turtle",
+"fishing"
+],
+"aquaculture:synodontis": [
+"mob:aquaculture:synodontis",
+"fishing"
+],
+"aquaculture:tambaqui": [
+"mob:aquaculture:tambaqui",
+"fishing"
+],
+"aquaculture:tin_can": [
+"fishing"
+],
+"aquaculture:tuna": [
+"mob:aquaculture:tuna",
+"fishing"
+],
+"aquaculturedelight:small_turtle_meat": [
+"chest:（trek）"
+],
+"aquamirae:abyssal_amethyst": [
+"mob:aquamirae:maze_mother"
+],
+"aquamirae:anglers_fang": [
+"mob:aquamirae:anglerfish"
+],
+"aquamirae:esca": [
+"mob:aquamirae:anglerfish"
+],
+"aquamirae:fin": [
+"mob:aquamirae:anglerfish",
+"mob:aquamirae:eel"
+],
+"aquamirae:oxygelium": [
+"chest:雪屋、冰塔（trek）、极光宫殿"
+],
+"aquamirae:remnants_saber": [
+"mob:aquamirae:maw_random_item"
+],
+"aquamirae:sharp_bones": [
+"mob:aquamirae:eel",
+"mob:aquamirae:maw"
+],
+"aquamirae:ship_graveyard_echo": [
+"mob:aquamirae:anglerfish",
+"mob:aquamirae:captain_cornelia"
+],
+"aquamirae:spinefish": [
+"mob:aquamirae:eel",
+"mob:aquamirae:maw_random_item"
+],
+"aquamirae:wisteria_niveis": [
+"chest:雪屋、冰寒迷宫木桶（海灵物语）、冰塔（trek）、极光宫殿"
+],
+"aquamirae_delight:deepsea_pie_slice": [
+"harvest:aquamirae_delight:deepsea_pie"
+],
+"aquamirae_delight:fishermans_delicacy_slice": [
+"harvest:aquamirae_delight:fishermans_delicacy"
+],
+"ars_nouveau:blue_archwood_sapling": [
+"harvest:ars_nouveau:blue_archwood_leaves",
+"harvest:ars_nouveau:potted_blue_archwood_sapling"
+],
+"ars_nouveau:green_archwood_sapling": [
+"harvest:ars_nouveau:green_archwood_leaves",
+"harvest:ars_nouveau:potted_green_archwood_sapling"
+],
+"ars_nouveau:magebloom": [
+"harvest:ars_nouveau:magebloom_crop"
+],
+"ars_nouveau:magebloom_crop": [
+"harvest:ars_nouveau:potted_magebloom_crop"
+],
+"ars_nouveau:purple_archwood_sapling": [
+"harvest:ars_nouveau:potted_purple_archwood_sapling",
+"harvest:ars_nouveau:purple_archwood_leaves"
+],
+"ars_nouveau:red_archwood_sapling": [
+"harvest:ars_nouveau:potted_red_archwood_sapling",
+"harvest:ars_nouveau:red_archwood_leaves"
+],
+"ars_nouveau:wilden_horn": [
+"mob:ars_nouveau:wilden_hunter"
+],
+"ars_nouveau:wilden_spike": [
+"mob:ars_nouveau:wilden_guardian"
+],
+"ars_nouveau:wilden_wing": [
+"mob:ars_nouveau:wilden_stalker"
+],
+"arsdelight:activated_bastion_jam": [
+"chest:巫妖塔、巫妖塔2"
+],
+"arsdelight:activated_mendosteen_jam": [
+"chest:巫妖塔、巫妖塔2"
+],
+"arsdelight:arch_sauce": [
+"chest:极光宫殿、幽冥高塔、树篱迷宫、牛头人迷宫、牛头人迷宫2、牛头人迷宫3、幻影骑士要塞、幻影骑士要塞2等"
+],
+"arsdelight:bastion_pie_slice": [
+"harvest:arsdelight:bastion_pie"
+],
+"arsdelight:bombegrante_pie_slice": [
+"harvest:arsdelight:bombegrante_pie"
+],
+"arsdelight:frostaya_pie_slice": [
+"harvest:arsdelight:frostaya_pie"
+],
+"arsdelight:mendosteen_pie_slice": [
+"harvest:arsdelight:mendosteen_pie"
+],
+"arsdelight:neutralized_bombegrante_jam": [
+"chest:巫妖塔、巫妖塔2"
+],
+"arsdelight:neutralized_frostaya_jam": [
+"chest:巫妖塔、巫妖塔2"
+],
+"artifacts:everlasting_beef": [
+"mob:minecraft:cow",
+"mob:minecraft:mooshroom"
+],
+"atmospheric:agave": [
+"harvest:atmospheric:potted_agave"
+],
+"atmospheric:aloe_kernels": [
+"harvest:atmospheric:aloe_vera",
+"harvest:atmospheric:potted_aloe_vera"
+],
+"atmospheric:aloe_leaves": [
+"harvest:atmospheric:aloe_vera",
+"harvest:atmospheric:tall_aloe_vera"
+],
+"atmospheric:aspen_log": [
+"harvest:atmospheric:crustose_log",
+"harvest:atmospheric:watchful_aspen_log"
+],
+"atmospheric:aspen_sapling": [
+"harvest:atmospheric:aspen_leaves",
+"harvest:atmospheric:potted_aspen_sapling"
+],
+"atmospheric:aspen_wood": [
+"harvest:atmospheric:crustose_wood",
+"harvest:atmospheric:watchful_aspen_wood"
+],
+"atmospheric:barrel_cactus": [
+"harvest:atmospheric:potted_barrel_cactus",
+"harvest:atmospheric:potted_snowy_barrel_cactus"
+],
+"atmospheric:carmine_husk": [
+"mob:atmospheric:cochineal"
+],
+"atmospheric:currant": [
+"loot_chest"
+],
+"atmospheric:currant_seedling": [
+"harvest:atmospheric:potted_currant_seedling"
+],
+"atmospheric:dragon_fruit": [
+"loot_chest"
+],
+"atmospheric:dry_laurel_sapling": [
+"harvest:atmospheric:dry_laurel_leaves",
+"harvest:atmospheric:potted_dry_laurel_sapling"
+],
+"atmospheric:firethorn": [
+"harvest:atmospheric:potted_firethorn"
+],
+"atmospheric:forsythia": [
+"harvest:atmospheric:potted_forsythia"
+],
+"atmospheric:gilia": [
+"harvest:atmospheric:potted_gilia"
+],
+"atmospheric:green_aspen_sapling": [
+"harvest:atmospheric:green_aspen_leaves",
+"harvest:atmospheric:potted_green_aspen_sapling"
+],
+"atmospheric:grimwood_sapling": [
+"harvest:atmospheric:grimwood_leaves",
+"harvest:atmospheric:potted_grimwood_sapling"
+],
+"atmospheric:hot_monkey_brush": [
+"harvest:atmospheric:potted_hot_monkey_brush"
+],
+"atmospheric:kousa_sapling": [
+"harvest:atmospheric:kousa_leaves",
+"harvest:atmospheric:potted_kousa_sapling"
+],
+"atmospheric:laurel_sapling": [
+"harvest:atmospheric:laurel_leaves",
+"harvest:atmospheric:potted_laurel_sapling"
+],
+"atmospheric:morado_sapling": [
+"harvest:atmospheric:flowering_morado_leaves",
+"harvest:atmospheric:morado_leaves"
+],
+"atmospheric:passion_fruit": [
+"harvest:atmospheric:passion_vine"
+],
+"atmospheric:roasted_yucca_fruit": [
+"harvest:atmospheric:roasted_yucca_bundle"
+],
+"atmospheric:rosewood_sapling": [
+"harvest:atmospheric:potted_rosewood_sapling",
+"harvest:atmospheric:rosewood_leaves"
+],
+"atmospheric:scalding_monkey_brush": [
+"harvest:atmospheric:potted_scalding_monkey_brush"
+],
+"atmospheric:warm_monkey_brush": [
+"harvest:atmospheric:potted_warm_monkey_brush"
+],
+"atmospheric:water_hyacinth": [
+"harvest:atmospheric:potted_water_hyacinth"
+],
+"atmospheric:yellow_blossoms": [
+"harvest:atmospheric:flowering_morado_leaves",
+"harvest:atmospheric:tall_aloe_vera"
+],
+"atmospheric:yucca_flower": [
+"harvest:atmospheric:potted_yucca_flower",
+"harvest:atmospheric:tall_yucca_flower",
+"biomes:desert,wooded_badlands,windswept_savanna"
+],
+"atmospheric:yucca_fruit": [
+"harvest:atmospheric:yucca_bundle",
+"biomes:desert,wooded_badlands,windswept_savanna"
+],
+"atmospheric:yucca_gateau": [
+"loot_chest"
+],
+"atmospheric:yucca_sapling": [
+"harvest:atmospheric:potted_yucca_sapling",
+"harvest:atmospheric:yucca_leaves",
+"biomes:desert,wooded_badlands,windswept_savanna"
+],
+"autumnity:autumn_crocus": [
+"harvest:autumnity:potted_autumn_crocus"
+],
+"autumnity:cooked_turkey_piece": [
+"harvest:autumnity:cooked_turkey"
+],
+"autumnity:foul_berries": [
+"harvest:autumnity:tall_foul_berry_bush"
+],
+"autumnity:foul_berry_pips": [
+"harvest:autumnity:potted_foul_berries"
+],
+"autumnity:maple_sapling": [
+"harvest:autumnity:maple_leaves",
+"harvest:autumnity:potted_maple_sapling",
+"biomes:forest,flower_forest,windswept_forest"
+],
+"autumnity:orange_maple_sapling": [
+"harvest:autumnity:orange_maple_leaves",
+"harvest:autumnity:potted_orange_maple_sapling",
+"biomes:dark_forest"
+],
+"autumnity:red_maple_sapling": [
+"harvest:autumnity:potted_red_maple_sapling",
+"harvest:autumnity:red_maple_leaves",
+"biomes:taiga,windswept_forest"
+],
+"autumnity:sap_bottle": [
+"loot_chest"
+],
+"autumnity:snail_goo": [
+"mob:autumnity:snail"
+],
+"autumnity:turkey": [
+"mob:autumnity:turkey"
+],
+"autumnity:turkey_piece": [
+"harvest:autumnity:turkey"
+],
+"autumnity:yellow_maple_sapling": [
+"harvest:autumnity:potted_yellow_maple_sapling",
+"harvest:autumnity:yellow_maple_leaves",
+"biomes:forest"
+],
+"bakery:tray": [
+"harvest:bakery:bread_crate"
+],
+"barbequesdelight:grilled_pork_sausage_skewer": [
+"chest:丛林前哨站（trek）、/堡垒（trek）、红树林瞭望塔（trek）"
+],
+"beachparty:palm_sapling": [
+"harvest:beachparty:palm_leaves",
+"biomes:beach"
+],
+"biomesoplenty:black_sand": [
+"harvest:biomesoplenty:mossy_black_sand"
+],
+"biomesoplenty:burning_blossom": [
+"harvest:biomesoplenty:potted_burning_blossom"
+],
+"biomesoplenty:cypress_sapling": [
+"harvest:biomesoplenty:cypress_leaves",
+"harvest:biomesoplenty:potted_cypress_sapling"
+],
+"biomesoplenty:dead_sapling": [
+"harvest:biomesoplenty:dead_leaves",
+"harvest:biomesoplenty:potted_dead_sapling"
+],
+"biomesoplenty:empyreal_sapling": [
+"harvest:biomesoplenty:empyreal_leaves",
+"harvest:biomesoplenty:potted_empyreal_sapling"
+],
+"biomesoplenty:endbloom": [
+"harvest:biomesoplenty:potted_endbloom"
+],
+"biomesoplenty:fir_sapling": [
+"harvest:biomesoplenty:fir_leaves",
+"harvest:biomesoplenty:potted_fir_sapling"
+],
+"biomesoplenty:flowering_oak_sapling": [
+"harvest:biomesoplenty:flowering_oak_leaves",
+"harvest:biomesoplenty:potted_flowering_oak_sapling"
+],
+"biomesoplenty:glowflower": [
+"harvest:biomesoplenty:potted_glowflower"
+],
+"biomesoplenty:glowshroom": [
+"harvest:biomesoplenty:glowshroom_block",
+"harvest:biomesoplenty:potted_glowshroom"
+],
+"biomesoplenty:hellbark_sapling": [
+"harvest:biomesoplenty:hellbark_leaves",
+"harvest:biomesoplenty:potted_hellbark_sapling"
+],
+"biomesoplenty:jacaranda_sapling": [
+"harvest:biomesoplenty:jacaranda_leaves",
+"harvest:biomesoplenty:potted_jacaranda_sapling"
+],
+"biomesoplenty:lavender": [
+"harvest:biomesoplenty:potted_lavender"
+],
+"biomesoplenty:magic_sapling": [
+"harvest:biomesoplenty:magic_leaves",
+"harvest:biomesoplenty:potted_magic_sapling"
+],
+"biomesoplenty:mahogany_sapling": [
+"harvest:biomesoplenty:mahogany_leaves",
+"harvest:biomesoplenty:potted_mahogany_sapling"
+],
+"biomesoplenty:orange_cosmos": [
+"harvest:biomesoplenty:potted_orange_cosmos"
+],
+"biomesoplenty:orange_maple_sapling": [
+"harvest:biomesoplenty:orange_maple_leaves",
+"harvest:biomesoplenty:potted_orange_maple_sapling"
+],
+"biomesoplenty:origin_sapling": [
+"harvest:biomesoplenty:origin_leaves",
+"harvest:biomesoplenty:potted_origin_sapling"
+],
+"biomesoplenty:palm_sapling": [
+"harvest:biomesoplenty:palm_leaves",
+"harvest:biomesoplenty:potted_palm_sapling"
+],
+"biomesoplenty:pine_sapling": [
+"harvest:biomesoplenty:pine_leaves",
+"harvest:biomesoplenty:potted_pine_sapling"
+],
+"biomesoplenty:pink_daffodil": [
+"harvest:biomesoplenty:potted_pink_daffodil"
+],
+"biomesoplenty:pink_hibiscus": [
+"harvest:biomesoplenty:potted_pink_hibiscus"
+],
+"biomesoplenty:rainbow_birch_sapling": [
+"harvest:biomesoplenty:potted_rainbow_birch_sapling",
+"harvest:biomesoplenty:rainbow_birch_leaves"
+],
+"biomesoplenty:red_maple_sapling": [
+"harvest:biomesoplenty:potted_red_maple_sapling",
+"harvest:biomesoplenty:red_maple_leaves"
+],
+"biomesoplenty:redwood_sapling": [
+"harvest:biomesoplenty:potted_redwood_sapling",
+"harvest:biomesoplenty:redwood_leaves"
+],
+"biomesoplenty:rose": [
+"harvest:biomesoplenty:potted_rose"
+],
+"biomesoplenty:snowblossom_sapling": [
+"harvest:biomesoplenty:potted_snowblossom_sapling",
+"harvest:biomesoplenty:snowblossom_leaves"
+],
+"biomesoplenty:sprout": [
+"harvest:biomesoplenty:potted_sprout"
+],
+"biomesoplenty:tiny_cactus": [
+"harvest:biomesoplenty:potted_tiny_cactus"
+],
+"biomesoplenty:toadstool": [
+"harvest:biomesoplenty:potted_toadstool",
+"harvest:biomesoplenty:toadstool_block"
+],
+"biomesoplenty:umbran_sapling": [
+"harvest:biomesoplenty:potted_umbran_sapling",
+"harvest:biomesoplenty:umbran_leaves"
+],
+"biomesoplenty:violet": [
+"harvest:biomesoplenty:potted_violet"
+],
+"biomesoplenty:white_lavender": [
+"harvest:biomesoplenty:potted_white_lavender"
+],
+"biomesoplenty:willow_sapling": [
+"harvest:biomesoplenty:potted_willow_sapling",
+"harvest:biomesoplenty:willow_leaves"
+],
+"biomesoplenty:wilted_lily": [
+"harvest:biomesoplenty:potted_wilted_lily"
+],
+"biomesoplenty:yellow_maple_sapling": [
+"harvest:biomesoplenty:potted_yellow_maple_sapling",
+"harvest:biomesoplenty:yellow_maple_leaves"
+],
+"biomeswevegone:allium_flower_bush": [
+"harvest:biomeswevegone:potted_allium_flower_bush"
+],
+"biomeswevegone:alpine_bellflower": [
+"harvest:biomeswevegone:potted_alpine_bellflower"
+],
+"biomeswevegone:amaranth": [
+"harvest:biomeswevegone:potted_amaranth"
+],
+"biomeswevegone:angelica": [
+"harvest:biomeswevegone:potted_angelica"
+],
+"biomeswevegone:araucaria_sapling": [
+"harvest:biomeswevegone:araucaria_leaves",
+"harvest:biomeswevegone:potted_araucaria_sapling"
+],
+"biomeswevegone:aspen_sapling": [
+"harvest:biomeswevegone:aspen_leaves",
+"harvest:biomeswevegone:potted_aspen_sapling"
+],
+"biomeswevegone:baobab_fruit": [
+"harvest:biomeswevegone:ripe_baobab_leaves"
+],
+"biomeswevegone:baobab_sapling": [
+"harvest:biomeswevegone:baobab_leaves",
+"harvest:biomeswevegone:flowering_baobab_leaves"
+],
+"biomeswevegone:begonia": [
+"harvest:biomeswevegone:potted_begonia"
+],
+"biomeswevegone:bistort": [
+"harvest:biomeswevegone:potted_bistort"
+],
+"biomeswevegone:black_rose": [
+"harvest:biomeswevegone:potted_black_rose"
+],
+"biomeswevegone:blue_enchanted_sapling": [
+"harvest:biomeswevegone:blue_enchanted_leaves",
+"harvest:biomeswevegone:potted_blue_enchanted_sapling"
+],
+"biomeswevegone:blue_sage": [
+"harvest:biomeswevegone:potted_blue_sage"
+],
+"biomeswevegone:blue_spruce_sapling": [
+"harvest:biomeswevegone:blue_spruce_leaves",
+"harvest:biomeswevegone:potted_blue_spruce_sapling"
+],
+"biomeswevegone:blueberries": [
+"harvest:biomeswevegone:blueberry_bush",
+"biomes:forest,dark_forest"
+],
+"biomeswevegone:brown_birch_sapling": [
+"harvest:biomeswevegone:brown_birch_leaves",
+"harvest:biomeswevegone:potted_brown_birch_sapling"
+],
+"biomeswevegone:brown_oak_sapling": [
+"harvest:biomeswevegone:brown_oak_leaves",
+"harvest:biomeswevegone:potted_brown_oak_sapling"
+],
+"biomeswevegone:brown_zelkova_sapling": [
+"harvest:biomeswevegone:brown_zelkova_leaves",
+"harvest:biomeswevegone:potted_brown_zelkova_sapling"
+],
+"biomeswevegone:california_poppy": [
+"harvest:biomeswevegone:potted_california_poppy"
+],
+"biomeswevegone:cattail_sprout": [
+"harvest:biomeswevegone:cattail"
+],
+"biomeswevegone:cattail_thatch": [
+"loot_chest"
+],
+"biomeswevegone:cika_sapling": [
+"harvest:biomeswevegone:cika_leaves",
+"harvest:biomeswevegone:potted_cika_sapling"
+],
+"biomeswevegone:crocus": [
+"harvest:biomeswevegone:potted_crocus"
+],
+"biomeswevegone:cyan_amaranth": [
+"harvest:biomeswevegone:potted_cyan_amaranth"
+],
+"biomeswevegone:cyan_rose": [
+"harvest:biomeswevegone:potted_cyan_rose"
+],
+"biomeswevegone:cyan_tulip": [
+"harvest:biomeswevegone:potted_cyan_tulip"
+],
+"biomeswevegone:cypress_sapling": [
+"harvest:biomeswevegone:cypress_leaves",
+"harvest:biomeswevegone:potted_cypress_sapling"
+],
+"biomeswevegone:daffodil": [
+"harvest:biomeswevegone:potted_daffodil"
+],
+"biomeswevegone:ebony_sapling": [
+"harvest:biomeswevegone:ebony_leaves",
+"harvest:biomeswevegone:potted_ebony_sapling"
+],
+"biomeswevegone:fairy_slipper": [
+"harvest:biomeswevegone:potted_fairy_slipper"
+],
+"biomeswevegone:fir_sapling": [
+"harvest:biomeswevegone:fir_leaves",
+"harvest:biomeswevegone:potted_fir_sapling"
+],
+"biomeswevegone:firecracker_flower_bush": [
+"harvest:biomeswevegone:potted_firecracker_flower_bush"
+],
+"biomeswevegone:golden_spined_cactus": [
+"harvest:biomeswevegone:potted_golden_spined_cactus"
+],
+"biomeswevegone:green_apple": [
+"harvest:biomeswevegone:green_apple_fruit",
+"harvest:biomeswevegone:green_apple_skyris_leaves"
+],
+"biomeswevegone:green_enchanted_sapling": [
+"harvest:biomeswevegone:green_enchanted_leaves",
+"harvest:biomeswevegone:potted_green_enchanted_sapling"
+],
+"biomeswevegone:green_mushroom": [
+"harvest:biomeswevegone:green_mushroom_block"
+],
+"biomeswevegone:green_tulip": [
+"harvest:biomeswevegone:potted_green_tulip"
+],
+"biomeswevegone:guzmania": [
+"harvest:biomeswevegone:potted_guzmania"
+],
+"biomeswevegone:holly_sapling": [
+"harvest:biomeswevegone:holly_leaves",
+"harvest:biomeswevegone:potted_holly_sapling"
+],
+"biomeswevegone:horseweed": [
+"harvest:biomeswevegone:potted_horseweed"
+],
+"biomeswevegone:incan_lily": [
+"harvest:biomeswevegone:potted_incan_lily"
+],
+"biomeswevegone:indigo_jacaranda_sapling": [
+"harvest:biomeswevegone:flowering_indigo_jacaranda_leaves",
+"harvest:biomeswevegone:indigo_jacaranda_leaves"
+],
+"biomeswevegone:iris": [
+"harvest:biomeswevegone:potted_iris"
+],
+"biomeswevegone:ironwood_sapling": [
+"harvest:biomeswevegone:flowering_ironwood_leaves",
+"harvest:biomeswevegone:ironwood_leaves"
+],
+"biomeswevegone:jacaranda_sapling": [
+"harvest:biomeswevegone:flowering_jacaranda_leaves",
+"harvest:biomeswevegone:jacaranda_leaves"
+],
+"biomeswevegone:kovan_flower": [
+"harvest:biomeswevegone:potted_kovan_flower"
+],
+"biomeswevegone:lazarus_bellflower": [
+"harvest:biomeswevegone:potted_lazarus_bellflower"
+],
+"biomeswevegone:lollipop_flower": [
+"harvest:biomeswevegone:potted_lollipop_flower"
+],
+"biomeswevegone:magenta_amaranth": [
+"harvest:biomeswevegone:potted_magenta_amaranth"
+],
+"biomeswevegone:magenta_tulip": [
+"harvest:biomeswevegone:potted_magenta_tulip"
+],
+"biomeswevegone:mahogany_sapling": [
+"harvest:biomeswevegone:mahogany_leaves",
+"harvest:biomeswevegone:potted_mahogany_sapling"
+],
+"biomeswevegone:maple_sapling": [
+"harvest:biomeswevegone:maple_leaves",
+"harvest:biomeswevegone:potted_maple_sapling"
+],
+"biomeswevegone:mini_cactus": [
+"harvest:biomeswevegone:potted_mini_cactus"
+],
+"biomeswevegone:oddion_bulb": [
+"mob:biomeswevegone:oddion",
+"harvest:biomeswevegone:oddion_crop"
+],
+"biomeswevegone:orange_amaranth": [
+"harvest:biomeswevegone:potted_orange_amaranth"
+],
+"biomeswevegone:orange_birch_sapling": [
+"harvest:biomeswevegone:orange_birch_leaves",
+"harvest:biomeswevegone:potted_orange_birch_sapling"
+],
+"biomeswevegone:orange_daisy": [
+"harvest:biomeswevegone:potted_orange_daisy"
+],
+"biomeswevegone:orange_oak_sapling": [
+"harvest:biomeswevegone:orange_oak_leaves",
+"harvest:biomeswevegone:potted_orange_oak_sapling"
+],
+"biomeswevegone:orange_spruce_sapling": [
+"harvest:biomeswevegone:orange_spruce_leaves",
+"harvest:biomeswevegone:potted_orange_spruce_sapling"
+],
+"biomeswevegone:orchard_sapling": [
+"harvest:biomeswevegone:flowering_orchard_leaves",
+"harvest:biomeswevegone:orchard_leaves"
+],
+"biomeswevegone:osiria_rose": [
+"harvest:biomeswevegone:potted_osiria_rose"
+],
+"biomeswevegone:palm_sapling": [
+"harvest:biomeswevegone:palm_leaves",
+"harvest:biomeswevegone:potted_palm_sapling",
+"biomes:beach"
+],
+"biomeswevegone:palo_verde_sapling": [
+"harvest:biomeswevegone:flowering_palo_verde_leaves",
+"harvest:biomeswevegone:palo_verde_leaves"
+],
+"biomeswevegone:peach_leather_flower": [
+"harvest:biomeswevegone:potted_peach_leather_flower"
+],
+"biomeswevegone:pine_sapling": [
+"harvest:biomeswevegone:pine_leaves",
+"harvest:biomeswevegone:potted_pine_sapling"
+],
+"biomeswevegone:pink_allium": [
+"harvest:biomeswevegone:potted_pink_allium"
+],
+"biomeswevegone:pink_allium_flower_bush": [
+"harvest:biomeswevegone:potted_pink_allium_flower_bush"
+],
+"biomeswevegone:pink_anemone": [
+"harvest:biomeswevegone:potted_pink_anemone"
+],
+"biomeswevegone:pink_daffodil": [
+"harvest:biomeswevegone:potted_pink_daffodil"
+],
+"biomeswevegone:prickly_pear_cactus": [
+"harvest:biomeswevegone:potted_prickly_pear_cactus"
+],
+"biomeswevegone:protea_flower": [
+"harvest:biomeswevegone:potted_protea_flower"
+],
+"biomeswevegone:purple_amaranth": [
+"harvest:biomeswevegone:potted_purple_amaranth"
+],
+"biomeswevegone:purple_sage": [
+"harvest:biomeswevegone:potted_purple_sage"
+],
+"biomeswevegone:purple_tulip": [
+"harvest:biomeswevegone:potted_purple_tulip"
+],
+"biomeswevegone:rainbow_eucalyptus_sapling": [
+"harvest:biomeswevegone:potted_rainbow_eucalyptus_sapling",
+"harvest:biomeswevegone:rainbow_eucalyptus_leaves"
+],
+"biomeswevegone:red_birch_sapling": [
+"harvest:biomeswevegone:potted_red_birch_sapling",
+"harvest:biomeswevegone:red_birch_leaves"
+],
+"biomeswevegone:red_maple_sapling": [
+"harvest:biomeswevegone:potted_red_maple_sapling",
+"harvest:biomeswevegone:red_maple_leaves"
+],
+"biomeswevegone:red_oak_sapling": [
+"harvest:biomeswevegone:potted_red_oak_sapling",
+"harvest:biomeswevegone:red_oak_leaves"
+],
+"biomeswevegone:red_spruce_sapling": [
+"harvest:biomeswevegone:potted_red_spruce_sapling",
+"harvest:biomeswevegone:red_spruce_leaves"
+],
+"biomeswevegone:redwood_sapling": [
+"harvest:biomeswevegone:potted_redwood_sapling",
+"harvest:biomeswevegone:redwood_leaves"
+],
+"biomeswevegone:richea": [
+"harvest:biomeswevegone:potted_richea"
+],
+"biomeswevegone:rose": [
+"harvest:biomeswevegone:potted_rose"
+],
+"biomeswevegone:silver_maple_sapling": [
+"harvest:biomeswevegone:potted_silver_maple_sapling",
+"harvest:biomeswevegone:silver_maple_leaves"
+],
+"biomeswevegone:silver_vase_flower": [
+"harvest:biomeswevegone:potted_silver_vase_flower"
+],
+"biomeswevegone:skyris_sapling": [
+"harvest:biomeswevegone:flowering_skyris_leaves",
+"harvest:biomeswevegone:green_apple_skyris_leaves"
+],
+"biomeswevegone:snowdrops": [
+"harvest:biomeswevegone:potted_snowdrops"
+],
+"biomeswevegone:violet_leather_flower": [
+"harvest:biomeswevegone:potted_violet_leather_flower"
+],
+"biomeswevegone:weeping_milkcap": [
+"harvest:biomeswevegone:weeping_milkcap_mushroom_block"
+],
+"biomeswevegone:white_allium": [
+"harvest:biomeswevegone:potted_white_allium"
+],
+"biomeswevegone:white_allium_flower_bush": [
+"harvest:biomeswevegone:potted_white_allium_flower_bush"
+],
+"biomeswevegone:white_anemone": [
+"harvest:biomeswevegone:potted_white_anemone"
+],
+"biomeswevegone:white_mangrove_sapling": [
+"harvest:biomeswevegone:potted_white_mangrove_sapling",
+"harvest:biomeswevegone:white_mangrove_leaves"
+],
+"biomeswevegone:white_sage": [
+"harvest:biomeswevegone:potted_white_sage"
+],
+"biomeswevegone:white_sakura_sapling": [
+"harvest:biomeswevegone:potted_white_sakura_sapling",
+"harvest:biomeswevegone:white_sakura_leaves"
+],
+"biomeswevegone:willow_sapling": [
+"harvest:biomeswevegone:potted_willow_sapling",
+"harvest:biomeswevegone:willow_leaves"
+],
+"biomeswevegone:winter_cyclamen": [
+"harvest:biomeswevegone:potted_winter_cyclamen"
+],
+"biomeswevegone:winter_rose": [
+"harvest:biomeswevegone:potted_winter_rose"
+],
+"biomeswevegone:winter_scilla": [
+"harvest:biomeswevegone:potted_winter_scilla"
+],
+"biomeswevegone:winter_succulent": [
+"harvest:biomeswevegone:potted_winter_succulent"
+],
+"biomeswevegone:witch_hazel_sapling": [
+"harvest:biomeswevegone:blooming_witch_hazel_leaves",
+"harvest:biomeswevegone:potted_witch_hazel_sapling"
+],
+"biomeswevegone:wood_blewit": [
+"harvest:biomeswevegone:wood_blewit_mushroom_block"
+],
+"biomeswevegone:yellow_birch_sapling": [
+"harvest:biomeswevegone:potted_yellow_birch_sapling",
+"harvest:biomeswevegone:yellow_birch_leaves"
+],
+"biomeswevegone:yellow_daffodil": [
+"harvest:biomeswevegone:potted_yellow_daffodil"
+],
+"biomeswevegone:yellow_sakura_sapling": [
+"harvest:biomeswevegone:potted_yellow_sakura_sapling",
+"harvest:biomeswevegone:yellow_sakura_leaves"
+],
+"biomeswevegone:yellow_spruce_sapling": [
+"harvest:biomeswevegone:potted_yellow_spruce_sapling",
+"harvest:biomeswevegone:yellow_spruce_leaves"
+],
+"biomeswevegone:yellow_tulip": [
+"harvest:biomeswevegone:potted_yellow_tulip"
+],
+"biomeswevegone:yucca_fruit": [
+"harvest:biomeswevegone:ripe_yucca_leaves"
+],
+"biomeswevegone:yucca_sapling": [
+"harvest:biomeswevegone:flowering_yucca_leaves",
+"harvest:biomeswevegone:potted_yucca_sapling"
+],
+"biomeswevegone:zelkova_sapling": [
+"harvest:biomeswevegone:potted_zelkova_sapling",
+"harvest:biomeswevegone:zelkova_leaves"
+],
+"bosses_delight:obsidian_onion": [
+"harvest:bosses_delight:obsidian_onions"
+],
+"bosses_of_mass_destruction:ancient_anima": [
+"mob:bosses_of_mass_destruction:lich"
+],
+"bosses_of_mass_destruction:blazing_eye": [
+"mob:bosses_of_mass_destruction:gauntlet"
+],
+"bosses_of_mass_destruction:crystal_fruit": [
+"mob:bosses_of_mass_destruction:void_blossom",
+"harvest:bosses_delight:crystal_fruit"
+],
+"bosses_of_mass_destruction:obsidian_heart": [
+"loot_chest"
+],
+"bosses_of_mass_destruction:void_thorn": [
+"mob:bosses_of_mass_destruction:void_blossom"
+],
+"bountifulfares:apple_sapling": [
+"harvest:bountifulfares:apple_leaves",
+"harvest:bountifulfares:flowering_apple_leaves"
+],
+"bountifulfares:citrus_essence": [
+"chest:沉船、胜利护卫舰1、胜利护卫舰3"
+],
+"bountifulfares:hoary_apple": [
+"harvest:bountifulfares:hanging_hoary_apple",
+"harvest:bountifulfares:hoary_apple_block"
+],
+"bountifulfares:lapisberries": [
+"chest:森林房屋"
+],
+"bountifulfares:lemon_sapling": [
+"harvest:bountifulfares:flowering_lemon_leaves",
+"harvest:bountifulfares:lemon_leaves"
+],
+"bountifulfares:maize": [
+"harvest:bountifulfares:maize_crop"
+],
+"bountifulfares:orange_sapling": [
+"harvest:bountifulfares:flowering_orange_leaves",
+"harvest:bountifulfares:orange_leaves"
+],
+"bountifulfares:plum_sapling": [
+"harvest:bountifulfares:flowering_plum_leaves",
+"harvest:bountifulfares:plum_leaves"
+],
+"bountifulfares:spongekin_slice": [
+"harvest:bountifulfares:spongekin"
+],
+"bountifulfares:walnut": [
+"harvest:bountifulfares:fallen_walnuts",
+"harvest:ecologics:walnut_leaves",
+"biomes:plains"
+],
+"bountifulfares:walnut_sapling": [
+"harvest:bountifulfares:walnut_leaves"
+],
+"braziliandelight:acai_berries": [
+"harvest:braziliandelight:acai_branch"
+],
+"braziliandelight:acai_palm_sapling": [
+"harvest:braziliandelight:acai_palm_leaves",
+"harvest:braziliandelight:potted_acai_palm_sapling",
+"biomes:jungle,bamboo_jungle,sparse_jungle,swamp,biomesoplenty:bayou,biomesoplenty:bog,biomesoplenty:floodplain,biomesoplenty:fungal_jungle,biomesoplenty:marsh,biomesoplenty:rainforest,biomesoplenty:rocky_rainforest,biomesoplenty:wetland,biomeswevegone:bayou,biomeswevegone:crag_gardens,biomeswevegone:cypress_swamplands,biomeswevegone:fragment_jungle,biomeswevegone:jacaranda_jungle,biomeswevegone:tropical_rainforest,biomeswevegone:white_mangrove_marshes,natures_spirit:bamboo_wetlands,regions_unexplored:bayou,regions_unexplored:eucalyptus_forest,regions_unexplored:fen,regions_unexplored:marsh,regions_unexplored:rainforest,regions_unexplored:sparse_rainforest,terralith:amethyst_canyon,terralith:amethyst_rainforest,terralith:jungle_mountains,terralith:rocky_jungle,terralith:tropical_jungle"
+],
+"braziliandelight:bean_pod": [
+"harvest:braziliandelight:bean_vine",
+"harvest:braziliandelight:wild_beans"
+],
+"braziliandelight:cassava_crate": [
+"chest:森林石匠铺"
+],
+"braziliandelight:cassava_root": [
+"harvest:braziliandelight:tall_cassava",
+"harvest:braziliandelight:wild_cassava",
+"biomes:savanna,savanna_plateau,jungle,bamboo_jungle,sparse_jungle,biomesoplenty:floodplain,biomesoplenty:fungal_jungle,biomesoplenty:lush_savanna,biomesoplenty:rainforest,biomesoplenty:rocky_rainforest,biomesoplenty:scrubland,biomeswevegone:araucaria_savanna,biomeswevegone:baobab_savanna,biomeswevegone:crag_gardens,biomeswevegone:fragment_jungle,biomeswevegone:ironwood_gour,biomeswevegone:jacaranda_jungle,biomeswevegone:tropical_rainforest,windswept_savanna,natures_spirit:arid_savanna,natures_spirit:bamboo_wetlands,regions_unexplored:baobab_savanna,regions_unexplored:dry_bushland,regions_unexplored:eucalyptus_forest,regions_unexplored:rainforest,regions_unexplored:sparse_rainforest,regions_unexplored:steppe,terralith:amethyst_canyon,terralith:amethyst_rainforest,terralith:fractured_savanna,terralith:jungle_mountains,terralith:rocky_jungle,terralith:savanna_slopes,terralith:tropical_jungle"
+],
+"braziliandelight:coconut": [
+"harvest:braziliandelight:falling_coconut"
+],
+"braziliandelight:coconut_palm_sapling": [
+"harvest:braziliandelight:budding_coconut_palm_leaves",
+"harvest:braziliandelight:coconut_palm_leaves"
+],
+"braziliandelight:coffee_berries": [
+"harvest:braziliandelight:tall_coffee"
+],
+"braziliandelight:collard_greens": [
+"harvest:braziliandelight:collard_greens_seeds",
+"harvest:braziliandelight:wild_collard_greens",
+"biomes:taiga,old_growth_pine_taiga,old_growth_spruce_taiga,snowy_taiga,biomesoplenty:bog,biomesoplenty:coniferous_forest,biomesoplenty:dead_forest,biomesoplenty:field,biomesoplenty:fir_clearing,biomesoplenty:hot_springs,biomesoplenty:maple_woods,biomesoplenty:old_growth_dead_forest,biomesoplenty:ominous_woods,biomesoplenty:tundra,biomeswevegone:frosted_taiga,biomeswevegone:maple_taiga,regions_unexplored:blackwood_taiga,regions_unexplored:boreal_taiga,regions_unexplored:golden_boreal_taiga,regions_unexplored:pine_taiga,regions_unexplored:redwoods,regions_unexplored:sparse_redwoods,terralith:birch_taiga,terralith:forested_highlands,terralith:lush_valley,terralith:shield,terralith:wintry_forest,terralith:yellowstone,terralith:yosemite_lowlands"
+],
+"braziliandelight:collard_greens_crate": [
+"chest:森林石匠铺"
+],
+"braziliandelight:corn": [
+"harvest:braziliandelight:tall_corn",
+"harvest:braziliandelight:wild_corn"
+],
+"braziliandelight:garlic_bulb": [
+"harvest:braziliandelight:garlic_clove",
+"harvest:braziliandelight:wild_garlic"
+],
+"braziliandelight:green_coconut_crate": [
+"chest:平原房屋"
+],
+"braziliandelight:guarana_fruit": [
+"harvest:braziliandelight:tall_guarana",
+"harvest:braziliandelight:wild_guarana",
+"biomes:jungle,bamboo_jungle,sparse_jungle,biomesoplenty:floodplain,biomesoplenty:fungal_jungle,biomesoplenty:rainforest,biomesoplenty:rocky_rainforest,biomeswevegone:crag_gardens,biomeswevegone:fragment_jungle,biomeswevegone:jacaranda_jungle,biomeswevegone:tropical_rainforest,natures_spirit:bamboo_wetlands,regions_unexplored:eucalyptus_forest,regions_unexplored:rainforest,regions_unexplored:sparse_rainforest,terralith:amethyst_canyon,terralith:amethyst_rainforest,terralith:jungle_mountains,terralith:rocky_jungle,terralith:tropical_jungle"
+],
+"braziliandelight:guarana_fruit_crate": [
+"chest:平原房屋"
+],
+"braziliandelight:kernels": [
+"harvest:braziliandelight:wild_corn"
+],
+"braziliandelight:lemon": [
+"harvest:braziliandelight:budding_lemon_leaves"
+],
+"braziliandelight:lemon_sapling": [
+"harvest:braziliandelight:budding_lemon_leaves",
+"harvest:braziliandelight:lemon_leaves"
+],
+"braziliandelight:shrimp": [
+"fishing"
+],
+"braziliandelight:yerba_mate_bush": [
+"harvest:braziliandelight:potted_yerba_mate_bush"
+],
+"brewery:fried_chicken": [
+"mob:brewery:beer_elemental"
+],
+"brewery:half_chicken": [
+"mob:brewery:beer_elemental"
+],
+"brewery:hops": [
+"harvest:brewery:hops_crop",
+"harvest:brewery:hops_crop_body"
+],
+"brewery:hops_seeds": [
+"harvest:brewery:hops_crop",
+"harvest:brewery:hops_crop_body",
+"biomes:taiga,old_growth_pine_taiga,old_growth_spruce_taiga,snowy_taiga,biomesoplenty:bog,biomesoplenty:coniferous_forest,biomesoplenty:dead_forest,biomesoplenty:field,biomesoplenty:fir_clearing,biomesoplenty:hot_springs,biomesoplenty:maple_woods,biomesoplenty:old_growth_dead_forest,biomesoplenty:ominous_woods,biomesoplenty:tundra,biomeswevegone:frosted_taiga,biomeswevegone:maple_taiga,regions_unexplored:blackwood_taiga,regions_unexplored:boreal_taiga,regions_unexplored:golden_boreal_taiga,regions_unexplored:pine_taiga,regions_unexplored:redwoods,regions_unexplored:sparse_redwoods,terralith:birch_taiga,terralith:forested_highlands,terralith:lush_valley,terralith:shield,terralith:wintry_forest,terralith:yellowstone,terralith:yosemite_lowlands"
+],
+"brewery:patterned_wool": [
+"mob:brewery:beer_elemental"
+],
+"brewinandchewin:scarlet_cheese_wheel": [
+"chest:堡垒遗迹、/铁处女1、天际挑战者3、天际骑士团战舰2"
+],
+"butchercraft:barn_wood_block_item": [
+"harvest:butchercraft:barn_wood_block"
+],
+"butchercraft:beef_block_item": [
+"harvest:butchercraft:beef_block"
+],
+"butchercraft:beef_scraps": [
+"mob:minecraft:cow"
+],
+"butchercraft:blood_sausage_block_item": [
+"harvest:butchercraft:blood_sausage_block"
+],
+"butchercraft:chicken_block_item": [
+"harvest:butchercraft:chicken_block"
+],
+"butchercraft:chicken_head_item": [
+"harvest:butchercraft:chicken_head"
+],
+"butchercraft:chicken_scraps": [
+"mob:minecraft:chicken"
+],
+"butchercraft:cooked_beef_block_item": [
+"harvest:butchercraft:cooked_beef_block"
+],
+"butchercraft:cooked_blood_sausage_block_item": [
+"harvest:butchercraft:cooked_blood_sausage_block"
+],
+"butchercraft:cooked_chicken_block_item": [
+"harvest:butchercraft:cooked_chicken_block"
+],
+"butchercraft:cooked_goat_block_item": [
+"harvest:butchercraft:cooked_goat_block"
+],
+"butchercraft:cooked_lamb_block_item": [
+"harvest:butchercraft:cooked_mutton_block"
+],
+"butchercraft:cooked_pork_block_item": [
+"harvest:butchercraft:cooked_pork_block"
+],
+"butchercraft:cooked_rabbit_block_item": [
+"harvest:butchercraft:cooked_rabbit_block"
+],
+"butchercraft:cooked_sausage_block_item": [
+"harvest:butchercraft:cooked_sausage_block"
+],
+"butchercraft:cow_head_item": [
+"harvest:butchercraft:cow_head"
+],
+"butchercraft:cow_hide": [
+"harvest:butchercraft:cow_hide_carpet"
+],
+"butchercraft:goat_block_item": [
+"harvest:butchercraft:goat_block"
+],
+"butchercraft:goat_head_item": [
+"harvest:butchercraft:goat_head"
+],
+"butchercraft:goat_hide": [
+"harvest:butchercraft:goat_hide_carpet"
+],
+"butchercraft:lamb_block_item": [
+"harvest:butchercraft:mutton_block"
+],
+"butchercraft:lamb_scraps": [
+"mob:minecraft:sheep"
+],
+"butchercraft:leather_scrap": [
+"mob:minecraft:cow",
+"mob:minecraft:rabbit"
+],
+"butchercraft:pig_head_item": [
+"harvest:butchercraft:pig_head"
+],
+"butchercraft:pig_hide": [
+"harvest:butchercraft:pig_hide_carpet"
+],
+"butchercraft:pork_block_item": [
+"harvest:butchercraft:pork_block"
+],
+"butchercraft:pork_scraps": [
+"mob:minecraft:pig"
+],
+"butchercraft:rabbit_block_item": [
+"harvest:butchercraft:rabbit_block"
+],
+"butchercraft:rabbit_scraps": [
+"mob:minecraft:rabbit"
+],
+"butchercraft:sausage_block_item": [
+"harvest:butchercraft:sausage_block"
+],
+"butchercraft:sheep_head_item": [
+"harvest:butchercraft:sheep_head"
+],
+"butchercraft:sheep_hide": [
+"harvest:butchercraft:sheep_hide_carpet"
+],
+"buzzier_bees:buttercup": [
+"harvest:buzzier_bees:potted_buttercup"
+],
+"buzzier_bees:pink_clover": [
+"harvest:buzzier_bees:potted_pink_clover"
+],
+"buzzier_bees:white_clover": [
+"harvest:buzzier_bees:potted_white_clover"
+],
+"bygonenether:cobbled_blackstone": [
+"harvest:minecraft:blackstone"
+],
+"bygonenether:soul_stone": [
+"loot_chest"
+],
+"candlelight:rose": [
+"harvest:candlelight:potted_rose"
+],
+"casualness_delight:raw_donkey_meat": [
+"mob:minecraft:donkey"
+],
+"cataclysm:abyssal_egg": [
+"mob:cataclysm:the_baby_leviathan",
+"mob:cataclysm:the_leviathan"
+],
+"cataclysm:amethyst_crab_meat": [
+"mob:cataclysm:amethyst_crab"
+],
+"cataclysm:ancient_metal_block": [
+"mob:cataclysm:ancient_remnant"
+],
+"cataclysm:ancient_metal_ingot": [
+"mob:cataclysm:kobolediator",
+"mob:cataclysm:koboleton"
+],
+"cataclysm:ancient_metal_nugget": [
+"mob:cataclysm:koboleton"
+],
+"cataclysm:athame": [
+"mob:cataclysm:deepling_priest",
+"mob:cataclysm:deepling_warlock"
+],
+"cataclysm:black_steel_axe": [
+"loot_chest"
+],
+"cataclysm:black_steel_ingot": [
+"mob:cataclysm:aptrgangr",
+"mob:cataclysm:draugr"
+],
+"cataclysm:black_steel_nugget": [
+"mob:cataclysm:aptrgangr",
+"mob:cataclysm:draugr"
+],
+"cataclysm:black_steel_shovel": [
+"loot_chest"
+],
+"cataclysm:black_steel_sword": [
+"loot_chest"
+],
+"cataclysm:coral_chunk": [
+"mob:cataclysm:coralssus"
+],
+"cataclysm:crystallized_coral_fragments": [
+"mob:cataclysm:coral_golem"
+],
+"cataclysm:cursium_ingot": [
+"mob:cataclysm:maledictus"
+],
+"cataclysm:ignitium_ingot": [
+"mob:cataclysm:ignis"
+],
+"cataclysm:koboleton_bone": [
+"mob:cataclysm:kobolediator",
+"mob:cataclysm:koboleton"
+],
+"cataclysm:lacrima": [
+"mob:cataclysm:cindaria",
+"mob:cataclysm:clawdian"
+],
+"cataclysm:lionfish": [
+"mob:cataclysm:lionfish"
+],
+"cataclysm:monstrous_horn": [
+"mob:cataclysm:netherite_monstrosity"
+],
+"cataclysm:remnant_skull": [
+"mob:cataclysm:ancient_remnant",
+"mob:cataclysm:modern_remnant"
+],
+"cataclysm:void_jaw": [
+"mob:cataclysm:endermaptera_has_jaws"
+],
+"cataclysm:witherite_block": [
+"mob:cataclysm:the_harbinger"
+],
+"cluttered:blue_mushroom_sign": [
+"harvest:cluttered:blue_mushroom_wall_sign"
+],
+"cluttered:crabapple_sign": [
+"harvest:cluttered:crabapple_wall_sign"
+],
+"cluttered:flowering_crabapple_sign": [
+"harvest:cluttered:flowering_crabapple_wall_sign"
+],
+"cluttered:flowering_poplar_sign": [
+"harvest:cluttered:flowering_poplar_wall_sign"
+],
+"cluttered:flowering_willow_sign": [
+"harvest:cluttered:flowering_willow_wall_sign"
+],
+"cluttered:fluorescent_maple_sign": [
+"harvest:cluttered:fluorescent_maple_wall_sign"
+],
+"cluttered:poplar_sapling": [
+"harvest:cluttered:flowering_poplar_leaves",
+"harvest:cluttered:poplar_leaves"
+],
+"cluttered:poplar_sign": [
+"harvest:cluttered:poplar_wall_sign"
+],
+"cluttered:red_mushroom_sign": [
+"harvest:cluttered:red_mushroom_wall_sign"
+],
+"cluttered:sycamore_sign": [
+"harvest:cluttered:sycamore_wall_sign"
+],
+"cluttered:willow_sapling": [
+"harvest:cluttered:flowering_willow_leaves",
+"harvest:cluttered:potted_willow_sapling"
+],
+"cluttered:willow_sign": [
+"harvest:cluttered:willow_wall_sign"
+],
+"cnb:yeti_antler": [
+"mob:cnb:yeti"
+],
+"collectorsreap:bulbous_rose_seeds": [
+"harvest:collectorsreap:bulbous_rose_crop"
+],
+"collectorsreap:damselflower": [
+"harvest:collectorsreap:potted_damselflower"
+],
+"collectorsreap:damselflower_seeds": [
+"harvest:collectorsreap:damselflower_crop"
+],
+"collectorsreap:dragon_fruit_seeds": [
+"harvest:collectorsreap:budding_pink_dragon_fruits",
+"harvest:collectorsreap:pink_dragon_fruits"
+],
+"collectorsreap:heartpetals_seeds": [
+"harvest:collectorsreap:heartpetals_crop"
+],
+"collectorsreap:lime": [
+"harvest:collectorsreap:lime_bush",
+"biomes:flower_forest"
+],
+"collectorsreap:lime_seeds": [
+"harvest:collectorsreap:lime_bush",
+"biomes:flower_forest"
+],
+"collectorsreap:lucuma": [
+"harvest:collectorsreap:lucuma_leaves"
+],
+"collectorsreap:lucuma_sapling": [
+"harvest:collectorsreap:lucuma_leaves",
+"harvest:collectorsreap:potted_lucuma_sapling"
+],
+"collectorsreap:moontear": [
+"harvest:collectorsreap:potted_moontear"
+],
+"collectorsreap:moontear_seeds": [
+"harvest:collectorsreap:moontear_crop"
+],
+"collectorsreap:pink_dragon_fruit": [
+"harvest:collectorsreap:dragon_bush",
+"harvest:collectorsreap:pink_dragon_fruits",
+"biomes:badlands,eroded_badlands,wooded_badlands,biomeswevegone:red_rock_valley,biomeswevegone:rugged_badlands,biomeswevegone:sierra_badlands,terralith:bryce_canyon,terralith:painted_mountains,terralith:savanna_badlands"
+],
+"collectorsreap:platinum_bass": [
+"mob:collectorsreap:platinum_bass"
+],
+"collectorsreap:pomegranate_seeds": [
+"harvest:collectorsreap:pomegranate_bush",
+"biomes:warped_forest"
+],
+"collectorsreap:portobello": [
+"harvest:collectorsreap:portobello_colony"
+],
+"collectorsreap:skull_lily": [
+"harvest:collectorsreap:potted_skull_lily"
+],
+"collectorsreap:skull_lily_seeds": [
+"harvest:collectorsreap:skull_lily_crop"
+],
+"collectorsreap:tiger_prawn": [
+"mob:collectorsreap:tiger_prawn"
+],
+"cosmopolitan:fiddlehead": [
+"harvest:cosmopolitan:potted_fiddlehead_greens"
+],
+"cosmopolitan:snow_cone": [
+"chest:冰堡（trek）、巨型雪人（trek）"
+],
+"cosmopolitan:strawberry_gulime": [
+"chest:森林城堡 木桶、森林城堡"
+],
+"cosmopolitan:wildberry": [
+"harvest:cosmopolitan:potted_wildberry_bush"
+],
+"crabbersdelight:clam": [
+"fishing"
+],
+"crabbersdelight:clawster": [
+"fishing"
+],
+"crabbersdelight:coconut_halve": [
+"harvest:crabbersdelight:coconut"
+],
+"crabbersdelight:crab": [
+"mob:crabbersdelight:crab",
+"fishing"
+],
+"crabbersdelight:crab_claw": [
+"mob:crabbersdelight:crab"
+],
+"crabbersdelight:palm_hanging_sign": [
+"harvest:crabbersdelight:palm_wall_hanging_sign"
+],
+"crabbersdelight:palm_sapling": [
+"harvest:crabbersdelight:palm_leaves",
+"biomes:beach"
+],
+"crabbersdelight:palm_sign": [
+"harvest:crabbersdelight:palm_wall_sign"
+],
+"crabbersdelight:palm_trapdoor_bottom": [
+"harvest:crabbersdelight:palm_trapdoor"
+],
+"crabbersdelight:shrimp": [
+"fishing"
+],
+"crockpot:asparagus": [
+"harvest:crockpot:asparaguses"
+],
+"crockpot:asparagus_seeds": [
+"harvest:crockpot:asparaguses"
+],
+"crockpot:asparagus_soup": [
+"craft_crockpot",
+"cp:need:1:crockpot:asparagus,sob:asparagus",
+"cp:min:VEGGIE:2.5",
+"cp:none:MEAT",
+"cp:none:INEDIBLE"
+],
+"crockpot:avaj": [
+"craft_crockpot",
+"cp:hard"
+],
+"crockpot:bacon_eggs": [
+"craft_crockpot",
+"cp:min:EGG:2.0",
+"cp:minx:MEAT:1.0",
+"cp:none:VEGGIE"
+],
+"crockpot:bone_soup": [
+"craft_crockpot",
+"cp:need:2:minecraft:bone,deeperdarker:sculk_bone,alexscaves:heavy_bone",
+"cp:lt:2:minecraft:bone,deeperdarker:sculk_bone,alexscaves:heavy_bone",
+"cp:need:1:crockpot:onion,farm_and_charm:onion,biomeswevegone:oddion_bulb",
+"cp:max:INEDIBLE:2.0"
+],
+"crockpot:bone_stew": [
+"craft_crockpot",
+"cp:min:MEAT:3.0",
+"cp:none:INEDIBLE"
+],
+"crockpot:breakfast_skillet": [
+"craft_crockpot",
+"cp:min:EGG:1.0",
+"cp:min:VEGGIE:1.0",
+"cp:none:MEAT",
+"cp:none:DAIRY"
+],
+"crockpot:bunny_stew": [
+"craft_crockpot",
+"cp:need:1:minecraft:cooked_rabbit,minecraft:rabbit",
+"cp:min:FROZEN:2.0",
+"cp:max:MEAT:0.5",
+"cp:none:INEDIBLE"
+],
+"crockpot:california_roll": [
+"craft_crockpot",
+"cp:need:2:minecraft:dried_kelp,minecraft:kelp",
+"cp:min:FISH:1.0"
+],
+"crockpot:candy": [
+"craft_crockpot",
+"cp:need:1:minecraft:honeycomb,crockpot:corn,crockpot:popcorn",
+"cp:min:SWEETENER:2.0",
+"cp:none:MEAT",
+"cp:none:VEGGIE"
+],
+"crockpot:ceviche": [
+"craft_crockpot",
+"cp:min:FISH:2.0",
+"cp:minx:FROZEN:0.0",
+"cp:none:INEDIBLE",
+"cp:none:EGG"
+],
+"crockpot:corn": [
+"harvest:crockpot:corns"
+],
+"crockpot:corn_seeds": [
+"harvest:crockpot:corns"
+],
+"crockpot:eggplant": [
+"harvest:crockpot:eggplants"
+],
+"crockpot:eggplant_seeds": [
+"harvest:crockpot:eggplants"
+],
+"crockpot:fish_sticks": [
+"craft_crockpot",
+"cp:minx:FISH:0.0",
+"cp:need:1:minecraft:bamboo,minecraft:stick",
+"cp:max:INEDIBLE:1.0"
+],
+"crockpot:fish_tacos": [
+"craft_crockpot",
+"cp:minx:FISH:0.0",
+"cp:need:1:crockpot:corn,crockpot:popcorn,farm_and_charm:corn"
+],
+"crockpot:flower_salad": [
+"craft_crockpot",
+"cp:need:1:minecraft:chorus_flower",
+"cp:min:VEGGIE:2.0",
+"cp:none:MEAT",
+"cp:none:INEDIBLE",
+"cp:none:EGG",
+"cp:none:SWEETENER",
+"cp:none:FRUIT"
+],
+"crockpot:frog_legs": [
+"mob:minecraft:frog"
+],
+"crockpot:froggle_bunwich": [
+"craft_crockpot",
+"cp:need:1:crockpot:cooked_frog_legs,crockpot:frog_legs,croptopia:fried_frog_legs",
+"cp:min:VEGGIE:0.5"
+],
+"crockpot:fruit_medley": [
+"craft_crockpot",
+"cp:min:FRUIT:3.0",
+"cp:none:MEAT",
+"cp:none:VEGGIE"
+],
+"crockpot:garlic": [
+"harvest:crockpot:garlics"
+],
+"crockpot:garlic_seeds": [
+"harvest:crockpot:garlics"
+],
+"crockpot:gazpacho": [
+"craft_crockpot",
+"cp:need:2:crockpot:asparagus,sob:asparagus",
+"cp:min:FROZEN:2.0"
+],
+"crockpot:glow_berry_mousse": [
+"craft_crockpot",
+"cp:need:2:minecraft:glow_berries",
+"cp:min:FRUIT:2.0",
+"cp:none:MEAT",
+"cp:none:INEDIBLE"
+],
+"crockpot:gummy_cake": [
+"craft_crockpot",
+"cp:minx:SWEETENER:0.0",
+"cp:need:1:minecraft:slime_ball,tconstruct:sky_slime_ball,tconstruct:ender_slime_ball"
+],
+"crockpot:honey_ham": [
+"craft_crockpot",
+"cp:need:1:minecraft:honey_bottle,minecraft:honeycomb",
+"cp:min:MEAT:1.5",
+"cp:none:INEDIBLE"
+],
+"crockpot:honey_nuggets": [
+"craft_crockpot",
+"cp:need:1:minecraft:honey_bottle,minecraft:honeycomb",
+"cp:minx:MEAT:0.0",
+"cp:maxx:MEAT:1.5",
+"cp:none:INEDIBLE"
+],
+"crockpot:hot_chili": [
+"craft_crockpot",
+"cp:min:MEAT:1.5",
+"cp:min:VEGGIE:1.5"
+],
+"crockpot:hot_cocoa": [
+"craft_crockpot",
+"cp:hard"
+],
+"crockpot:ice_cream": [
+"craft_crockpot",
+"cp:minx:FROZEN:0.0",
+"cp:minx:DAIRY:0.0",
+"cp:minx:SWEETENER:0.0",
+"cp:none:MEAT",
+"cp:none:VEGGIE",
+"cp:none:INEDIBLE",
+"cp:none:EGG"
+],
+"crockpot:iced_tea": [
+"craft_crockpot",
+"cp:need:2:minecraft:fern,delightful:green_tea_leaf,farmersrespite:green_tea_leaves",
+"cp:minx:SWEETENER:0.0",
+"cp:minx:FROZEN:0.0"
+],
+"crockpot:jammy_preserves": [
+"craft_crockpot",
+"cp:minx:FRUIT:0.0",
+"cp:none:MEAT",
+"cp:none:VEGGIE",
+"cp:none:INEDIBLE"
+],
+"crockpot:kabobs": [
+"craft_crockpot",
+"cp:minx:MEAT:0.0",
+"cp:need:1:minecraft:bamboo,minecraft:stick",
+"cp:max:MONSTER:1.0",
+"cp:max:INEDIBLE:1.0"
+],
+"crockpot:mashed_potatoes": [
+"craft_crockpot",
+"cp:need:2:minecraft:baked_potato,minecraft:potato,moredelight:diced_potatoes",
+"cp:need:1:crockpot:garlic,veggiesdelight:garlic,veggiesdelight:garlic_clove",
+"cp:none:MEAT",
+"cp:none:INEDIBLE"
+],
+"crockpot:meat_balls": [
+"craft_crockpot",
+"cp:minx:MEAT:0.0",
+"cp:none:INEDIBLE"
+],
+"crockpot:milkmade_hat": [
+"craft_crockpot",
+"cp:need:1:crockpot:hoglin_nose",
+"cp:need:1:minecraft:bamboo",
+"cp:min:DAIRY:1.0"
+],
+"crockpot:monster_lasagna": [
+"craft_crockpot",
+"cp:min:MONSTER:2.0",
+"cp:none:INEDIBLE"
+],
+"crockpot:monster_tartare": [
+"craft_crockpot",
+"cp:min:MONSTER:2.0",
+"cp:min:EGG:1.0",
+"cp:min:VEGGIE:0.5"
+],
+"crockpot:moqueca": [
+"craft_crockpot",
+"cp:minx:FISH:0.0",
+"cp:need:1:crockpot:onion,farm_and_charm:onion,biomeswevegone:oddion_bulb",
+"cp:need:1:farm_and_charm:tomato,crockpot:tomato,some_assembly_required:tomato_slices",
+"cp:none:INEDIBLE"
+],
+"crockpot:mushy_cake": [
+"craft_crockpot",
+"cp:need:1:minecraft:brown_mushroom",
+"cp:need:1:minecraft:red_mushroom",
+"cp:need:1:minecraft:crimson_fungus",
+"cp:need:1:minecraft:warped_fungus"
+],
+"crockpot:netherosia": [
+"craft_crockpot",
+"cp:need:1:crockpot:collected_dust"
+],
+"crockpot:onion": [
+"harvest:crockpot:onions"
+],
+"crockpot:onion_seeds": [
+"harvest:crockpot:onions"
+],
+"crockpot:pepper": [
+"harvest:crockpot:peppers"
+],
+"crockpot:pepper_popper": [
+"craft_crockpot",
+"cp:need:1:crockpot:pepper,kaleidoscope_cookery:red_chili,kaleidoscope_cookery:green_chili",
+"cp:minx:MEAT:0.0",
+"cp:max:MEAT:1.5",
+"cp:none:INEDIBLE"
+],
+"crockpot:pepper_seeds": [
+"harvest:crockpot:peppers"
+],
+"crockpot:perogies": [
+"craft_crockpot",
+"cp:minx:EGG:0.0",
+"cp:minx:MEAT:0.0",
+"cp:minx:VEGGIE:0.0",
+"cp:none:INEDIBLE"
+],
+"crockpot:plain_omelette": [
+"craft_crockpot",
+"cp:min:EGG:3.0"
+],
+"crockpot:potato_souffle": [
+"craft_crockpot",
+"cp:need:2:minecraft:baked_potato,minecraft:potato,moredelight:diced_potatoes",
+"cp:minx:EGG:0.0",
+"cp:none:MEAT",
+"cp:none:INEDIBLE"
+],
+"crockpot:potato_tornado": [
+"craft_crockpot",
+"cp:need:1:minecraft:baked_potato,minecraft:potato,moredelight:diced_potatoes",
+"cp:need:1:minecraft:bamboo,minecraft:stick",
+"cp:max:MONSTER:1.0",
+"cp:none:MEAT",
+"cp:max:INEDIBLE:2.0"
+],
+"crockpot:pow_cake": [
+"craft_crockpot",
+"cp:need:1:minecraft:bamboo,minecraft:stick",
+"cp:need:1:minecraft:honey_bottle,minecraft:honeycomb",
+"cp:need:1:crockpot:corn,crockpot:popcorn,farm_and_charm:corn"
+],
+"crockpot:pumpkin_cookie": [
+"craft_crockpot",
+"cp:need:1:minecraft:pumpkin,autumnity:large_pumpkin_slice,farmersdelight:pumpkin_slice",
+"cp:min:SWEETENER:2.0"
+],
+"crockpot:ratatouille": [
+"craft_crockpot",
+"cp:none:MEAT",
+"cp:minx:VEGGIE:0.0",
+"cp:none:INEDIBLE"
+],
+"crockpot:salmon_sushi": [
+"craft_crockpot",
+"cp:need:1:minecraft:cooked_salmon,minecraft:salmon,farmersdelight:cooked_salmon_slice",
+"cp:need:1:minecraft:dried_kelp"
+],
+"crockpot:salsa": [
+"craft_crockpot",
+"cp:need:1:farm_and_charm:tomato,crockpot:tomato,some_assembly_required:tomato_slices",
+"cp:need:1:crockpot:onion,farm_and_charm:onion,biomeswevegone:oddion_bulb",
+"cp:none:MEAT",
+"cp:none:INEDIBLE",
+"cp:none:EGG"
+],
+"crockpot:scotch_egg": [
+"craft_crockpot",
+"cp:need:1:minecraft:sniffer_egg,minecraft:turtle_egg,alexsmobs:caiman_egg",
+"cp:min:VEGGIE:1.0"
+],
+"crockpot:seafood_gumbo": [
+"craft_crockpot",
+"cp:minx:FISH:2.0"
+],
+"crockpot:snake_bone_soup": [
+"craft_crockpot",
+"cp:need:2:minecraft:bone,deeperdarker:sculk_bone,alexscaves:heavy_bone",
+"cp:min:MEAT:2.0"
+],
+"crockpot:steamed_ham_sandwich": [
+"craft_crockpot",
+"cp:min:VEGGIE:2.0",
+"cp:need:1:minecraft:cooked_porkchop,minecraft:porkchop,farmersdelight:bacon",
+"cp:need:1:minecraft:fern,farm_and_charm:lettuce,farmersdelight:cabbage"
+],
+"crockpot:steamed_sticks": [
+"craft_crockpot",
+"cp:minx:INEDIBLE:0.0",
+"cp:none:MEAT",
+"cp:none:FISH",
+"cp:none:EGG",
+"cp:none:MONSTER",
+"cp:none:DAIRY"
+],
+"crockpot:stuffed_eggplant": [
+"craft_crockpot",
+"cp:need:1:crockpot:eggplant,crockpot:cooked_eggplant,dumplings_delight:eggplant",
+"cp:min:VEGGIE:1.5"
+],
+"crockpot:surf_n_turf": [
+"craft_crockpot",
+"cp:min:MEAT:2.5",
+"cp:min:FISH:1.5",
+"cp:none:FROZEN"
+],
+"crockpot:syrup": [
+"craft_crockpot",
+"cp:need:4:minecraft:beetroot,minecraft:honeycomb,minecraft:sugar_cane"
+],
+"crockpot:taffy": [
+"craft_crockpot",
+"cp:min:SWEETENER:3.0",
+"cp:none:MEAT"
+],
+"crockpot:tea": [
+"craft_crockpot",
+"cp:need:2:minecraft:fern,delightful:green_tea_leaf,farmersrespite:green_tea_leaves",
+"cp:minx:SWEETENER:0.0",
+"cp:none:MEAT",
+"cp:max:VEGGIE:1.0",
+"cp:none:INEDIBLE"
+],
+"crockpot:tomato": [
+"harvest:crockpot:tomatoes"
+],
+"crockpot:tomato_seeds": [
+"harvest:crockpot:tomatoes"
+],
+"crockpot:tropical_bouillabaisse": [
+"craft_crockpot",
+"cp:need:2:minecraft:tropical_fish",
+"cp:min:FISH:2.5",
+"cp:minx:VEGGIE:0.0"
+],
+"crockpot:turkey_dinner": [
+"craft_crockpot",
+"cp:need:2:minecraft:chicken,minecraft:cooked_chicken,farmersdelight:cooked_chicken_cuts",
+"cp:minx:MEAT:1.0",
+"cp:hard"
+],
+"crockpot:veg_stinger": [
+"craft_crockpot",
+"cp:need:2:crockpot:asparagus,sob:asparagus,farm_and_charm:tomato",
+"cp:min:VEGGIE:2.5",
+"cp:minx:FROZEN:0.0",
+"cp:none:MEAT",
+"cp:none:INEDIBLE",
+"cp:none:EGG"
+],
+"crockpot:volt_goat_jelly": [
+"craft_crockpot",
+"cp:need:1:crockpot:volt_goat_horn",
+"cp:min:SWEETENER:2.0",
+"cp:none:MEAT"
+],
+"crockpot:watermelon_icle": [
+"craft_crockpot",
+"cp:need:1:minecraft:melon,minecraft:melon_slice,delightful:mini_melon",
+"cp:minx:FROZEN:0.0",
+"cp:need:1:minecraft:bamboo,minecraft:stick",
+"cp:none:MEAT",
+"cp:none:VEGGIE",
+"cp:none:EGG"
+],
+"crockpot:wet_goop": [
+"craft_crockpot"
+],
+"culturaldelights:avocado": [
+"harvest:culturaldelights:avocado_bundle",
+"harvest:culturaldelights:avocado_leaves"
+],
+"culturaldelights:avocado_sapling": [
+"harvest:culturaldelights:avocado_leaves",
+"harvest:culturaldelights:fruiting_avocado_leaves"
+],
+"culturaldelights:corn_cob": [
+"harvest:culturaldelights:corn_upper"
+],
+"culturaldelights:corn_kernels": [
+"harvest:culturaldelights:corn",
+"harvest:culturaldelights:wild_corn"
+],
+"culturaldelights:cucumber": [
+"harvest:culturaldelights:cucumbers",
+"harvest:culturaldelights:wild_cucumbers"
+],
+"culturaldelights:cucumber_seeds": [
+"harvest:culturaldelights:cucumbers",
+"harvest:culturaldelights:wild_cucumbers"
+],
+"culturaldelights:eggplant": [
+"harvest:culturaldelights:eggplants"
+],
+"culturaldelights:eggplant_crate": [
+"chest:森林城堡 木桶、森林城堡、森林房屋"
+],
+"culturaldelights:eggplant_seeds": [
+"harvest:culturaldelights:eggplants",
+"harvest:culturaldelights:wild_eggplants"
+],
+"culturaldelights:glow_squid": [
+"mob:minecraft:glow_squid"
+],
+"culturaldelights:squid": [
+"mob:minecraft:squid"
+],
+"culturaldelights:white_eggplant": [
+"harvest:culturaldelights:wild_eggplants"
+],
+"culturaldelights:white_eggplant_crate": [
+"chest:平原房屋"
+],
+"deeperdarker:bloom_berries": [
+"harvest:deeperdarker:glowing_vines_plant"
+],
+"deeperdarker:blooming_stem": [
+"harvest:deeperdarker:potted_blooming_stem"
+],
+"deeperdarker:cobbled_gloomslate": [
+"harvest:deeperdarker:gloomslate"
+],
+"deeperdarker:cobbled_sculk_stone": [
+"harvest:deeperdarker:blooming_sculk_stone",
+"harvest:deeperdarker:sculk_stone"
+],
+"deeperdarker:echo_log": [
+"loot_chest"
+],
+"deeperdarker:echo_sapling": [
+"harvest:deeperdarker:echo_leaves",
+"harvest:deeperdarker:potted_echo_sapling"
+],
+"deeperdarker:sculk_bone": [
+"mob:deeperdarker:shattered"
+],
+"deeperdarker:sculk_stone": [
+"loot_chest"
+],
+"deeperdarker:sculk_tendrils": [
+"harvest:deeperdarker:sculk_tendrils_plant"
+],
+"deeperdarker:sculk_vines": [
+"harvest:deeperdarker:sculk_vines_plant"
+],
+"delightful:cantaloupe_seeds": [
+"harvest:delightful:cantaloupe_plant"
+],
+"delightful:cantaloupe_slice": [
+"harvest:delightful:sliced_cantaloupe"
+],
+"delightful:salmonberries": [
+"harvest:delightful:salmonberry_bush",
+"harvest:delightful:wild_salmonberries"
+],
+"delightful:salmonberry_pips": [
+"harvest:delightful:salmonberry_bush"
+],
+"delighto_flight:clear_cloudshroom": [
+"harvest:delighto_flight:cloudshroom_colony"
+],
+"delighto_flight:cloud_berries": [
+"harvest:delighto_flight:cloud_berry_bush",
+"harvest:delighto_flight:cloudberry_bush"
+],
+"delighto_flight:lotus_root": [
+"harvest:delighto_flight:rooted_mud"
+],
+"delighto_flight:lotus_seeds": [
+"harvest:delighto_flight:lotus_flower",
+"harvest:delighto_flight:wild_lotus",
+"biomes:swamp,mangrove_swamp,biomesoplenty:bayou,biomesoplenty:bog,biomesoplenty:floodplain,biomesoplenty:marsh,biomesoplenty:moor,biomesoplenty:muskeg,biomesoplenty:wetland,biomeswevegone:bayou,biomeswevegone:cypress_swamplands,biomeswevegone:white_mangrove_marshes,regions_unexplored:bayou,regions_unexplored:fen,regions_unexplored:fungal_fen,regions_unexplored:marsh,regions_unexplored:old_growth_bayou,terralith:ice_marsh,terralith:orchid_swamp"
+],
+"delighto_flight:rainy_cloudshroom": [
+"harvest:delighto_flight:cloudshroom_colony"
+],
+"delighto_flight:thunder_cloudshroom": [
+"harvest:delighto_flight:cloudshroom_colony"
+],
+"delighto_flight:thunder_fruit": [
+"harvest:delighto_flight:thunder_vine"
+],
+"delighto_flight:thunder_fruit_seeds": [
+"harvest:delighto_flight:thunder_vine"
+],
+"dumplings_delight:calamari": [
+"mob:minecraft:squid"
+],
+"dumplings_delight:chinese_cabbage": [
+"harvest:dumplings_delight:chinese_cabbages"
+],
+"dumplings_delight:garlic": [
+"loot_chest"
+],
+"dumplings_delight:greenonion": [
+"loot_chest"
+],
+"dungeonsdelight:ancient_egg": [
+"harvest:dungeonsdelight:heap_of_ancient_eggs"
+],
+"dungeonsdelight:brined_flesh": [
+"chest:水井（trek）"
+],
+"dungeonsdelight:bug_chops": [
+"chest:树篱迷宫、幻影骑士要塞、幻影骑士要塞2"
+],
+"dungeonsdelight:ghastly_spirits": [
+"chest:幽冥高塔"
+],
+"dungeonsdelight:gunk": [
+"mob:dungeonsdelight:rotten_zombie",
+"harvest:dungeonsdelight:rotten_crop",
+"harvest:dungeonsdelight:rotten_spawner"
+],
+"dungeonsdelight:living_torch": [
+"harvest:dungeonsdelight:wall_living_torch"
+],
+"dungeonsdelight:rancid_reduction": [
+"loot_chest"
+],
+"dungeonsdelight:rotbulb": [
+"mob:dungeonsdelight:monster_yam"
+],
+"dungeonsdelight:sculk_mayo": [
+"chest:远古城市"
+],
+"dungeonsdelight:silverfish_abdomen": [
+"chest:要塞"
+],
+"dungeonsdelight:silverfish_fried_rice": [
+"chest:要塞"
+],
+"dungeonsdelight:sniffer_shank": [
+"mob:minecraft:sniffer"
+],
+"dungeonsdelight:spider_extract": [
+"chest:树篱迷宫"
+],
+"dungeonsdelight:spider_meat": [
+"chest:树篱迷宫、幻影骑士要塞、幻影骑士要塞2"
+],
+"dungeonsdelight:stained_scrap": [
+"harvest:dungeonsdelight:living_campfire"
+],
+"dungeonsdelight:wardenzola_crumbles": [
+"chest:远古城市"
+],
+"ecologics:azalea_flower": [
+"harvest:ecologics:potted_azalea_flower"
+],
+"ecologics:coconut_seedling": [
+"harvest:ecologics:coconut_leaves",
+"harvest:ecologics:potted_coconut_seedling",
+"biomes:beach"
+],
+"ecologics:prickly_pear": [
+"chest:沙漠神殿"
+],
+"ecologics:walnut_sapling": [
+"harvest:ecologics:potted_walnut_sapling",
+"harvest:ecologics:walnut_leaves",
+"biomes:plains"
+],
+"eeeabsmobs:blighted_cobblestone": [
+"harvest:eeeabsmobs:blighted_stone"
+],
+"endermanoverhaul:ancient_pearl": [
+"mob:endermanoverhaul:end_islands_enderman"
+],
+"endermanoverhaul:bubble_pearl": [
+"mob:endermanoverhaul:coral_enderman"
+],
+"endermanoverhaul:corrupted_pearl": [
+"mob:endermanoverhaul:end_enderman"
+],
+"endermanoverhaul:crimson_pearl": [
+"mob:endermanoverhaul:crimson_forest_enderman"
+],
+"endermanoverhaul:icy_pearl": [
+"mob:endermanoverhaul:ice_spikes_enderman",
+"mob:endermanoverhaul:snowy_enderman"
+],
+"endermanoverhaul:soul_pearl": [
+"mob:endermanoverhaul:soulsand_valley_enderman"
+],
+"endermanoverhaul:summoner_pearl": [
+"mob:endermanoverhaul:swamp_enderman",
+"mob:endermanoverhaul:windswept_hills_enderman"
+],
+"endermanoverhaul:warped_pearl": [
+"mob:endermanoverhaul:warped_forest_enderman"
+],
+"endersdelight:amberveil": [
+"harvest:endersdelight:amberveil_mushroom"
+],
+"endersdelight:ethereal_saffron": [
+"harvest:endersdelight:ethereal_saffron_bush"
+],
+"endersdelight:voidpepper": [
+"harvest:endersdelight:voidpepper_block"
+],
+"ends_delight:chorus_cookie": [
+"chest:末地城"
+],
+"ends_delight:chorus_succulent": [
+"chest:末地城"
+],
+"ends_delight:dragon_leg": [
+"mob:minecraft:ender_dragon"
+],
+"ends_delight:dragon_tooth": [
+"mob:minecraft:ender_dragon"
+],
+"ends_delight:dried_endermite_meat": [
+"mob:minecraft:endermite"
+],
+"ends_delight:enderman_gristle": [
+"mob:minecraft:enderman"
+],
+"ends_delight:half_dragon_egg_shell": [
+"harvest:ends_delight:dragon_meat_stew_block",
+"harvest:ends_delight:steamed_dragon_egg_block"
+],
+"ends_delight:raw_dragon_meat": [
+"mob:minecraft:ender_dragon"
+],
+"ends_delight:raw_ender_mite_meat": [
+"mob:minecraft:endermite"
+],
+"ends_delight:shulker_meat": [
+"mob:minecraft:shulker"
+],
+"enigmaticdelicacy:astral_leaf": [
+"harvest:enigmaticdelicacy:astral_leaves",
+"harvest:enigmaticdelicacy:blossoming_astral_leaves"
+],
+"enigmaticdelicacy:astral_leaves": [
+"harvest:enigmaticdelicacy:blossoming_astral_leaves"
+],
+"enigmaticdelicacy:astral_sapling": [
+"harvest:enigmaticdelicacy:astral_leaves",
+"harvest:enigmaticdelicacy:blossoming_astral_leaves"
+],
+"enigmaticdelicacy:enigmatic_fruit": [
+"harvest:enigmaticdelicacy:enigmatic_bush"
+],
+"enigmaticlegacy:astral_dust": [
+"chest:末地城、幻梦塔楼、湮灭空间站1"
+],
+"enigmaticlegacy:astral_fruit": [
+"harvest:enigmaticdelicacy:astral_fruit"
+],
+"enigmaticlegacy:astral_potato": [
+"chest:幻梦塔楼、湮灭空间站1"
+],
+"enigmaticlegacy:etherium_ore": [
+"harvest:enigmaticdelicacy:etherium_ore",
+"biomes:end_highlands,end_midlands"
+],
+"enigmaticlegacy:forbidden_fruit": [
+"chest:地牢、幻梦塔楼"
+],
+"enlightened_end:azure_berries": [
+"harvest:enlightened_end:azure_berry_vine_2"
+],
+"enlightened_end:ennegel_glob": [
+"harvest:enlightened_end:ennegel_block"
+],
+"enlightened_end:malachite": [
+"harvest:enlightened_end:malachite_ore"
+],
+"enlightened_end:stalker_tooth": [
+"mob:enlightened_end:stalker"
+],
+"enlightened_end:void_shale": [
+"harvest:enlightened_end:superheated_pot"
+],
+"etcetera:cotton_flower": [
+"harvest:etcetera:cotton"
+],
+"exquisito:chorus_ice_cream": [
+"chest:末地城"
+],
+"exquisito:elmond": [
+"harvest:exquisito:abandoned_vessel",
+"harvest:exquisito:attached_overworld_elmond_crop"
+],
+"exquisito:jelly_ring_crate": [
+"chest:针叶林铁匠铺 木桶"
+],
+"exquisito:starcloud_bulbs": [
+"chest:飞行末地船（不同寻常的末地）"
+],
+"farm_and_charm:barley": [
+"harvest:farm_and_charm:barley_crop",
+"harvest:farm_and_charm:wild_barley",
+"biomes:plains,sunflower_plains,savanna,savanna_plateau,biomesoplenty:lush_savanna,biomesoplenty:scrubland,biomeswevegone:araucaria_savanna,biomeswevegone:baobab_savanna,biomeswevegone:ironwood_gour,river,windswept_savanna,natures_spirit:arid_savanna,regions_unexplored:baobab_savanna,regions_unexplored:dry_bushland,regions_unexplored:steppe,terralith:fractured_savanna,terralith:savanna_slopes"
+],
+"farm_and_charm:barley_seeds": [
+"harvest:farm_and_charm:barley_crop",
+"harvest:farm_and_charm:wild_barley",
+"biomes:plains,sunflower_plains,savanna,savanna_plateau,biomesoplenty:lush_savanna,biomesoplenty:scrubland,biomeswevegone:araucaria_savanna,biomeswevegone:baobab_savanna,biomeswevegone:ironwood_gour,river,windswept_savanna,natures_spirit:arid_savanna,regions_unexplored:baobab_savanna,regions_unexplored:dry_bushland,regions_unexplored:steppe,terralith:fractured_savanna,terralith:savanna_slopes"
+],
+"farm_and_charm:corn": [
+"harvest:farm_and_charm:corn_crop",
+"harvest:farm_and_charm:wild_corn",
+"biomes:plains,savanna,savanna_plateau,badlands,eroded_badlands,wooded_badlands,biomesoplenty:lush_savanna,biomesoplenty:scrubland,biomeswevegone:araucaria_savanna,biomeswevegone:baobab_savanna,biomeswevegone:ironwood_gour,biomeswevegone:red_rock_valley,biomeswevegone:rugged_badlands,biomeswevegone:sierra_badlands,windswept_savanna,natures_spirit:arid_savanna,regions_unexplored:baobab_savanna,regions_unexplored:dry_bushland,regions_unexplored:steppe,terralith:bryce_canyon,terralith:fractured_savanna,terralith:painted_mountains,terralith:savanna_badlands,terralith:savanna_slopes"
+],
+"farm_and_charm:farmers_bread": [
+"chest:鬼屋（trek）"
+],
+"farm_and_charm:kernels": [
+"harvest:farm_and_charm:corn_crop",
+"harvest:farm_and_charm:wild_corn",
+"biomes:plains,savanna,savanna_plateau,badlands,eroded_badlands,wooded_badlands,biomesoplenty:lush_savanna,biomesoplenty:scrubland,biomeswevegone:araucaria_savanna,biomeswevegone:baobab_savanna,biomeswevegone:ironwood_gour,biomeswevegone:red_rock_valley,biomeswevegone:rugged_badlands,biomeswevegone:sierra_badlands,windswept_savanna,natures_spirit:arid_savanna,regions_unexplored:baobab_savanna,regions_unexplored:dry_bushland,regions_unexplored:steppe,terralith:bryce_canyon,terralith:fractured_savanna,terralith:painted_mountains,terralith:savanna_badlands,terralith:savanna_slopes"
+],
+"farm_and_charm:lettuce": [
+"harvest:farm_and_charm:lettuce_crop",
+"harvest:farm_and_charm:wild_lettuce"
+],
+"farm_and_charm:lettuce_seeds": [
+"harvest:farm_and_charm:lettuce_crop",
+"harvest:farm_and_charm:wild_lettuce"
+],
+"farm_and_charm:oat": [
+"harvest:farm_and_charm:oat_crop",
+"harvest:farm_and_charm:wild_oat",
+"biomes:meadow,taiga,old_growth_pine_taiga,old_growth_spruce_taiga,snowy_taiga,biomesoplenty:bog,biomesoplenty:coniferous_forest,biomesoplenty:dead_forest,biomesoplenty:field,biomesoplenty:fir_clearing,biomesoplenty:hot_springs,biomesoplenty:maple_woods,biomesoplenty:old_growth_dead_forest,biomesoplenty:ominous_woods,biomesoplenty:tundra,biomeswevegone:frosted_taiga,biomeswevegone:maple_taiga,regions_unexplored:blackwood_taiga,regions_unexplored:boreal_taiga,regions_unexplored:golden_boreal_taiga,regions_unexplored:pine_taiga,regions_unexplored:redwoods,regions_unexplored:sparse_redwoods,terralith:birch_taiga,terralith:forested_highlands,terralith:lush_valley,terralith:shield,terralith:wintry_forest,terralith:yellowstone,terralith:yosemite_lowlands"
+],
+"farm_and_charm:oat_seeds": [
+"harvest:farm_and_charm:oat_crop",
+"harvest:farm_and_charm:wild_oat",
+"biomes:meadow,taiga,old_growth_pine_taiga,old_growth_spruce_taiga,snowy_taiga,biomesoplenty:bog,biomesoplenty:coniferous_forest,biomesoplenty:dead_forest,biomesoplenty:field,biomesoplenty:fir_clearing,biomesoplenty:hot_springs,biomesoplenty:maple_woods,biomesoplenty:old_growth_dead_forest,biomesoplenty:ominous_woods,biomesoplenty:tundra,biomeswevegone:frosted_taiga,biomeswevegone:maple_taiga,regions_unexplored:blackwood_taiga,regions_unexplored:boreal_taiga,regions_unexplored:golden_boreal_taiga,regions_unexplored:pine_taiga,regions_unexplored:redwoods,regions_unexplored:sparse_redwoods,terralith:birch_taiga,terralith:forested_highlands,terralith:lush_valley,terralith:shield,terralith:wintry_forest,terralith:yellowstone,terralith:yosemite_lowlands"
+],
+"farm_and_charm:onion": [
+"harvest:farm_and_charm:onion_crop",
+"harvest:farm_and_charm:wild_onions"
+],
+"farm_and_charm:strawberry": [
+"harvest:farm_and_charm:strawberry_crop",
+"harvest:farm_and_charm:wild_strawberries"
+],
+"farm_and_charm:strawberry_seeds": [
+"harvest:farm_and_charm:strawberry_crop",
+"harvest:farm_and_charm:wild_strawberries"
+],
+"farm_and_charm:tomato": [
+"harvest:farm_and_charm:tomato_crop",
+"harvest:farm_and_charm:wild_tomatoes",
+"biomes:plains,savanna,savanna_plateau,badlands,eroded_badlands,wooded_badlands,biomesoplenty:lush_savanna,biomesoplenty:scrubland,biomeswevegone:araucaria_savanna,biomeswevegone:baobab_savanna,biomeswevegone:ironwood_gour,biomeswevegone:red_rock_valley,biomeswevegone:rugged_badlands,biomeswevegone:sierra_badlands,windswept_savanna,natures_spirit:arid_savanna,regions_unexplored:baobab_savanna,regions_unexplored:dry_bushland,regions_unexplored:steppe,terralith:bryce_canyon,terralith:fractured_savanna,terralith:painted_mountains,terralith:savanna_badlands,terralith:savanna_slopes"
+],
+"farm_and_charm:tomato_seeds": [
+"harvest:farm_and_charm:tomato_crop",
+"harvest:farm_and_charm:wild_tomatoes",
+"biomes:plains,savanna,savanna_plateau,badlands,eroded_badlands,wooded_badlands,biomesoplenty:lush_savanna,biomesoplenty:scrubland,biomeswevegone:araucaria_savanna,biomeswevegone:baobab_savanna,biomeswevegone:ironwood_gour,biomeswevegone:red_rock_valley,biomeswevegone:rugged_badlands,biomeswevegone:sierra_badlands,windswept_savanna,natures_spirit:arid_savanna,regions_unexplored:baobab_savanna,regions_unexplored:dry_bushland,regions_unexplored:steppe,terralith:bryce_canyon,terralith:fractured_savanna,terralith:painted_mountains,terralith:savanna_badlands,terralith:savanna_slopes"
+],
+"farmersdelight:bacon": [
+"loot_chest"
+],
+"farmersdelight:bone_broth": [
+"chest:工兵矿山、亡灵矿山"
+],
+"farmersdelight:cabbage": [
+"harvest:farmersdelight:cabbages",
+"harvest:farmersdelight:wild_cabbages",
+"biomes:beach"
+],
+"farmersdelight:cabbage_leaf": [
+"loot_chest"
+],
+"farmersdelight:cabbage_seeds": [
+"harvest:farmersdelight:cabbages",
+"harvest:farmersdelight:wild_cabbages",
+"biomes:beach"
+],
+"farmersdelight:carrot_crate": [
+"chest:森林城堡"
+],
+"farmersdelight:cooking_pot": [
+"harvest:braziliandelight:feijoada_pot",
+"harvest:braziliandelight:fish_moqueca_pot"
+],
+"farmersdelight:diamond_knife": [
+"loot_chest"
+],
+"farmersdelight:flint_knife": [
+"loot_chest"
+],
+"farmersdelight:golden_knife": [
+"loot_chest"
+],
+"farmersdelight:ham": [
+"mob:alexsmobs:tusklin"
+],
+"farmersdelight:iron_knife": [
+"loot_chest"
+],
+"farmersdelight:melon_juice": [
+"chest:雪屋、冰塔（trek）"
+],
+"farmersdelight:minced_beef": [
+"loot_chest"
+],
+"farmersdelight:mutton_chops": [
+"loot_chest"
+],
+"farmersdelight:onion": [
+"harvest:farmersdelight:onions",
+"harvest:farmersdelight:wild_onions"
+],
+"farmersdelight:onion_crate": [
+"chest:森林小教堂、森林城堡 木桶、森林城堡"
+],
+"farmersdelight:potato_crate": [
+"chest:森林城堡"
+],
+"farmersdelight:pumpkin_slice": [
+"harvest:delightful:sliced_pumpkin"
+],
+"farmersdelight:rice": [
+"harvest:farmersdelight:rice_panicles",
+"harvest:farmersdelight:wild_rice"
+],
+"farmersdelight:rice_panicle": [
+"harvest:farmersdelight:rice_panicles"
+],
+"farmersdelight:rich_soil": [
+"harvest:farmersdelight:rich_soil_farmland",
+"harvest:vintagedelight:lush_grass_block"
+],
+"farmersdelight:rope": [
+"loot_chest"
+],
+"farmersdelight:rotten_tomato": [
+"harvest:dungeonsdelight:rotten_tomatoes",
+"harvest:farmersdelight:tomatoes"
+],
+"farmersdelight:smoked_ham": [
+"loot_chest"
+],
+"farmersdelight:straw": [
+"harvest:culturaldelights:corn_upper"
+],
+"farmersdelight:tomato": [
+"harvest:farmersdelight:tomatoes",
+"harvest:farmersdelight:wild_tomatoes"
+],
+"farmersdelight:tomato_crate": [
+"chest:森林小教堂、森林城堡 木桶、森林城堡、森林石匠铺"
+],
+"farmersdelight:tomato_seeds": [
+"harvest:farmersdelight:budding_tomatoes",
+"harvest:farmersdelight:tomatoes"
+],
+"farmersrespite:black_tea_leaves": [
+"harvest:farmersrespite:tea_bush"
+],
+"farmersrespite:coffee_beans": [
+"harvest:farmersrespite:potted_coffee_bush",
+"harvest:farmersrespite:wild_coffee_bush"
+],
+"farmersrespite:coffee_berries": [
+"harvest:farmersrespite:coffee_stem",
+"harvest:farmersrespite:coffee_stem_double"
+],
+"farmersrespite:green_tea_leaves": [
+"harvest:farmersrespite:tea_bush"
+],
+"farmersrespite:tea_seeds": [
+"harvest:farmersrespite:potted_tea_bush",
+"harvest:farmersrespite:small_tea_bush",
+"biomes:swamp,mangrove_swamp,biomesoplenty:bayou,biomesoplenty:bog,biomesoplenty:floodplain,biomesoplenty:marsh,biomesoplenty:moor,biomesoplenty:muskeg,biomesoplenty:wetland,biomeswevegone:bayou,biomeswevegone:cypress_swamplands,biomeswevegone:white_mangrove_marshes,regions_unexplored:bayou,regions_unexplored:fen,regions_unexplored:fungal_fen,regions_unexplored:marsh,regions_unexplored:old_growth_bayou,terralith:ice_marsh,terralith:orchid_swamp"
+],
+"farmersrespite:yellow_tea_leaves": [
+"harvest:farmersrespite:tea_bush"
+],
+"friendsandfoes:buttercup": [
+"harvest:friendsandfoes:potted_buttercup"
+],
+"fruitsdelight:apple_crate": [
+"chest:针叶林铁匠铺 木桶、针叶林伐木场 木桶"
+],
+"fruitsdelight:apple_sapling": [
+"harvest:fruitsdelight:apple_leaves",
+"harvest:fruitsdelight:potted_apple_sapling",
+"biomes:forest,flower_forest,biomesoplenty:forested_field,biomesoplenty:maple_woods,biomesoplenty:mediterranean_forest,biomesoplenty:old_growth_woodland,biomesoplenty:orchard,biomesoplenty:seasonal_forest,biomesoplenty:woodland,terralith:blooming_plateau,terralith:blooming_valley,terralith:lavender_forest,terralith:lavender_valley,terralith:moonlight_grove,terralith:moonlight_valley"
+],
+"fruitsdelight:bayberry": [
+"harvest:fruitsdelight:bayberry_leaves",
+"biomes:swamp,mangrove_swamp,biomesoplenty:floodplain,biomesoplenty:rainforest,biomesoplenty:redwood_forest,biomesoplenty:rocky_rainforest,biomesoplenty:tropics,biomesoplenty:wetland,terralith:amethyst_rainforest,terralith:jungle_mountains,terralith:orchid_swamp,terralith:tropical_jungle"
+],
+"fruitsdelight:bayberry_sapling": [
+"harvest:fruitsdelight:bayberry_leaves",
+"harvest:fruitsdelight:potted_bayberry_sapling",
+"biomes:swamp,mangrove_swamp,biomesoplenty:floodplain,biomesoplenty:rainforest,biomesoplenty:redwood_forest,biomesoplenty:rocky_rainforest,biomesoplenty:tropics,biomesoplenty:wetland,terralith:amethyst_rainforest,terralith:jungle_mountains,terralith:orchid_swamp,terralith:tropical_jungle"
+],
+"fruitsdelight:bellini_cocktail": [
+"chest:绿荫酒吧2、绿荫酒吧"
+],
+"fruitsdelight:blueberry": [
+"harvest:fruitsdelight:blueberry_bush",
+"biomes:taiga,old_growth_pine_taiga,old_growth_spruce_taiga,snowy_taiga,snowy_plains,windswept_hills,windswept_forest,swamp,mangrove_swamp,biomesoplenty:coniferous_forest,biomesoplenty:snowblossom_grove,biomesoplenty:snowy_coniferous_forest,biomesoplenty:snowy_fir_clearing,biomesoplenty:snowy_maple_woods,biomesoplenty:tundra,grove,terralith:alpha_islands_winter,terralith:alpine_grove,terralith:alpine_highlands,terralith:birch_taiga,terralith:cloud_forest,terralith:forested_highlands,terralith:haze_mountain,terralith:highlands,terralith:siberian_grove,terralith:siberian_taiga,terralith:snowy_cherry_grove,terralith:snowy_maple_forest,terralith:wintry_forest,terralith:wintry_lowlands"
+],
+"fruitsdelight:cranberry": [
+"harvest:fruitsdelight:cranberry_bush",
+"biomes:dark_forest,jungle,bamboo_jungle,swamp,mangrove_swamp,biomesoplenty:floodplain,biomesoplenty:rainforest,biomesoplenty:redwood_forest,biomesoplenty:rocky_rainforest,biomesoplenty:tropics,biomesoplenty:wetland,terralith:amethyst_rainforest,terralith:jungle_mountains,terralith:orchid_swamp,terralith:tropical_jungle"
+],
+"fruitsdelight:durian": [
+"harvest:fruitsdelight:durian_leaves",
+"biomes:jungle,bamboo_jungle,sparse_jungle,swamp,mangrove_swamp,biomesoplenty:floodplain,biomesoplenty:rainforest,biomesoplenty:redwood_forest,biomesoplenty:rocky_rainforest,biomesoplenty:tropics,biomesoplenty:wetland,terralith:amethyst_rainforest,terralith:jungle_mountains,terralith:orchid_swamp,terralith:tropical_jungle"
+],
+"fruitsdelight:durian_sapling": [
+"harvest:fruitsdelight:potted_durian_sapling"
+],
+"fruitsdelight:fig": [
+"harvest:fruitsdelight:fig_leaves",
+"biomes:forest,flower_forest,biomesoplenty:forested_field,biomesoplenty:maple_woods,biomesoplenty:mediterranean_forest,biomesoplenty:old_growth_woodland,biomesoplenty:orchard,biomesoplenty:seasonal_forest,biomesoplenty:woodland,terralith:blooming_plateau,terralith:blooming_valley,terralith:lavender_forest,terralith:lavender_valley,terralith:moonlight_grove,terralith:moonlight_valley"
+],
+"fruitsdelight:fig_sapling": [
+"harvest:fruitsdelight:fig_leaves",
+"harvest:fruitsdelight:potted_fig_sapling",
+"biomes:forest,flower_forest,biomesoplenty:forested_field,biomesoplenty:maple_woods,biomesoplenty:mediterranean_forest,biomesoplenty:old_growth_woodland,biomesoplenty:orchard,biomesoplenty:seasonal_forest,biomesoplenty:woodland,terralith:blooming_plateau,terralith:blooming_valley,terralith:lavender_forest,terralith:lavender_valley,terralith:moonlight_grove,terralith:moonlight_valley"
+],
+"fruitsdelight:hamimelon_seeds": [
+"harvest:fruitsdelight:attached_hamimelon_stem",
+"harvest:fruitsdelight:hamimelon_stem"
+],
+"fruitsdelight:hamimelon_slice": [
+"harvest:fruitsdelight:hamimelon",
+"biomes:desert,biomesoplenty:cold_desert,biomesoplenty:lush_desert,terralith:desert_canyon,terralith:desert_oasis,terralith:desert_spires,terralith:lush_desert,terralith:sandstone_valley"
+],
+"fruitsdelight:hawberry": [
+"harvest:fruitsdelight:hawberry_leaves",
+"biomes:taiga,old_growth_pine_taiga,old_growth_spruce_taiga,biomesoplenty:coniferous_forest,biomesoplenty:snowblossom_grove,biomesoplenty:snowy_coniferous_forest,biomesoplenty:snowy_fir_clearing,biomesoplenty:snowy_maple_woods,biomesoplenty:tundra,terralith:alpha_islands_winter,terralith:alpine_grove,terralith:alpine_highlands,terralith:birch_taiga,terralith:cloud_forest,terralith:forested_highlands,terralith:haze_mountain,terralith:highlands,terralith:siberian_grove,terralith:siberian_taiga,terralith:snowy_cherry_grove,terralith:snowy_maple_forest,terralith:wintry_forest,terralith:wintry_lowlands"
+],
+"fruitsdelight:hawberry_sapling": [
+"harvest:fruitsdelight:hawberry_leaves",
+"harvest:fruitsdelight:potted_hawberry_sapling",
+"biomes:taiga,old_growth_pine_taiga,old_growth_spruce_taiga,biomesoplenty:coniferous_forest,biomesoplenty:snowblossom_grove,biomesoplenty:snowy_coniferous_forest,biomesoplenty:snowy_fir_clearing,biomesoplenty:snowy_maple_woods,biomesoplenty:tundra,terralith:alpha_islands_winter,terralith:alpine_grove,terralith:alpine_highlands,terralith:birch_taiga,terralith:cloud_forest,terralith:forested_highlands,terralith:haze_mountain,terralith:highlands,terralith:siberian_grove,terralith:siberian_taiga,terralith:snowy_cherry_grove,terralith:snowy_maple_forest,terralith:wintry_forest,terralith:wintry_lowlands"
+],
+"fruitsdelight:kiwi": [
+"harvest:fruitsdelight:kiwi_leaves",
+"biomes:forest,flower_forest,biomesoplenty:forested_field,biomesoplenty:maple_woods,biomesoplenty:mediterranean_forest,biomesoplenty:old_growth_woodland,biomesoplenty:orchard,biomesoplenty:seasonal_forest,biomesoplenty:woodland,terralith:blooming_plateau,terralith:blooming_valley,terralith:lavender_forest,terralith:lavender_valley,terralith:moonlight_grove,terralith:moonlight_valley"
+],
+"fruitsdelight:kiwi_sapling": [
+"harvest:fruitsdelight:kiwi_leaves",
+"harvest:fruitsdelight:potted_kiwi_sapling",
+"biomes:forest,flower_forest,biomesoplenty:forested_field,biomesoplenty:maple_woods,biomesoplenty:mediterranean_forest,biomesoplenty:old_growth_woodland,biomesoplenty:orchard,biomesoplenty:seasonal_forest,biomesoplenty:woodland,terralith:blooming_plateau,terralith:blooming_valley,terralith:lavender_forest,terralith:lavender_valley,terralith:moonlight_grove,terralith:moonlight_valley"
+],
+"fruitsdelight:lemon": [
+"harvest:fruitsdelight:lemon_tree",
+"biomes:plains,sunflower_plains,meadow,biomesoplenty:forested_field,biomesoplenty:maple_woods,biomesoplenty:mediterranean_forest,biomesoplenty:old_growth_woodland,biomesoplenty:orchard,biomesoplenty:seasonal_forest,biomesoplenty:woodland,terralith:blooming_plateau,terralith:blooming_valley,terralith:lavender_forest,terralith:lavender_valley,terralith:moonlight_grove,terralith:moonlight_valley"
+],
+"fruitsdelight:lychee": [
+"harvest:fruitsdelight:lychee_leaves",
+"biomes:jungle,bamboo_jungle,biomesoplenty:floodplain,biomesoplenty:rainforest,biomesoplenty:redwood_forest,biomesoplenty:rocky_rainforest,biomesoplenty:tropics,biomesoplenty:wetland,terralith:amethyst_rainforest,terralith:jungle_mountains,terralith:orchid_swamp,terralith:tropical_jungle"
+],
+"fruitsdelight:lychee_sapling": [
+"harvest:fruitsdelight:lychee_leaves",
+"harvest:fruitsdelight:potted_lychee_sapling",
+"biomes:jungle,bamboo_jungle,biomesoplenty:floodplain,biomesoplenty:rainforest,biomesoplenty:redwood_forest,biomesoplenty:rocky_rainforest,biomesoplenty:tropics,biomesoplenty:wetland,terralith:amethyst_rainforest,terralith:jungle_mountains,terralith:orchid_swamp,terralith:tropical_jungle"
+],
+"fruitsdelight:mango": [
+"harvest:fruitsdelight:mango_leaves",
+"biomes:jungle,bamboo_jungle,biomesoplenty:floodplain,biomesoplenty:rainforest,biomesoplenty:redwood_forest,biomesoplenty:rocky_rainforest,biomesoplenty:tropics,biomesoplenty:wetland,terralith:amethyst_rainforest,terralith:jungle_mountains,terralith:orchid_swamp,terralith:tropical_jungle"
+],
+"fruitsdelight:mango_sapling": [
+"harvest:fruitsdelight:mango_leaves",
+"harvest:fruitsdelight:potted_mango_sapling",
+"biomes:jungle,bamboo_jungle,biomesoplenty:floodplain,biomesoplenty:rainforest,biomesoplenty:redwood_forest,biomesoplenty:rocky_rainforest,biomesoplenty:tropics,biomesoplenty:wetland,terralith:amethyst_rainforest,terralith:jungle_mountains,terralith:orchid_swamp,terralith:tropical_jungle"
+],
+"fruitsdelight:mangosteen": [
+"harvest:fruitsdelight:mangosteen_leaves",
+"biomes:jungle,bamboo_jungle,swamp,mangrove_swamp,biomesoplenty:floodplain,biomesoplenty:rainforest,biomesoplenty:redwood_forest,biomesoplenty:rocky_rainforest,biomesoplenty:tropics,biomesoplenty:wetland,terralith:amethyst_rainforest,terralith:jungle_mountains,terralith:orchid_swamp,terralith:tropical_jungle"
+],
+"fruitsdelight:mangosteen_sapling": [
+"harvest:fruitsdelight:mangosteen_leaves",
+"harvest:fruitsdelight:potted_mangosteen_sapling",
+"biomes:jungle,bamboo_jungle,swamp,mangrove_swamp,biomesoplenty:floodplain,biomesoplenty:rainforest,biomesoplenty:redwood_forest,biomesoplenty:rocky_rainforest,biomesoplenty:tropics,biomesoplenty:wetland,terralith:amethyst_rainforest,terralith:jungle_mountains,terralith:orchid_swamp,terralith:tropical_jungle"
+],
+"fruitsdelight:orange": [
+"harvest:fruitsdelight:orange_leaves",
+"biomes:forest,flower_forest,biomesoplenty:forested_field,biomesoplenty:maple_woods,biomesoplenty:mediterranean_forest,biomesoplenty:old_growth_woodland,biomesoplenty:orchard,biomesoplenty:seasonal_forest,biomesoplenty:woodland,terralith:blooming_plateau,terralith:blooming_valley,terralith:lavender_forest,terralith:lavender_valley,terralith:moonlight_grove,terralith:moonlight_valley"
+],
+"fruitsdelight:orange_sapling": [
+"harvest:fruitsdelight:orange_leaves",
+"harvest:fruitsdelight:potted_orange_sapling",
+"biomes:forest,flower_forest,biomesoplenty:forested_field,biomesoplenty:maple_woods,biomesoplenty:mediterranean_forest,biomesoplenty:old_growth_woodland,biomesoplenty:orchard,biomesoplenty:seasonal_forest,biomesoplenty:woodland,terralith:blooming_plateau,terralith:blooming_valley,terralith:lavender_forest,terralith:lavender_valley,terralith:moonlight_grove,terralith:moonlight_valley"
+],
+"fruitsdelight:peach": [
+"harvest:fruitsdelight:peach_leaves",
+"biomes:sparse_jungle,biomesoplenty:floodplain,biomesoplenty:rainforest,biomesoplenty:redwood_forest,biomesoplenty:rocky_rainforest,biomesoplenty:tropics,biomesoplenty:wetland,terralith:amethyst_rainforest,terralith:jungle_mountains,terralith:orchid_swamp,terralith:tropical_jungle"
+],
+"fruitsdelight:peach_sapling": [
+"harvest:fruitsdelight:peach_leaves",
+"harvest:fruitsdelight:potted_peach_sapling",
+"biomes:sparse_jungle,biomesoplenty:floodplain,biomesoplenty:rainforest,biomesoplenty:redwood_forest,biomesoplenty:rocky_rainforest,biomesoplenty:tropics,biomesoplenty:wetland,terralith:amethyst_rainforest,terralith:jungle_mountains,terralith:orchid_swamp,terralith:tropical_jungle"
+],
+"fruitsdelight:pear": [
+"harvest:fruitsdelight:pear_leaves",
+"biomes:birch_forest,old_growth_birch_forest,biomesoplenty:forested_field,biomesoplenty:maple_woods,biomesoplenty:mediterranean_forest,biomesoplenty:old_growth_woodland,biomesoplenty:orchard,biomesoplenty:seasonal_forest,biomesoplenty:woodland,terralith:blooming_plateau,terralith:blooming_valley,terralith:lavender_forest,terralith:lavender_valley,terralith:moonlight_grove,terralith:moonlight_valley"
+],
+"fruitsdelight:pear_crate": [
+"chest:针叶林铁匠铺 木桶、针叶林伐木场 木桶"
+],
+"fruitsdelight:pear_sapling": [
+"harvest:fruitsdelight:pear_leaves",
+"harvest:fruitsdelight:potted_pear_sapling",
+"biomes:birch_forest,old_growth_birch_forest,biomesoplenty:forested_field,biomesoplenty:maple_woods,biomesoplenty:mediterranean_forest,biomesoplenty:old_growth_woodland,biomesoplenty:orchard,biomesoplenty:seasonal_forest,biomesoplenty:woodland,terralith:blooming_plateau,terralith:blooming_valley,terralith:lavender_forest,terralith:lavender_valley,terralith:moonlight_grove,terralith:moonlight_valley"
+],
+"fruitsdelight:persimmon": [
+"harvest:fruitsdelight:persimmon_leaves",
+"biomes:snowy_taiga,snowy_plains,biomesoplenty:coniferous_forest,biomesoplenty:snowblossom_grove,biomesoplenty:snowy_coniferous_forest,biomesoplenty:snowy_fir_clearing,biomesoplenty:snowy_maple_woods,biomesoplenty:tundra,grove,terralith:alpha_islands_winter,terralith:alpine_grove,terralith:alpine_highlands,terralith:birch_taiga,terralith:cloud_forest,terralith:forested_highlands,terralith:haze_mountain,terralith:highlands,terralith:siberian_grove,terralith:siberian_taiga,terralith:snowy_cherry_grove,terralith:snowy_maple_forest,terralith:wintry_forest,terralith:wintry_lowlands"
+],
+"fruitsdelight:persimmon_crate": [
+"chest:针叶林铁匠铺 木桶、针叶林伐木场 木桶"
+],
+"fruitsdelight:persimmon_sapling": [
+"harvest:fruitsdelight:persimmon_leaves",
+"harvest:fruitsdelight:potted_persimmon_sapling",
+"biomes:snowy_taiga,snowy_plains,biomesoplenty:coniferous_forest,biomesoplenty:snowblossom_grove,biomesoplenty:snowy_coniferous_forest,biomesoplenty:snowy_fir_clearing,biomesoplenty:snowy_maple_woods,biomesoplenty:tundra,grove,terralith:alpha_islands_winter,terralith:alpine_grove,terralith:alpine_highlands,terralith:birch_taiga,terralith:cloud_forest,terralith:forested_highlands,terralith:haze_mountain,terralith:highlands,terralith:siberian_grove,terralith:siberian_taiga,terralith:snowy_cherry_grove,terralith:snowy_maple_forest,terralith:wintry_forest,terralith:wintry_lowlands"
+],
+"fruitsdelight:pineapple": [
+"harvest:fruitsdelight:wild_pineapple",
+"biomes:biomesoplenty:dune_beach,beach"
+],
+"galosphere:allurite_shard": [
+"harvest:galosphere:allurite_cluster",
+"harvest:galosphere:glinted_allurite_cluster",
+"biomes:galosphere:crystal_canyons"
+],
+"galosphere:lichen_cordyceps": [
+"harvest:galosphere:lichen_cordyceps_plant"
+],
+"galosphere:lichen_roots": [
+"harvest:galosphere:potted_lichen_roots"
+],
+"galosphere:lumiere_shard": [
+"harvest:galosphere:glinted_lumiere_cluster",
+"harvest:galosphere:lumiere_cluster",
+"biomes:galosphere:crystal_canyons"
+],
+"galosphere:pink_salt_shard": [
+"harvest:galosphere:pink_salt_cluster"
+],
+"galosphere:raw_silver": [
+"harvest:galosphere:deepslate_silver_ore",
+"harvest:galosphere:silver_ore"
+],
+"galospheric_delight:allurite_pie_slice": [
+"chest:创世神殿4、繁花之宫4"
+],
+"habitat:blowball": [
+"harvest:habitat:potted_blowball"
+],
+"habitat:dreadbud": [
+"harvest:habitat:potted_blooming_dreadbud"
+],
+"habitat:edelweiss": [
+"harvest:habitat:grown_edelweiss_shrub",
+"harvest:habitat:potted_edelweiss"
+],
+"habitat:kabloom_fruit": [
+"harvest:habitat:kabloom_bush"
+],
+"habitat:kabloom_pulp": [
+"harvest:habitat:potted_kabloom_bush"
+],
+"habitat:orange_ball_cactus": [
+"harvest:habitat:flowering_orange_ball_cactus",
+"harvest:habitat:potted_orange_ball_cactus"
+],
+"habitat:orange_ball_cactus_flower": [
+"harvest:habitat:flowering_orange_ball_cactus",
+"harvest:habitat:potted_orange_ball_cactus_flower"
+],
+"habitat:pink_ball_cactus": [
+"harvest:habitat:flowering_pink_ball_cactus",
+"harvest:habitat:potted_pink_ball_cactus"
+],
+"habitat:pink_ball_cactus_flower": [
+"harvest:habitat:flowering_pink_ball_cactus",
+"harvest:habitat:potted_pink_ball_cactus_flower"
+],
+"habitat:purple_anthurium": [
+"harvest:habitat:potted_purple_anthurium",
+"harvest:habitat:tall_purple_anthurium",
+"biomes:jungle,sparse_jungle"
+],
+"habitat:red_anthurium": [
+"harvest:habitat:potted_red_anthurium",
+"harvest:habitat:tall_red_anthurium",
+"biomes:jungle,sparse_jungle"
+],
+"habitat:red_ball_cactus": [
+"harvest:habitat:flowering_red_ball_cactus",
+"harvest:habitat:potted_red_ball_cactus"
+],
+"habitat:red_ball_cactus_flower": [
+"harvest:habitat:flowering_red_ball_cactus",
+"harvest:habitat:potted_red_ball_cactus_flower"
+],
+"habitat:tall_purple_anthurium": [
+"harvest:habitat:potted_tall_purple_anthurium"
+],
+"habitat:tall_red_anthurium": [
+"harvest:habitat:potted_tall_red_anthurium"
+],
+"habitat:tall_white_anthurium": [
+"harvest:habitat:potted_tall_white_anthurium"
+],
+"habitat:tall_yellow_anthurium": [
+"harvest:habitat:potted_tall_yellow_anthurium"
+],
+"habitat:white_anthurium": [
+"harvest:habitat:potted_white_anthurium",
+"harvest:habitat:tall_white_anthurium",
+"biomes:jungle,sparse_jungle"
+],
+"habitat:yellow_anthurium": [
+"harvest:habitat:potted_yellow_anthurium",
+"harvest:habitat:tall_yellow_anthurium",
+"biomes:jungle,sparse_jungle"
+],
+"habitat:yellow_ball_cactus": [
+"harvest:habitat:flowering_yellow_ball_cactus",
+"harvest:habitat:potted_yellow_ball_cactus"
+],
+"habitat:yellow_ball_cactus_flower": [
+"harvest:habitat:flowering_yellow_ball_cactus",
+"harvest:habitat:potted_yellow_ball_cactus_flower"
+],
+"hedgehog:kiwi": [
+"harvest:overweight_farming:overweight_kiwi_block",
+"harvest:overweight_farming:overweight_sliced_kiwi_block"
+],
+"herbalbrews:coffee_beans": [
+"harvest:braziliandelight:wild_coffee_bush",
+"harvest:herbalbrews:coffee_plant"
+],
+"herbalbrews:dried_black_tea": [
+"harvest:herbalbrews:black_tea_leaf_block",
+"harvest:herbalbrews:mixed_tea_leaf_block"
+],
+"herbalbrews:dried_green_tea": [
+"harvest:herbalbrews:dried_out_green_tea_leaf_block"
+],
+"herbalbrews:dried_oolong_tea": [
+"harvest:herbalbrews:oolong_tea_leaf_block"
+],
+"herbalbrews:green_tea_leaf": [
+"harvest:herbalbrews:green_tea_leaf_block",
+"harvest:herbalbrews:mixed_tea_leaf_block"
+],
+"herbalbrews:hibiscus": [
+"harvest:herbalbrews:potted_hibiscus"
+],
+"herbalbrews:lavender": [
+"harvest:herbalbrews:potted_lavender"
+],
+"herbalbrews:lavender_blossom": [
+"harvest:herbalbrews:lavender",
+"biomes:meadow,cherry_grove,biomesoplenty:crag,biomesoplenty:jade_cliffs,biomeswevegone:crag_gardens,biomeswevegone:howling_peaks,frozen_peaks,jagged_peaks,snowy_slopes,stony_peaks,natures_spirit:alpine_highlands,natures_spirit:blooming_highlands,natures_spirit:dusty_slopes,natures_spirit:red_peaks,natures_spirit:sleeted_slopes,natures_spirit:snowcapped_red_peaks,regions_unexplored:arid_mountains,regions_unexplored:highland_fields,regions_unexplored:icy_heights,regions_unexplored:mountains,regions_unexplored:towering_cliffs,terralith:caldera,terralith:emerald_peaks,terralith:rocky_mountains,terralith:scarlet_mountains,terralith:snowy_cherry_grove,terralith:volcanic_peaks"
+],
+"herbalbrews:rooibos_leaf": [
+"harvest:herbalbrews:rooibos_plant",
+"harvest:herbalbrews:wild_rooibos_plant",
+"biomes:savanna,savanna_plateau,biomesoplenty:lush_savanna,biomesoplenty:scrubland,biomeswevegone:araucaria_savanna,biomeswevegone:baobab_savanna,biomeswevegone:ironwood_gour,windswept_savanna,natures_spirit:arid_savanna,regions_unexplored:baobab_savanna,regions_unexplored:dry_bushland,regions_unexplored:steppe,terralith:fractured_savanna,terralith:savanna_slopes"
+],
+"herbalbrews:wild_coffee_plant": [
+"harvest:herbalbrews:potted_wild_coffee"
+],
+"herbalbrews:wild_rooibos_plant": [
+"harvest:herbalbrews:potted_wild_rooibos"
+],
+"herbalbrews:wild_yerba_mate_plant": [
+"harvest:herbalbrews:potted_wild_yerba_mate"
+],
+"herbalbrews:yerba_mate_leaf": [
+"harvest:braziliandelight:yerba_mate_bush",
+"harvest:herbalbrews:wild_yerba_mate_plant"
+],
+"immortalers_delight:alfalfa_seeds": [
+"harvest:immortalers_delight:alfalfa"
+],
+"immortalers_delight:ancient_wood_log": [
+"mob:immortalers_delight:scavenger"
+],
+"immortalers_delight:contains_tea_leisamboo": [
+"harvest:immortalers_delight:leisamboo_crop",
+"harvest:immortalers_delight:leisamboo_stalk"
+],
+"immortalers_delight:evolutcorn_bread": [
+"loot_chest"
+],
+"immortalers_delight:evolutcorn_grains": [
+"harvest:immortalers_delight:evolutcorn"
+],
+"immortalers_delight:gelpitaya": [
+"harvest:immortalers_delight:gelpitaya_crop"
+],
+"immortalers_delight:golden_fabric": [
+"loot_chest"
+],
+"immortalers_delight:golden_kwat_toast": [
+"loot_chest"
+],
+"immortalers_delight:himekaido": [
+"harvest:immortalers_delight:himekaido_fruited_leaves",
+"harvest:immortalers_delight:himekaido_shrub"
+],
+"immortalers_delight:kwat_wheat_seeds": [
+"harvest:immortalers_delight:kwat_wheat"
+],
+"immortalers_delight:kwat_wheat_toast": [
+"loot_chest"
+],
+"immortalers_delight:pearlip": [
+"harvest:immortalers_delight:pearlipearl_bundle"
+],
+"immortalers_delight:rotten_flesh_cuts": [
+"chest:墓地（trek）"
+],
+"immortalers_delight:scarlet_devils_cake": [
+"chest:丛林树屋（trek）"
+],
+"immortalers_delight:sextlotus_leaf": [
+"harvest:immortalers_delight:sextlotus"
+],
+"immortalers_delight:sextlotus_root": [
+"harvest:immortalers_delight:sextlotus"
+],
+"immortalers_delight:sextlotus_seeds": [
+"harvest:immortalers_delight:sextlotus"
+],
+"immortalers_delight:travarice": [
+"harvest:immortalers_delight:travastruggler_leaves_travarice",
+"harvest:immortalers_delight:travastruggler_sapling"
+],
+"immortalers_delight:warped_laurel": [
+"harvest:immortalers_delight:warped_laurel_crop"
+],
+"immortalers_delight:warped_laurel_seeds": [
+"harvest:immortalers_delight:warped_laurel_crop"
+],
+"incubation:chicken_egg_crate": [
+"chest:平原房屋 木桶、平原房屋"
+],
+"incubation:turtle_egg_crate": [
+"chest:要塞、平原房屋"
+],
+"jellyfishing:blue_jellyfish": [
+"mob:jellyfishing:blue_jellyfish",
+"fishing"
+],
+"jellyfishing:blue_jellyfish_jelly": [
+"mob:jellyfishing:blue_jellyfish"
+],
+"jellyfishing:bubble_jellyfish": [
+"mob:jellyfishing:bubble_jellyfish",
+"fishing"
+],
+"jellyfishing:bubble_soap": [
+"mob:jellyfishing:bubble_jellyfish"
+],
+"jellyfishing:bubble_wand": [
+"loot_chest"
+],
+"jellyfishing:coral_plant": [
+"fishing"
+],
+"jellyfishing:cow_jellyfish": [
+"mob:jellyfishing:cow_jellyfish",
+"fishing"
+],
+"jellyfishing:deep_sand": [
+"harvest:jellyfishing:deep_soil"
+],
+"jellyfishing:deep_sprout": [
+"fishing"
+],
+"jellyfishing:gelatinous_milk": [
+"mob:jellyfishing:cow_jellyfish"
+],
+"jellyfishing:grease_ball": [
+"mob:jellyfishing:grease_jellyfish"
+],
+"jellyfishing:grease_jellyfish": [
+"mob:jellyfishing:grease_jellyfish",
+"fishing"
+],
+"jellyfishing:jellyfish": [
+"mob:jellyfishing:jellyfish",
+"fishing"
+],
+"jellyfishing:jellyfish_jelly": [
+"mob:jellyfishing:jellyfish"
+],
+"jellyfishing:jumper_jelly": [
+"mob:jellyfishing:two_fisted_jumper"
+],
+"jellyfishing:krabby_patty": [
+"loot_chest"
+],
+"jellyfishing:lantern_plant": [
+"fishing"
+],
+"jellyfishing:pineapple": [
+"harvest:jellyfishing:pineapple_plant"
+],
+"jellyfishing:pineapple_seeds": [
+"harvest:jellyfishing:pineapple_plant"
+],
+"jellyfishing:seanut": [
+"harvest:jellyfishing:seanut_bush"
+],
+"jellyfishing:tall_lantern_plant": [
+"fishing"
+],
+"jellyfishing:tube_plant": [
+"fishing"
+],
+"jellyfishing:two_fisted_jumper": [
+"mob:jellyfishing:two_fisted_jumper",
+"fishing"
+],
+"kaleidoscope_cookery:caterpillar": [
+"harvest:kaleidoscope_cookery:lettuce_crop"
+],
+"kaleidoscope_cookery:chili_seed": [
+"harvest:kaleidoscope_cookery:chili_crop",
+"harvest:kaleidoscope_nether:soul_pepper"
+],
+"kaleidoscope_cookery:diamond_kitchen_knife": [
+"loot_chest"
+],
+"kaleidoscope_cookery:gold_kitchen_knife": [
+"loot_chest"
+],
+"kaleidoscope_cookery:green_chili": [
+"harvest:kaleidoscope_cookery:chili_crop"
+],
+"kaleidoscope_cookery:lettuce": [
+"harvest:kaleidoscope_cookery:lettuce_crop"
+],
+"kaleidoscope_cookery:lettuce_seed": [
+"harvest:kaleidoscope_cookery:lettuce_crop"
+],
+"kaleidoscope_cookery:oil": [
+"loot_chest"
+],
+"kaleidoscope_cookery:recipe_item": [
+"loot_chest"
+],
+"kaleidoscope_cookery:red_chili": [
+"harvest:kaleidoscope_cookery:chili_crop"
+],
+"kaleidoscope_cookery:rice_panicle": [
+"harvest:kaleidoscope_cookery:rice_crop"
+],
+"kaleidoscope_cookery:straw_block": [
+"loot_chest"
+],
+"kaleidoscope_cookery:straw_hat": [
+"loot_chest"
+],
+"kaleidoscope_cookery:tomato": [
+"harvest:kaleidoscope_cookery:tomato_crop"
+],
+"kaleidoscope_cookery:tomato_seed": [
+"harvest:kaleidoscope_cookery:tomato_crop"
+],
+"kaleidoscope_cookery:wild_rice": [
+"harvest:kaleidoscope_cookery:rice_crop"
+],
+"kaleidoscope_end:dream_berry": [
+"harvest:kaleidoscope_end:dream_berry_head",
+"harvest:kaleidoscope_end:dream_berry_plant",
+"biomes:endergetic:poise_forest,end_barrens,end_highlands,end_midlands,small_end_islands,the_end,unusualend:gloopstone_lands,unusualend:warped_reef"
+],
+"kaleidoscope_end:end_caterpillar": [
+"harvest:kaleidoscope_end:chorus_plant"
+],
+"kaleidoscope_end:ender_mint": [
+"chest:湮灭空间站1"
+],
+"kaleidoscope_end:void_conch": [
+"chest:湮灭空间站1"
+],
+"kaleidoscope_nether:blaze_heart": [
+"loot_chest"
+],
+"kaleidoscope_nether:crimson_fruit": [
+"harvest:kaleidoscope_nether:weeping_cave_vines",
+"harvest:kaleidoscope_nether:weeping_cave_vines_plant",
+"biomes:crimson_forest"
+],
+"kaleidoscope_nether:gilded_fragment": [
+"loot_chest"
+],
+"kaleidoscope_nether:nether_caterpillar": [
+"harvest:kaleidoscope_nether:nether_wart"
+],
+"kaleidoscope_nether:soul_pepper": [
+"loot_chest"
+],
+"kaleidoscope_nether:star_dust": [
+"loot_chest"
+],
+"kaleidoscope_nether:warped_fruit": [
+"harvest:kaleidoscope_nether:twisting_cave_vines",
+"harvest:kaleidoscope_nether:twisting_cave_vines_plant",
+"biomes:warped_forest"
+],
+"kaleidoscope_tavern:grape": [
+"harvest:kaleidoscope_tavern:grape_crop"
+],
+"kaleidoscope_tavern:grapevine": [
+"harvest:kaleidoscope_tavern:gold_grapevine_trellis",
+"harvest:kaleidoscope_tavern:grapevine_trellis"
+],
+"kitchenkarrot:acorn_wine": [
+"chest:针叶林铁匠铺 木桶"
+],
+"kitchenkarrot:chorus_mousse": [
+"chest:末地城"
+],
+"kitchenkarrot:ice_cubes": [
+"loot_chest"
+],
+"kitchenkarrot:mead": [
+"chest:针叶林铁匠铺 木桶"
+],
+"kitchenkarrot:plate_pieces": [
+"harvest:kitchenkarrot:plate"
+],
+"kitchenkarrot:rum": [
+"chest:针叶林铁匠铺 木桶"
+],
+"legendary_monsters:knights_sword_blade_half": [
+"mob:legendary_monsters:haunted_knight"
+],
+"legendary_monsters:long_stick_half": [
+"mob:legendary_monsters:haunted_guard"
+],
+"legionary:forgotten_bone": [
+"loot_chest"
+],
+"legionary:thermal_stone": [
+"mob:legionary:unbreakable"
+],
+"lethality:raw_nihilite": [
+"harvest:lethality:nihilite_ore"
+],
+"ltc2:enchanted_wither_latiao": [
+"craft_crockpot",
+"cp:need:1:ltc2:superior_latiao,ltc2:superior_soylatiao,ltc2:superior_cinder_latiao",
+"cp:need:2:ltc2:pepper_jolokia,ltc2:pepper_bloody,ltc2:pepper_complained",
+"cp:minx:MONSTER:1.5"
+],
+"ltc2:illage_lime": [
+"chest:掠夺者前哨站、/堡垒（trek）、红树林瞭望塔（trek）、海上掠夺者营地（trek）、沙漠前哨站（trek）、丛林前哨站（trek）"
+],
+"ltc2:pepper_black": [
+"harvest:ltc2:peppers_white"
+],
+"ltc2:pepper_bloody": [
+"harvest:ltc2:peppers_bloody",
+"harvest:ltc2:wild_pepper_bloody",
+"biomes:crimson_forest"
+],
+"ltc2:pepper_complained": [
+"harvest:ltc2:peppers_complained",
+"harvest:ltc2:wild_pepper_complained",
+"biomes:warped_forest"
+],
+"ltc2:pepper_endbond": [
+"harvest:ltc2:peppers_endbond",
+"harvest:ltc2:wild_pepper_endbond"
+],
+"ltc2:pepper_frost": [
+"harvest:ltc2:peppers_frost",
+"harvest:ltc2:wild_pepper_frost"
+],
+"ltc2:pepper_green": [
+"harvest:ltc2:peppers_green",
+"harvest:ltc2:wild_pepper_green"
+],
+"ltc2:pepper_jolokia": [
+"harvest:ltc2:peppers_jolokia",
+"harvest:ltc2:wild_pepper_jolokia",
+"biomes:biomesoplenty:crystalline_chasm,biomesoplenty:erupting_inferno,biomesoplenty:undergrowth,biomesoplenty:visceral_heap,biomesoplenty:withered_abyss,basalt_deltas,crimson_forest,nether_wastes,soul_sand_valley,warped_forest,netherexp:black_ice_glaciers,regions_unexplored:blackstone_basin,regions_unexplored:glistering_meadow,regions_unexplored:infernal_holt,regions_unexplored:mycotoxic_undergrowth,regions_unexplored:redstone_abyss"
+],
+"ltc2:pepper_red": [
+"harvest:ltc2:peppers_red",
+"harvest:ltc2:wild_pepper_red"
+],
+"ltc2:pepper_sahara": [
+"harvest:ltc2:peppers_sahara",
+"harvest:ltc2:wild_pepper_sahara",
+"biomes:desert,badlands,eroded_badlands,wooded_badlands,atmospheric:dunes,atmospheric:flourishing_dunes,atmospheric:petrified_dunes,atmospheric:rocky_dunes,atmospheric:scrubland,atmospheric:snowy_scrubland,atmospheric:spiny_thicket,biomesoplenty:dryland,biomesoplenty:lush_desert,biomeswevegone:atacama_outback,biomeswevegone:mojave_desert,biomeswevegone:red_rock_valley,biomeswevegone:rugged_badlands,biomeswevegone:sierra_badlands,biomeswevegone:windswept_desert,regions_unexplored:joshua_desert,regions_unexplored:outback,regions_unexplored:saguaro_desert,terralith:bryce_canyon,terralith:desert_canyon,terralith:desert_oasis,terralith:desert_spires,terralith:lush_desert,terralith:painted_mountains,terralith:sandstone_valley,terralith:savanna_badlands"
+],
+"ltc2:pepper_sweet": [
+"harvest:ltc2:peppers_sweet",
+"harvest:ltc2:wild_pepper_sweet"
+],
+"ltc2:pepper_umbrvol": [
+"harvest:ltc2:peppers_umbrvol",
+"harvest:ltc2:wild_pepper_umbrvol"
+],
+"ltc2:pepper_white": [
+"harvest:ltc2:peppers_white",
+"harvest:ltc2:wild_pepper_white",
+"biomes:dark_forest,savanna,savanna_plateau,swamp,mangrove_swamp,biomesoplenty:bayou,biomesoplenty:bog,biomesoplenty:floodplain,biomesoplenty:lush_savanna,biomesoplenty:marsh,biomesoplenty:moor,biomesoplenty:muskeg,biomesoplenty:scrubland,biomesoplenty:wetland,biomeswevegone:araucaria_savanna,biomeswevegone:baobab_savanna,biomeswevegone:bayou,biomeswevegone:cypress_swamplands,biomeswevegone:ironwood_gour,biomeswevegone:white_mangrove_marshes,river,windswept_savanna,natures_spirit:arid_savanna,regions_unexplored:baobab_savanna,regions_unexplored:bayou,regions_unexplored:dry_bushland,regions_unexplored:fen,regions_unexplored:fungal_fen,regions_unexplored:marsh,regions_unexplored:old_growth_bayou,regions_unexplored:steppe,terralith:fractured_savanna,terralith:ice_marsh,terralith:orchid_swamp,terralith:savanna_slopes"
+],
+"ltc2:pepper_wither": [
+"harvest:ltc2:wild_pepper_wither"
+],
+"ltc2:pepper_yellow": [
+"harvest:ltc2:peppers_sweet"
+],
+"ltc2:salt": [
+"harvest:ltc2:deepslate_salt_ore",
+"harvest:ltc2:salt_ore"
+],
+"ltc2:sculk_mint": [
+"mob:deeperdarker:sculk_snapper",
+"mob:deeperdarker:shriek_worm"
+],
+"ltc2:solid_underground_oil": [
+"harvest:ltc2:deepslate_underground_oil_ore",
+"harvest:ltc2:underground_oil_ore"
+],
+"ltc2:wild_pepper_bloody": [
+"harvest:ltc2:potted_wild_pepper_bloody"
+],
+"ltc2:wild_pepper_complained": [
+"harvest:ltc2:potted_wild_pepper_complained"
+],
+"ltc2:wild_pepper_endbond": [
+"harvest:ltc2:potted_wild_pepper_endbond"
+],
+"ltc2:wild_pepper_frost": [
+"harvest:ltc2:potted_wild_pepper_frost"
+],
+"ltc2:wild_pepper_green": [
+"harvest:ltc2:potted_wild_pepper_green"
+],
+"ltc2:wild_pepper_jolokia": [
+"harvest:ltc2:potted_wild_pepper_jolokia"
+],
+"ltc2:wild_pepper_red": [
+"harvest:ltc2:potted_wild_pepper_red"
+],
+"ltc2:wild_pepper_sahara": [
+"harvest:ltc2:potted_wild_pepper_sahara"
+],
+"ltc2:wild_pepper_sweet": [
+"harvest:ltc2:potted_wild_pepper_sweet"
+],
+"ltc2:wild_pepper_umbrvol": [
+"harvest:ltc2:potted_wild_pepper_umbrvol"
+],
+"ltc2:wild_pepper_white": [
+"harvest:ltc2:potted_wild_pepper_white"
+],
+"ltc2:wild_pepper_wither": [
+"harvest:ltc2:potted_wild_pepper_wither"
+],
+"ltc2:wither_latiao": [
+"craft_crockpot",
+"cp:need:1:ltc2:latiao,ltc2:soylatiao,ltc2:cinder_latiao",
+"cp:need:2:ltc2:pepper_jolokia,ltc2:pepper_bloody,ltc2:pepper_complained",
+"cp:minx:MONSTER:1.5"
+],
+"makit_better:raw_titanium": [
+"harvest:makit_better:deepslate_titanium_ore"
+],
+"makit_better:soul_berries": [
+"harvest:makit_better:soul_berry_bush"
+],
+"makit_better:titanium_block": [
+"harvest:makit_better:molten_titanium_cauldron"
+],
+"meadow:alpine_poppy": [
+"harvest:meadow:potted_alpine_poppy"
+],
+"meadow:alpine_salt": [
+"harvest:meadow:alpine_salt_ore",
+"biomes:meadow"
+],
+"meadow:cheese_block": [
+"loot_chest"
+],
+"meadow:cobbled_limestone": [
+"harvest:meadow:limestone",
+"biomes:meadow"
+],
+"meadow:delphinium": [
+"harvest:meadow:potted_delphinium"
+],
+"meadow:enzian": [
+"harvest:meadow:potted_enzian"
+],
+"meadow:eriophorum": [
+"harvest:meadow:potted_eriophorum"
+],
+"meadow:fire_lily": [
+"harvest:meadow:potted_fire_lily"
+],
+"meadow:highland_wool": [
+"loot_chest"
+],
+"meadow:inky_wool": [
+"loot_chest"
+],
+"meadow:piece_of_cheese": [
+"loot_chest"
+],
+"meadow:pine_sapling": [
+"harvest:meadow:pine_leaves",
+"harvest:meadow:pine_leaves_2",
+"biomes:meadow"
+],
+"meadow:pine_sign": [
+"harvest:meadow:pine_wall_sign"
+],
+"meadow:raw_buffalo_meat": [
+"mob:meadow:water_buffalo"
+],
+"meadow:saxifrage": [
+"harvest:meadow:potted_saxifrage"
+],
+"meadow:wooden_cauldron": [
+"harvest:meadow:wooden_powder_snow_cauldron",
+"harvest:meadow:wooden_water_cauldron"
+],
+"mineraldelight:geode_carrot": [
+"chest:废弃矿井"
+],
+"mineraldelight:golden_dough": [
+"chest:废弃矿井"
+],
+"mineraldelight:lapis_mochi": [
+"chest:废弃矿井"
+],
+"miners_delight:cave_carrot": [
+"harvest:miners_delight:cave_carrots",
+"harvest:miners_delight:wild_cave_carrots"
+],
+"miners_delight:glow_squid": [
+"mob:minecraft:glow_squid",
+"fishing"
+],
+"miners_delight:gossypium": [
+"harvest:miners_delight:wild_cave_carrots"
+],
+"miners_delight:silverfish_eggs": [
+"chest:要塞"
+],
+"miners_delight:squid": [
+"mob:minecraft:squid",
+"fishing"
+],
+"more_critters:eerie_bark": [
+"mob:more_critters:treepling_bottom",
+"mob:more_critters:treepling_middle"
+],
+"muffins_thaidelight:dragonfly": [
+"mob:muffins_thaidelight:dragonfly"
+],
+"muffins_thaidelight:flower_crab": [
+"mob:muffins_thaidelight:flower_crab"
+],
+"muffins_thaidelight:lime": [
+"harvest:muffins_thaidelight:lime_bush",
+"biomes:forest,flower_forest,birch_forest"
+],
+"muffins_thaidelight:pepper": [
+"harvest:muffins_thaidelight:wild_pepper",
+"biomes:forest,flower_forest,birch_forest,savanna,savanna_plateau"
+],
+"muffins_thaidelight:pepper_seeds": [
+"harvest:muffins_thaidelight:wild_pepper",
+"biomes:forest,flower_forest,birch_forest,savanna,savanna_plateau"
+],
+"muffins_thaidelight:raw_papaya": [
+"harvest:muffins_thaidelight:papaya"
+],
+"mynethersdelight:bullet_pepper": [
+"harvest:mynethersdelight:potted_bullet_pepper",
+"harvest:mynethersdelight:powdery_cane"
+],
+"mynethersdelight:cooked_loin": [
+"loot_chest"
+],
+"mynethersdelight:enchanted_golden_egg": [
+"chest:下界要塞、/铁处女2、/天际征服者战舰2、天际骑士团战舰2"
+],
+"mynethersdelight:ghasmati": [
+"chest:幽冥高塔"
+],
+"mynethersdelight:ghasta": [
+"chest:堡垒遗迹、幽冥高塔"
+],
+"mynethersdelight:golden_egg": [
+"chest:下界要塞、/铁处女2"
+],
+"mynethersdelight:hoglin_loin": [
+"chest:堡垒遗迹"
+],
+"mynethersdelight:hoglin_trophy": [
+"loot_chest"
+],
+"mynethersdelight:hotdog": [
+"chest:堡垒遗迹、天际挑战者、天际挑战者2、/天际征服者战舰1、/天际征服者战舰2"
+],
+"mynethersdelight:letios_compost": [
+"loot_chest"
+],
+"mynethersdelight:nether_bricks_soul_stove": [
+"harvest:mynethersdelight:nether_stove"
+],
+"mynethersdelight:nether_bricks_stove": [
+"harvest:mynethersdelight:nether_stove"
+],
+"mynethersdelight:powder_cannon": [
+"harvest:mynethersdelight:potted_powdery_cannon",
+"harvest:mynethersdelight:powdery_cane"
+],
+"mynethersdelight:resurgent_soil": [
+"harvest:mynethersdelight:resurgent_soil_farmland"
+],
+"mynethersdelight:skoglin_trophy": [
+"loot_chest"
+],
+"mynethersdelight:strider_egg": [
+"loot_chest"
+],
+"mynethersdelight:strider_rock": [
+"chest:堡垒遗迹、下界要塞"
+],
+"mynethersdelight:strider_slice": [
+"chest:下界要塞"
+],
+"mynethersdelight:zoglin_trophy": [
+"loot_chest"
+],
+"natures_spirit:anemone": [
+"harvest:natures_spirit:potted_anemone"
+],
+"natures_spirit:aspen_sapling": [
+"harvest:natures_spirit:aspen_leaves",
+"harvest:natures_spirit:potted_aspen_sapling"
+],
+"natures_spirit:aureate_succulent": [
+"harvest:natures_spirit:potted_aureate_succulent"
+],
+"natures_spirit:black_iris": [
+"harvest:natures_spirit:potted_black_iris"
+],
+"natures_spirit:blue_iris": [
+"harvest:natures_spirit:potted_blue_iris"
+],
+"natures_spirit:blue_wisteria_sapling": [
+"harvest:natures_spirit:blue_wisteria_leaves",
+"harvest:natures_spirit:part_blue_wisteria_leaves"
+],
+"natures_spirit:bluebell": [
+"harvest:natures_spirit:potted_bluebell"
+],
+"natures_spirit:calcite_shard": [
+"harvest:natures_spirit:calcite_cluster"
+],
+"natures_spirit:cedar_sapling": [
+"harvest:natures_spirit:cedar_leaves",
+"harvest:natures_spirit:potted_cedar_sapling"
+],
+"natures_spirit:cobbled_travertine": [
+"harvest:natures_spirit:travertine"
+],
+"natures_spirit:coconut": [
+"loot_chest"
+],
+"natures_spirit:cypress_sapling": [
+"harvest:natures_spirit:cypress_leaves",
+"harvest:natures_spirit:potted_cypress_sapling"
+],
+"natures_spirit:desert_turnip": [
+"harvest:natures_spirit:desert_turnip_block"
+],
+"natures_spirit:drowsy_succulent": [
+"harvest:natures_spirit:potted_drowsy_succulent"
+],
+"natures_spirit:dwarf_blossoms": [
+"harvest:natures_spirit:potted_dwarf_blossoms"
+],
+"natures_spirit:fir_sapling": [
+"harvest:natures_spirit:fir_leaves",
+"harvest:natures_spirit:frosty_fir_leaves"
+],
+"natures_spirit:foamy_succulent": [
+"harvest:natures_spirit:potted_foamy_succulent"
+],
+"natures_spirit:ghaf_sapling": [
+"harvest:natures_spirit:ghaf_leaves",
+"harvest:natures_spirit:potted_ghaf_sapling"
+],
+"natures_spirit:helvola_flower": [
+"harvest:natures_spirit:helvola"
+],
+"natures_spirit:helvola_pad": [
+"harvest:natures_spirit:helvola"
+],
+"natures_spirit:hibiscus": [
+"harvest:natures_spirit:potted_hibiscus"
+],
+"natures_spirit:imperial_succulent": [
+"harvest:natures_spirit:potted_imperial_succulent"
+],
+"natures_spirit:joshua_sapling": [
+"harvest:natures_spirit:joshua_leaves",
+"harvest:natures_spirit:potted_joshua_sapling"
+],
+"natures_spirit:larch_sapling": [
+"harvest:natures_spirit:larch_leaves",
+"harvest:natures_spirit:potted_larch_sapling"
+],
+"natures_spirit:mahogany_sapling": [
+"harvest:natures_spirit:mahogany_leaves",
+"harvest:natures_spirit:potted_mahogany_sapling"
+],
+"natures_spirit:marigold": [
+"harvest:natures_spirit:potted_marigold"
+],
+"natures_spirit:olive_sapling": [
+"harvest:natures_spirit:olive_leaves",
+"harvest:natures_spirit:potted_olive_sapling"
+],
+"natures_spirit:orange_maple_sapling": [
+"harvest:natures_spirit:orange_maple_leaves",
+"harvest:natures_spirit:potted_orange_maple_sapling"
+],
+"natures_spirit:ornate_succulent": [
+"harvest:natures_spirit:potted_ornate_succulent"
+],
+"natures_spirit:palo_verde_sapling": [
+"harvest:natures_spirit:palo_verde_leaves",
+"harvest:natures_spirit:potted_palo_verde_sapling"
+],
+"natures_spirit:pink_wisteria_sapling": [
+"harvest:natures_spirit:part_pink_wisteria_leaves",
+"harvest:natures_spirit:pink_wisteria_leaves"
+],
+"natures_spirit:protea": [
+"harvest:natures_spirit:potted_protea"
+],
+"natures_spirit:purple_heather": [
+"harvest:natures_spirit:potted_purple_heather"
+],
+"natures_spirit:purple_wildflower": [
+"harvest:natures_spirit:potted_purple_wildflower"
+],
+"natures_spirit:purple_wisteria_sapling": [
+"harvest:natures_spirit:part_purple_wisteria_leaves",
+"harvest:natures_spirit:potted_purple_wisteria_sapling"
+],
+"natures_spirit:red_heather": [
+"harvest:natures_spirit:potted_red_heather"
+],
+"natures_spirit:red_maple_sapling": [
+"harvest:natures_spirit:potted_red_maple_sapling",
+"harvest:natures_spirit:red_maple_leaves"
+],
+"natures_spirit:redwood_sapling": [
+"harvest:natures_spirit:frosty_redwood_leaves",
+"harvest:natures_spirit:potted_redwood_sapling"
+],
+"natures_spirit:regal_succulent": [
+"harvest:natures_spirit:potted_regal_succulent"
+],
+"natures_spirit:ruby_blossoms": [
+"harvest:natures_spirit:potted_ruby_blossoms"
+],
+"natures_spirit:sage_succulent": [
+"harvest:natures_spirit:potted_sage_succulent"
+],
+"natures_spirit:saxaul_sapling": [
+"harvest:natures_spirit:potted_saxaul_sapling",
+"harvest:natures_spirit:saxaul_leaves"
+],
+"natures_spirit:sugi_sapling": [
+"harvest:natures_spirit:potted_sugi_sapling",
+"harvest:natures_spirit:sugi_leaves"
+],
+"natures_spirit:tiger_lily": [
+"harvest:natures_spirit:potted_tiger_lily"
+],
+"natures_spirit:white_heather": [
+"harvest:natures_spirit:potted_white_heather"
+],
+"natures_spirit:white_wisteria_sapling": [
+"harvest:natures_spirit:part_white_wisteria_leaves",
+"harvest:natures_spirit:potted_white_wisteria_sapling"
+],
+"natures_spirit:willow_sapling": [
+"harvest:natures_spirit:potted_willow_sapling",
+"harvest:natures_spirit:willow_leaves"
+],
+"natures_spirit:yellow_maple_sapling": [
+"harvest:natures_spirit:potted_yellow_maple_sapling",
+"harvest:natures_spirit:yellow_maple_leaves"
+],
+"natures_spirit:yellow_wildflower": [
+"harvest:natures_spirit:potted_yellow_wildflower"
+],
+"neapolitan:adzuki_beans": [
+"harvest:neapolitan:adzuki_soil",
+"harvest:neapolitan:adzuki_sprouts",
+"biomes:sunflower_plains,forest,flower_forest,birch_forest,old_growth_birch_forest,dark_forest,bamboo_jungle,youkaishomecoming:animal_path,youkaishomecoming:sakura_birch_forest"
+],
+"neapolitan:banana_frond": [
+"harvest:neapolitan:large_banana_frond",
+"harvest:neapolitan:potted_banana_frond"
+],
+"neapolitan:mint_leaves": [
+"harvest:neapolitan:mint"
+],
+"neapolitan:strawberries": [
+"harvest:neapolitan:strawberry_bush",
+"biomes:plains"
+],
+"neapolitan:strawberry_pips": [
+"harvest:neapolitan:strawberry_bush",
+"biomes:plains"
+],
+"neapolitan:vanilla_pods": [
+"harvest:neapolitan:potted_vanilla_vine",
+"harvest:neapolitan:vanilla_vine",
+"biomes:savanna,savanna_plateau,biomesoplenty:lush_savanna,biomesoplenty:scrubland,biomeswevegone:araucaria_savanna,biomeswevegone:baobab_savanna,biomeswevegone:ironwood_gour,windswept_savanna,natures_spirit:arid_savanna,regions_unexplored:baobab_savanna,regions_unexplored:dry_bushland,regions_unexplored:steppe,terralith:fractured_savanna,terralith:savanna_slopes"
+],
+"neapolitan:white_strawberries": [
+"harvest:neapolitan:strawberry_bush",
+"biomes:plains"
+],
+"netherdepthsupgrade:blazefish": [
+"mob:netherdepthsupgrade:blazefish"
+],
+"netherdepthsupgrade:bonefish": [
+"mob:netherdepthsupgrade:bonefish"
+],
+"netherdepthsupgrade:eyeball": [
+"mob:netherdepthsupgrade:eyeball_fish"
+],
+"netherdepthsupgrade:eyeball_fish": [
+"mob:netherdepthsupgrade:eyeball_fish"
+],
+"netherdepthsupgrade:fortress_grouper": [
+"mob:netherdepthsupgrade:fortressgrouper"
+],
+"netherdepthsupgrade:fortress_grouper_plate": [
+"mob:netherdepthsupgrade:fortressgrouper"
+],
+"netherdepthsupgrade:glowdine": [
+"mob:netherdepthsupgrade:glowdine"
+],
+"netherdepthsupgrade:lava_pufferfish": [
+"mob:netherdepthsupgrade:lava_pufferfish"
+],
+"netherdepthsupgrade:magmacubefish": [
+"mob:netherdepthsupgrade:magmacubefish"
+],
+"netherdepthsupgrade:obsidianfish": [
+"mob:netherdepthsupgrade:obsidianfish"
+],
+"netherdepthsupgrade:searing_cod": [
+"mob:netherdepthsupgrade:searing_cod"
+],
+"netherdepthsupgrade:soulsucker": [
+"mob:netherdepthsupgrade:soulsucker"
+],
+"netherdepthsupgrade:wither_bonefish": [
+"mob:netherdepthsupgrade:wither_bonefish"
+],
+"netherexp:banshee_rod": [
+"mob:netherexp:banshee"
+],
+"netherexp:black_ice": [
+"loot_chest"
+],
+"netherexp:black_icicle": [
+"harvest:netherexp:soul_permafrost"
+],
+"netherexp:cerebrage": [
+"harvest:netherexp:cerebrage_skull"
+],
+"netherexp:fossil_fuel": [
+"mob:netherexp:wither_skeleton_fossil_fuel",
+"harvest:netherexp:fossil_fuel_ore",
+"biomes:soul_sand_valley,netherexp:black_ice_glaciers"
+],
+"netherexp:hogham": [
+"mob:minecraft:hoglin",
+"mob:netherexp:hoglin_hogham"
+],
+"netherexp:ochre_frogmist": [
+"mob:netherexp:ecto_slab"
+],
+"netherexp:pearlescent_frogmist": [
+"mob:netherexp:ecto_slab"
+],
+"netherexp:shroomnight": [
+"harvest:netherexp:decayable_shroomnight"
+],
+"netherexp:smokestalk": [
+"harvest:netherexp:potted_smokestalk",
+"harvest:netherexp:smokestalk_plant"
+],
+"netherexp:soul_torchflower": [
+"harvest:netherexp:potted_soul_torchflower"
+],
+"netherexp:twisting_helix": [
+"harvest:netherexp:twisting_ivy",
+"biomes:warped_forest"
+],
+"netherexp:verdant_frogmist": [
+"mob:netherexp:ecto_slab"
+],
+"netherexp:warphopper_fur": [
+"mob:netherexp:warphopper"
+],
+"netherexp:weeping_helix": [
+"harvest:netherexp:weeping_ivy",
+"biomes:crimson_forest"
+],
+"netherexp:wraithing_flesh": [
+"mob:netherexp:vessel"
+],
+"nethers_exoticism:kiwano": [
+"harvest:nethers_exoticism:kiwano_leaves_stage_1"
+],
+"oceanic_delight:elder_guardian_eye": [
+"mob:minecraft:elder_guardian",
+"mob:oceanic_delight:scavenging_elder_eye"
+],
+"oceanic_delight:glow_squid_tentacles": [
+"mob:minecraft:glow_squid"
+],
+"oceanic_delight:salmon_eggs": [
+"mob:minecraft:salmon",
+"mob:oceanic_delight:scavenging_eggs_from_salmon",
+"harvest:oceanic_delight:salmon_eggs_from_shipwreck",
+"fishing"
+],
+"oceanic_delight:sea_grape": [
+"harvest:oceanic_delight:sea_grape_fruit",
+"harvest:oceanic_delight:wild_sea_grape"
+],
+"oceanic_delight:shrimp": [
+"fishing"
+],
+"oceanic_delight:squid_tentacles": [
+"mob:minecraft:squid",
+"mob:oceanic_delight:scavenging_squid_tentacles"
+],
+"overweight_farming:overweight_apple_block": [
+"harvest:overweight_farming:potted_overweight_apple"
+],
+"pasterdream:carve_dyedream_glass": [
+"loot_chest"
+],
+"pasterdream:coarse_salt": [
+"loot_chest"
+],
+"pasterdream:crop_0a": [
+"loot_chest"
+],
+"pasterdream:crop_2a": [
+"loot_chest"
+],
+"pasterdream:crop_3a": [
+"loot_chest"
+],
+"pasterdream:dyedream_dirt": [
+"harvest:pasterdream:dyedream_grass",
+"biomes:pasterdream:biome_dyedream_1"
+],
+"pasterdream:dyedream_dust": [
+"loot_chest"
+],
+"pasterdream:dyedream_dust_piece": [
+"harvest:pasterdream:dyedreamdust_ore",
+"biomes:pasterdream:biome_dyedream_0,pasterdream:biome_dyedream_1,pasterdream:biome_dyedream_2,pasterdream:biome_dyedream_3"
+],
+"pasterdream:dyedream_dye": [
+"loot_chest"
+],
+"pasterdream:dyedream_glass": [
+"loot_chest"
+],
+"pasterdream:dyedream_log": [
+"loot_chest"
+],
+"pasterdream:dyedream_planks": [
+"loot_chest"
+],
+"pasterdream:dyedream_sand": [
+"loot_chest"
+],
+"pasterdream:flower_13": [
+"loot_chest"
+],
+"pasterdream:flower_15": [
+"harvest:pasterdream:clay_pot_0",
+"biomes:pasterdream:biome_shadow_2"
+],
+"pasterdream:flower_16": [
+"loot_chest"
+],
+"pasterdream:flower_8": [
+"harvest:pasterdream:pinkagaric_0",
+"harvest:pasterdream:pinkagaric_1"
+],
+"pasterdream:flower_9": [
+"loot_chest"
+],
+"pasterdream:fried_egg": [
+"loot_chest"
+],
+"pasterdream:jellyfish_mud": [
+"mob:pasterdream:jellyfish"
+],
+"pasterdream:mortar": [
+"loot_chest"
+],
+"pasterdream:pink_slimeball": [
+"mob:pasterdream:pink_slime"
+],
+"pasterdream:pliers": [
+"loot_chest"
+],
+"pasterdream:polished_calcite": [
+"loot_chest"
+],
+"pasterdream:reedrod": [
+"harvest:pasterdream:grass_1"
+],
+"pasterdream:shadow_planks": [
+"loot_chest"
+],
+"pasterdream:shadow_stem": [
+"loot_chest"
+],
+"pineapple_delight:pineapple": [
+"harvest:pineapple_delight:pineapple_crop"
+],
+"pineapple_delight:pineapple_crop": [
+"harvest:pineapple_delight:pineapple_wild_crop"
+],
+"quark:acacia_chest": [
+"harvest:quark:lootr_acacia_chest"
+],
+"quark:acacia_trapped_chest": [
+"harvest:quark:lootr_acacia_trapped_chest"
+],
+"quark:ancient_chest": [
+"harvest:quark:lootr_ancient_chest"
+],
+"quark:ancient_fruit": [
+"harvest:quark:ancient_leaves"
+],
+"quark:ancient_sapling": [
+"harvest:quark:ancient_leaves",
+"harvest:quark:potted_ancient_sapling"
+],
+"quark:ancient_sign": [
+"harvest:quark:ancient_wall_sign"
+],
+"quark:ancient_trapped_chest": [
+"harvest:quark:lootr_ancient_trapped_chest"
+],
+"quark:azalea_chest": [
+"harvest:quark:lootr_azalea_chest"
+],
+"quark:azalea_sign": [
+"harvest:quark:azalea_wall_sign"
+],
+"quark:azalea_trapped_chest": [
+"harvest:quark:lootr_azalea_trapped_chest"
+],
+"quark:bamboo_chest": [
+"harvest:quark:lootr_bamboo_chest"
+],
+"quark:bamboo_trapped_chest": [
+"harvest:quark:lootr_bamboo_trapped_chest"
+],
+"quark:birch_chest": [
+"harvest:quark:lootr_birch_chest"
+],
+"quark:birch_trapped_chest": [
+"harvest:quark:lootr_birch_trapped_chest"
+],
+"quark:black_shard": [
+"harvest:minecraft:black_stained_glass"
+],
+"quark:blossom_chest": [
+"harvest:quark:lootr_blossom_chest"
+],
+"quark:blossom_sign": [
+"harvest:quark:blossom_wall_sign"
+],
+"quark:blossom_trapped_chest": [
+"harvest:quark:lootr_blossom_trapped_chest"
+],
+"quark:blue_blossom_sapling": [
+"harvest:quark:blue_blossom_leaves",
+"harvest:quark:potted_blue_blossom_sapling"
+],
+"quark:blue_shard": [
+"harvest:minecraft:blue_stained_glass"
+],
+"quark:brown_shard": [
+"harvest:minecraft:brown_stained_glass"
+],
+"quark:cherry_chest": [
+"harvest:quark:lootr_cherry_chest"
+],
+"quark:cherry_trapped_chest": [
+"harvest:quark:lootr_cherry_trapped_chest"
+],
+"quark:clear_shard": [
+"harvest:minecraft:glass"
+],
+"quark:crab_leg": [
+"mob:quark:crab"
+],
+"quark:crab_shell": [
+"mob:quark:crab"
+],
+"quark:crimson_chest": [
+"harvest:quark:lootr_crimson_chest"
+],
+"quark:crimson_trapped_chest": [
+"harvest:quark:lootr_crimson_trapped_chest"
+],
+"quark:cyan_shard": [
+"harvest:minecraft:cyan_stained_glass"
+],
+"quark:dark_oak_chest": [
+"harvest:quark:lootr_dark_oak_chest"
+],
+"quark:dark_oak_trapped_chest": [
+"harvest:quark:lootr_dark_oak_trapped_chest"
+],
+"quark:dirty_shard": [
+"harvest:quark:dirty_glass"
+],
+"quark:forgotten_hat": [
+"mob:quark:forgotten"
+],
+"quark:glow_shroom": [
+"harvest:quark:glow_shroom_block",
+"harvest:quark:potted_glow_shroom"
+],
+"quark:gray_shard": [
+"harvest:minecraft:gray_stained_glass"
+],
+"quark:green_shard": [
+"harvest:minecraft:green_stained_glass"
+],
+"quark:jungle_chest": [
+"harvest:quark:lootr_jungle_chest"
+],
+"quark:jungle_trapped_chest": [
+"harvest:quark:lootr_jungle_trapped_chest"
+],
+"quark:lavender_blossom_sapling": [
+"harvest:quark:lavender_blossom_leaves",
+"harvest:quark:potted_lavender_blossom_sapling"
+],
+"quark:light_blue_shard": [
+"harvest:minecraft:light_blue_stained_glass"
+],
+"quark:light_gray_shard": [
+"harvest:minecraft:light_gray_stained_glass"
+],
+"quark:lime_shard": [
+"harvest:minecraft:lime_stained_glass"
+],
+"quark:magenta_shard": [
+"harvest:minecraft:magenta_stained_glass"
+],
+"quark:mangrove_chest": [
+"harvest:quark:lootr_mangrove_chest"
+],
+"quark:mangrove_trapped_chest": [
+"harvest:quark:lootr_mangrove_trapped_chest"
+],
+"quark:oak_chest": [
+"harvest:quark:lootr_oak_chest"
+],
+"quark:oak_trapped_chest": [
+"harvest:quark:lootr_oak_trapped_chest"
+],
+"quark:orange_blossom_sapling": [
+"harvest:quark:orange_blossom_leaves",
+"harvest:quark:potted_orange_blossom_sapling"
+],
+"quark:orange_shard": [
+"harvest:minecraft:orange_stained_glass"
+],
+"quark:pink_shard": [
+"harvest:minecraft:pink_stained_glass"
+],
+"quark:purple_shard": [
+"harvest:minecraft:purple_stained_glass"
+],
+"quark:red_blossom_sapling": [
+"harvest:quark:potted_red_blossom_sapling",
+"harvest:quark:red_blossom_leaves"
+],
+"quark:red_shard": [
+"harvest:minecraft:red_stained_glass"
+],
+"quark:spruce_chest": [
+"harvest:quark:lootr_spruce_chest"
+],
+"quark:spruce_trapped_chest": [
+"harvest:quark:lootr_spruce_trapped_chest"
+],
+"quark:warped_chest": [
+"harvest:quark:lootr_warped_chest"
+],
+"quark:warped_trapped_chest": [
+"harvest:quark:lootr_warped_trapped_chest"
+],
+"quark:white_shard": [
+"harvest:minecraft:white_stained_glass"
+],
+"quark:yellow_blossom_sapling": [
+"harvest:quark:potted_yellow_blossom_sapling",
+"harvest:quark:yellow_blossom_leaves"
+],
+"quark:yellow_shard": [
+"harvest:minecraft:yellow_stained_glass"
+],
+"ramadandelight:bourek": [
+"harvest:ramadandelight:bourek_block"
+],
+"ramadandelight:parsley": [
+"harvest:ramadandelight:parsley_crop",
+"harvest:ramadandelight:wild_parsley"
+],
+"ramadandelight:parsley_seeds": [
+"harvest:ramadandelight:parsley_crop",
+"harvest:ramadandelight:wild_parsley"
+],
+"regions_unexplored:alpha_sapling": [
+"harvest:regions_unexplored:alpha_leaves"
+],
+"regions_unexplored:apple_oak_sapling": [
+"harvest:regions_unexplored:apple_oak_leaves"
+],
+"regions_unexplored:argillite": [
+"harvest:regions_unexplored:argillite_grass_block"
+],
+"regions_unexplored:ashen_sapling": [
+"harvest:regions_unexplored:ashen_leaves"
+],
+"regions_unexplored:bamboo_sapling": [
+"harvest:regions_unexplored:bamboo_leaves"
+],
+"regions_unexplored:baobab_sapling": [
+"harvest:regions_unexplored:baobab_leaves"
+],
+"regions_unexplored:blackwood_sapling": [
+"harvest:regions_unexplored:blackwood_leaves"
+],
+"regions_unexplored:blue_bioshroom": [
+"harvest:regions_unexplored:blue_bioshroom_block",
+"harvest:regions_unexplored:glowing_blue_bioshroom_block"
+],
+"regions_unexplored:blue_magnolia_sapling": [
+"harvest:regions_unexplored:blue_magnolia_leaves"
+],
+"regions_unexplored:brimwood_log": [
+"harvest:regions_unexplored:brimwood_log_magma"
+],
+"regions_unexplored:brimwood_sapling": [
+"harvest:regions_unexplored:brimwood_leaves"
+],
+"regions_unexplored:chalk": [
+"harvest:regions_unexplored:chalk_grass_block"
+],
+"regions_unexplored:cobalt_sapling": [
+"harvest:regions_unexplored:cobalt_webbing"
+],
+"regions_unexplored:cypress_sapling": [
+"harvest:regions_unexplored:cypress_leaves"
+],
+"regions_unexplored:dead_pine_sapling": [
+"harvest:regions_unexplored:dead_pine_leaves"
+],
+"regions_unexplored:dead_sapling": [
+"harvest:regions_unexplored:dead_leaves"
+],
+"regions_unexplored:enchanted_birch_sapling": [
+"harvest:regions_unexplored:enchanted_birch_leaves"
+],
+"regions_unexplored:eucalyptus_sapling": [
+"harvest:regions_unexplored:eucalyptus_leaves"
+],
+"regions_unexplored:flowering_sapling": [
+"harvest:regions_unexplored:flowering_leaves"
+],
+"regions_unexplored:golden_larch_sapling": [
+"harvest:regions_unexplored:golden_larch_leaves"
+],
+"regions_unexplored:green_bioshroom": [
+"harvest:regions_unexplored:glowing_green_bioshroom_block",
+"harvest:regions_unexplored:green_bioshroom_block"
+],
+"regions_unexplored:joshua_sapling": [
+"harvest:regions_unexplored:joshua_leaves"
+],
+"regions_unexplored:kapok_sapling": [
+"harvest:regions_unexplored:kapok_leaves"
+],
+"regions_unexplored:larch_sapling": [
+"harvest:regions_unexplored:larch_leaves"
+],
+"regions_unexplored:magnolia_sapling": [
+"harvest:regions_unexplored:magnolia_leaves"
+],
+"regions_unexplored:maple_sapling": [
+"harvest:regions_unexplored:maple_leaves"
+],
+"regions_unexplored:mauve_sapling": [
+"harvest:regions_unexplored:mauve_leaves"
+],
+"regions_unexplored:orange_maple_sapling": [
+"harvest:regions_unexplored:orange_maple_leaves"
+],
+"regions_unexplored:palm_sapling": [
+"harvest:regions_unexplored:palm_leaves"
+],
+"regions_unexplored:peat_dirt": [
+"harvest:regions_unexplored:peat_dirt_path",
+"harvest:regions_unexplored:peat_farmland"
+],
+"regions_unexplored:pine_sapling": [
+"harvest:regions_unexplored:pine_leaves"
+],
+"regions_unexplored:pink_bioshroom": [
+"harvest:regions_unexplored:glowing_pink_bioshroom_block",
+"harvest:regions_unexplored:pink_bioshroom_block"
+],
+"regions_unexplored:pink_magnolia_sapling": [
+"harvest:regions_unexplored:pink_magnolia_leaves"
+],
+"regions_unexplored:red_maple_sapling": [
+"harvest:regions_unexplored:red_maple_leaves"
+],
+"regions_unexplored:redwood_sapling": [
+"harvest:regions_unexplored:redwood_leaves"
+],
+"regions_unexplored:sandy_grass": [
+"harvest:regions_unexplored:sandy_tall_grass"
+],
+"regions_unexplored:silt_dirt": [
+"harvest:regions_unexplored:silt_dirt_path",
+"harvest:regions_unexplored:silt_farmland"
+],
+"regions_unexplored:silver_birch_sapling": [
+"harvest:regions_unexplored:silver_birch_leaves"
+],
+"regions_unexplored:small_oak_sapling": [
+"harvest:regions_unexplored:small_oak_leaves"
+],
+"regions_unexplored:socotra_sapling": [
+"harvest:regions_unexplored:socotra_leaves"
+],
+"regions_unexplored:steppe_grass": [
+"harvest:regions_unexplored:steppe_tall_grass"
+],
+"regions_unexplored:white_magnolia_sapling": [
+"harvest:regions_unexplored:white_magnolia_leaves"
+],
+"regions_unexplored:willow_sapling": [
+"harvest:regions_unexplored:willow_leaves"
+],
+"regions_unexplored:yellow_bioshroom": [
+"harvest:regions_unexplored:glowing_yellow_bioshroom_block",
+"harvest:regions_unexplored:yellow_bioshroom_block"
+],
+"rottencreatures:frozen_rotten_flesh": [
+"mob:rottencreatures:frostbitten"
+],
+"royalvariations:royal_bone": [
+"mob:royalvariations:royal_skeleton"
+],
+"royalvariations:royal_ender_pearl": [
+"mob:royalvariations:royal_enderman"
+],
+"rusticdelight:bell_pepper_green": [
+"harvest:rusticdelight:bell_peppers"
+],
+"rusticdelight:bell_pepper_green_crate": [
+"chest:平原房屋 木桶"
+],
+"rusticdelight:bell_pepper_red": [
+"harvest:rusticdelight:bell_peppers",
+"harvest:rusticdelight:wild_bell_peppers",
+"biomes:jungle,bamboo_jungle,sparse_jungle,biomesoplenty:floodplain,biomesoplenty:fungal_jungle,biomesoplenty:rainforest,biomesoplenty:rocky_rainforest,biomeswevegone:crag_gardens,biomeswevegone:fragment_jungle,biomeswevegone:jacaranda_jungle,biomeswevegone:tropical_rainforest,natures_spirit:bamboo_wetlands,regions_unexplored:eucalyptus_forest,regions_unexplored:rainforest,regions_unexplored:sparse_rainforest,terralith:amethyst_canyon,terralith:amethyst_rainforest,terralith:jungle_mountains,terralith:rocky_jungle,terralith:tropical_jungle"
+],
+"rusticdelight:bell_pepper_red_crate": [
+"chest:平原房屋 木桶"
+],
+"rusticdelight:bell_pepper_seeds": [
+"harvest:rusticdelight:bell_peppers",
+"harvest:rusticdelight:wild_bell_peppers",
+"biomes:jungle,bamboo_jungle,sparse_jungle,biomesoplenty:floodplain,biomesoplenty:fungal_jungle,biomesoplenty:rainforest,biomesoplenty:rocky_rainforest,biomeswevegone:crag_gardens,biomeswevegone:fragment_jungle,biomeswevegone:jacaranda_jungle,biomeswevegone:tropical_rainforest,natures_spirit:bamboo_wetlands,regions_unexplored:eucalyptus_forest,regions_unexplored:rainforest,regions_unexplored:sparse_rainforest,terralith:amethyst_canyon,terralith:amethyst_rainforest,terralith:jungle_mountains,terralith:rocky_jungle,terralith:tropical_jungle"
+],
+"rusticdelight:bell_pepper_yellow": [
+"harvest:rusticdelight:bell_peppers"
+],
+"rusticdelight:bell_pepper_yellow_crate": [
+"chest:平原房屋 木桶"
+],
+"rusticdelight:calamari": [
+"mob:minecraft:glow_squid",
+"mob:minecraft:squid"
+],
+"rusticdelight:coffee_beans": [
+"harvest:rusticdelight:coffee"
+],
+"rusticdelight:cotton_boll": [
+"harvest:rusticdelight:cotton",
+"harvest:rusticdelight:wild_cotton"
+],
+"rusticdelight:cotton_seeds": [
+"harvest:rusticdelight:cotton",
+"harvest:rusticdelight:wild_cotton"
+],
+"rusticdelight:wild_bell_peppers": [
+"harvest:rusticdelight:potted_wild_bell_peppers"
+],
+"rusticdelight:wild_coffee": [
+"harvest:rusticdelight:potted_wild_coffee"
+],
+"rusticdelight:wild_cotton": [
+"harvest:rusticdelight:potted_wild_cotton"
+],
+"seeddelight:cherry": [
+"harvest:minecraft:cherry_leaves"
+],
+"silentsdelight:warden_ear": [
+"chest:远古城市"
+],
+"slime_delight:nether_brick_large_bowl": [
+"harvest:slime_delight:lava_large_bowl",
+"harvest:slime_delight:nether_stew_1"
+],
+"slime_delight:slice_of_grass_block_cake": [
+"chest:泥屋（trek）、地洞居所"
+],
+"slime_delight:slime_pocky": [
+"harvest:slime_delight:slime_pocky_box"
+],
+"smc:bad_apple": [
+"loot_chest"
+],
+"smc:broccoli": [
+"harvest:smc:broccoli_plant_block"
+],
+"smc:broccoli_crate": [
+"loot_chest"
+],
+"smc:broccoli_seeds": [
+"harvest:smc:broccoli_plant_block"
+],
+"smc:chocolate": [
+"loot_chest"
+],
+"smc:cooked_dirt": [
+"chest:泥屋（trek）、地洞居所"
+],
+"smc:frost_berries": [
+"harvest:smc:frost_berry_bush"
+],
+"smc:ice_tea": [
+"chest:光之塔、旷野之息高塔、高脚屋群（trek）、高塔（trek）"
+],
+"smc:pea": [
+"harvest:smc:pea_plant_block"
+],
+"smc:pea_pod": [
+"harvest:smc:pea_plant_block"
+],
+"smc:perkin_ingot": [
+"loot_chest"
+],
+"smc:salt_fish": [
+"loot_chest"
+],
+"smc:star_dust": [
+"mob:smc:cloudian"
+],
+"smc:swiss_army_knife": [
+"loot_chest"
+],
+"sniffer:s_12": [
+"mob:minecraft:sniffer"
+],
+"snowyspirit:ginger": [
+"harvest:overweight_farming:overweight_ginger_block",
+"harvest:overweight_farming:peeled_overweight_ginger_block"
+],
+"species:broken_links": [
+"mob:species:spectre"
+],
+"species:werefang": [
+"mob:species:bewereager"
+],
+"sunflowerdelight:flavored_ice_cream": [
+"loot_chest"
+],
+"sunflowerdelight:glowy_ice_cream": [
+"loot_chest"
+],
+"sunflowerdelight:golden_sunflower_seed": [
+"loot_chest"
+],
+"sunflowerdelight:lilac_flower": [
+"loot_chest"
+],
+"sunflowerdelight:peeled_sunflower_seed": [
+"loot_chest"
+],
+"sunflowerdelight:peony_flower": [
+"loot_chest"
+],
+"sunflowerdelight:rosebud": [
+"loot_chest"
+],
+"sunflowerdelight:shortbread_cookie": [
+"loot_chest"
+],
+"sunflowerdelight:sunflower_armor_trim_smithing_template": [
+"loot_chest"
+],
+"sunflowerdelight:sunflower_seed": [
+"loot_chest"
+],
+"supplementaries:ash": [
+"harvest:supplementaries:common",
+"harvest:supplementaries:uncommon"
+],
+"supplementaries:flax_seeds": [
+"harvest:supplementaries:common",
+"harvest:supplementaries:flax"
+],
+"terramity:antiprism": [
+"mob:terramity:gundalf",
+"mob:terramity:ultra_sniffer"
+],
+"terramity:bomb_flower_item": [
+"harvest:terramity:bomb_flower_ready"
+],
+"terramity:daemonium": [
+"harvest:terramity:trial_spire_chest_loot"
+],
+"terramity:daemonium_chunk": [
+"mob:terramity:dungeon_effigy",
+"harvest:terramity:daemonium_ore",
+"harvest:terramity:trial_spire_chest_loot"
+],
+"terramity:deepslate_iridescent_ore": [
+"chest:感染实验室"
+],
+"terramity:gaianite_cluster": [
+"mob:terramity:super_sniffer",
+"harvest:terramity:gaianite_cluster_ore"
+],
+"terramity:iridescent_shard": [
+"mob:terramity:gob",
+"mob:terramity:super_sniffer",
+"harvest:terramity:deepslate_iridescent_ore",
+"harvest:terramity:trial_spire_chest_loot"
+],
+"terramity:prismatic_jewel": [
+"mob:terramity:ultra_sniffer"
+],
+"terramity:raw_profanum": [
+"harvest:terramity:profaned_ore"
+],
+"terramity:ruby": [
+"mob:terramity:gob",
+"mob:terramity:super_sniffer",
+"harvest:terramity:igneo_ruby_ore",
+"harvest:terramity:nether_ruby_ore"
+],
+"trailandtales_delight:cherry_petal": [
+"harvest:minecraft:cherry_leaves"
+],
+"trailandtales_delight:golden_lantern_fruit": [
+"harvest:trailandtales_delight:lantern_fruits"
+],
+"trailandtales_delight:lantern_fruit": [
+"harvest:trailandtales_delight:lantern_fruits"
+],
+"trailandtales_delight:pitcher_plant": [
+"harvest:minecraft:pitcher_crop"
+],
+"trailandtales_delight:pitcher_taro_crate": [
+"chest:平原房屋"
+],
+"trailandtales_delight:pottery_bowl": [
+"harvest:vefc:gqkj_char_siu_pork_knuckle_rice"
+],
+"twilightdelight:aurora_cake_slice": [
+"harvest:twilightdelight:aurora_cake"
+],
+"twilightdelight:aurora_ice_cream": [
+"chest:极光宫殿"
+],
+"twilightdelight:aurora_pie_slice": [
+"harvest:twilightdelight:aurora_pie"
+],
+"twilightdelight:experiment_110": [
+"chest:幽冥高塔"
+],
+"twilightdelight:experiment_113": [
+"chest:幽冥高塔"
+],
+"twilightdelight:glacier_cake_slice": [
+"harvest:twilightdelight:glacier_cake"
+],
+"twilightdelight:ironwood_sapling": [
+"harvest:twilightdelight:ironwood_leaves"
+],
+"twilightdelight:mushgloom_sauce": [
+"chest:牛头人迷宫、牛头人迷宫2、牛头人迷宫3、幻影骑士要塞、幻影骑士要塞2"
+],
+"twilightdelight:phytochemical_cake_slice": [
+"harvest:twilightdelight:phytochemical_cake"
+],
+"twilightdelight:raw_insect": [
+"chest:树篱迷宫、幻影骑士要塞、幻影骑士要塞2"
+],
+"twilightdelight:raw_tomahawk_smeak": [
+"chest:牛头人迷宫、牛头人迷宫2、牛头人迷宫3"
+],
+"twilightdelight:torchberry_cake_slice": [
+"harvest:twilightdelight:torchberry_cake"
+],
+"twilightdelight:torchberry_pie_slice": [
+"harvest:twilightdelight:torchberry_pie"
+],
+"twilightforest:alpha_yeti_fur": [
+"mob:twilightforest:alpha_yeti"
+],
+"twilightforest:alpha_yeti_trophy": [
+"mob:twilightforest:alpha_yeti",
+"harvest:twilightforest:alpha_yeti_wall_trophy"
+],
+"twilightforest:arctic_fur": [
+"mob:twilightforest:winter_wolf",
+"mob:twilightforest:yeti"
+],
+"twilightforest:armor_shard": [
+"mob:twilightforest:blockchain_goblin",
+"mob:twilightforest:helmet_crab"
+],
+"twilightforest:aurora_block": [
+"chest:极光宫殿"
+],
+"twilightforest:borer_essence": [
+"mob:twilightforest:towerwood_borer"
+],
+"twilightforest:canopy_sapling": [
+"harvest:twilightforest:canopy_leaves",
+"harvest:twilightforest:potted_canopy_sapling"
+],
+"twilightforest:canopy_sign": [
+"harvest:twilightforest:canopy_wall_sign"
+],
+"twilightforest:carminite": [
+"mob:twilightforest:ur_ghast"
+],
+"twilightforest:dark_leaves": [
+"harvest:twilightforest:hardened_dark_leaves"
+],
+"twilightforest:dark_sign": [
+"harvest:twilightforest:dark_wall_sign"
+],
+"twilightforest:darkwood_sapling": [
+"harvest:twilightforest:dark_leaves",
+"harvest:twilightforest:hardened_dark_leaves"
+],
+"twilightforest:experiment_115": [
+"chest:幽冥高塔"
+],
+"twilightforest:fiddlehead": [
+"harvest:twilightforest:potted_fiddlehead"
+],
+"twilightforest:fiery_blood": [
+"mob:twilightforest:hydra"
+],
+"twilightforest:fiery_tears": [
+"mob:twilightforest:ur_ghast"
+],
+"twilightforest:firefly": [
+"harvest:twilightforest:firefly_particle_spawner"
+],
+"twilightforest:hollow_oak_sapling": [
+"harvest:twilightforest:potted_hollow_oak_sapling"
+],
+"twilightforest:hydra_chop": [
+"mob:twilightforest:hydra"
+],
+"twilightforest:hydra_trophy": [
+"mob:twilightforest:hydra",
+"harvest:twilightforest:hydra_wall_trophy"
+],
+"twilightforest:ice_bomb": [
+"mob:twilightforest:alpha_yeti"
+],
+"twilightforest:ironwood_block": [
+"chest:亡灵矿山"
+],
+"twilightforest:ironwood_ingot": [
+"harvest:twilightdelight:ironwood_log"
+],
+"twilightforest:knight_phantom_trophy": [
+"harvest:twilightforest:knight_phantom_wall_trophy"
+],
+"twilightforest:knightmetal_ingot": [
+"chest:幻影骑士要塞、幻影骑士要塞2"
+],
+"twilightforest:lich_trophy": [
+"mob:twilightforest:lich",
+"harvest:twilightforest:lich_wall_trophy"
+],
+"twilightforest:liveroot": [
+"harvest:twilightforest:liveroot_block"
+],
+"twilightforest:magic_beans": [
+"mob:twilightforest:troll",
+"harvest:twilightforest:beanstalk_leaves"
+],
+"twilightforest:mangrove_sapling": [
+"harvest:twilightforest:mangrove_leaves",
+"harvest:twilightforest:potted_mangrove_sapling"
+],
+"twilightforest:mangrove_sign": [
+"harvest:twilightforest:mangrove_wall_sign"
+],
+"twilightforest:mayapple": [
+"harvest:twilightforest:potted_mayapple"
+],
+"twilightforest:maze_wafer": [
+"chest:极光宫殿、牛头人迷宫、牛头人迷宫2、牛头人迷宫3、幻影骑士要塞、幻影骑士要塞2"
+],
+"twilightforest:mining_log": [
+"harvest:twilightforest:mining_log_core"
+],
+"twilightforest:mining_sapling": [
+"harvest:twilightforest:potted_mining_sapling"
+],
+"twilightforest:mining_sign": [
+"harvest:twilightforest:mining_wall_sign"
+],
+"twilightforest:minoshroom_trophy": [
+"mob:twilightforest:minoshroom",
+"harvest:twilightforest:minoshroom_wall_trophy"
+],
+"twilightforest:moss_patch": [
+"harvest:twilightforest:hollow_acacia_log_climbable",
+"harvest:twilightforest:hollow_acacia_log_horizontal"
+],
+"twilightforest:mushgloom": [
+"harvest:twilightdelight:mushgloom_colony",
+"harvest:twilightforest:huge_mushgloom"
+],
+"twilightforest:naga_scale": [
+"mob:twilightforest:naga"
+],
+"twilightforest:naga_trophy": [
+"mob:twilightforest:naga",
+"harvest:twilightforest:naga_wall_trophy"
+],
+"twilightforest:phantom_chestplate": [
+"loot_chest"
+],
+"twilightforest:phantom_helmet": [
+"loot_chest"
+],
+"twilightforest:quest_ram_trophy": [
+"harvest:twilightforest:quest_ram_wall_trophy"
+],
+"twilightforest:rainbow_oak_sapling": [
+"harvest:twilightforest:potted_rainbow_oak_sapling",
+"harvest:twilightforest:rainbow_oak_leaves"
+],
+"twilightforest:raven_feather": [
+"mob:twilightforest:raven"
+],
+"twilightforest:raw_ironwood": [
+"loot_chest"
+],
+"twilightforest:raw_meef": [
+"mob:twilightforest:minotaur"
+],
+"twilightforest:raw_venison": [
+"mob:twilightforest:deer"
+],
+"twilightforest:snow_queen_trophy": [
+"mob:twilightforest:snow_queen",
+"harvest:twilightforest:snow_queen_wall_trophy"
+],
+"twilightforest:sorting_log": [
+"harvest:twilightforest:sorting_log_core"
+],
+"twilightforest:sorting_sapling": [
+"harvest:twilightforest:potted_sorting_sapling"
+],
+"twilightforest:sorting_sign": [
+"harvest:twilightforest:sorting_wall_sign"
+],
+"twilightforest:steeleaf_ingot": [
+"harvest:twilightdelight:ironwood_leaves"
+],
+"twilightforest:time_log": [
+"harvest:twilightforest:time_log_core"
+],
+"twilightforest:time_sapling": [
+"harvest:twilightforest:potted_time_sapling"
+],
+"twilightforest:time_sign": [
+"harvest:twilightforest:time_wall_sign"
+],
+"twilightforest:torchberries": [
+"mob:twilightforest:skeleton_druid",
+"harvest:twilightforest:torchberry_plant",
+"harvest:twilightforest:trollber"
+],
+"twilightforest:towerwood": [
+"mob:twilightforest:carminite_golem"
+],
+"twilightforest:transformation_log": [
+"harvest:twilightforest:transformation_log_core"
+],
+"twilightforest:transformation_powder": [
+"chest:工兵矿山、亡灵矿山、巫妖塔2、巨魔洞穴、巨魔洞穴2、巨魔洞穴3"
+],
+"twilightforest:transformation_sapling": [
+"harvest:twilightforest:potted_transformation_sapling"
+],
+"twilightforest:transformation_sign": [
+"harvest:twilightforest:transformation_wall_sign"
+],
+"twilightforest:twilight_oak_sapling": [
+"harvest:twilightforest:potted_twilight_oak_sapling",
+"harvest:twilightforest:twilight_oak_leaves"
+],
+"twilightforest:twilight_oak_sign": [
+"harvest:twilightforest:twilight_wall_sign"
+],
+"twilightforest:ur_ghast_trophy": [
+"mob:twilightforest:ur_ghast",
+"harvest:twilightforest:ur_ghast_wall_trophy"
+],
+"ubesdelight:ensaymada": [
+"harvest:ubesdelight:leaf_feast_ensaymada"
+],
+"ubesdelight:ensaymada_ube": [
+"harvest:ubesdelight:leaf_feast_ensaymada_ube"
+],
+"ubesdelight:garlic": [
+"harvest:ubesdelight:garlic_crop",
+"harvest:ubesdelight:wild_garlic",
+"biomes:jungle,bamboo_jungle,sparse_jungle"
+],
+"ubesdelight:ginger": [
+"harvest:ubesdelight:ginger_crop",
+"harvest:ubesdelight:wild_ginger",
+"biomes:jungle,bamboo_jungle,sparse_jungle"
+],
+"ubesdelight:halo_halo": [
+"harvest:ubesdelight:glass_cup_halo_halo",
+"harvest:ubesdelight:halo_halo_feast"
+],
+"ubesdelight:hopia_munggo": [
+"harvest:ubesdelight:leaf_feast_hopia_munggo"
+],
+"ubesdelight:hopia_ube": [
+"harvest:ubesdelight:leaf_feast_hopia_ube"
+],
+"ubesdelight:leaf_feast": [
+"harvest:ubesdelight:leaf_feast_cooked_rice",
+"harvest:ubesdelight:leaf_feast_ensaymada"
+],
+"ubesdelight:leche_flan": [
+"harvest:ubesdelight:leche_flan_feast"
+],
+"ubesdelight:lemongrass": [
+"harvest:ubesdelight:lemongrass_leaf_crop",
+"harvest:ubesdelight:lemongrass_stalk_crop",
+"biomes:jungle,bamboo_jungle,sparse_jungle"
+],
+"ubesdelight:lemongrass_crate": [
+"chest:平原房屋"
+],
+"ubesdelight:lemongrass_seeds": [
+"harvest:ubesdelight:lemongrass_stalk_crop",
+"harvest:ubesdelight:wild_lemongrass",
+"biomes:jungle,bamboo_jungle,sparse_jungle"
+],
+"ubesdelight:lumpia": [
+"harvest:ubesdelight:lumpia_feast"
+],
+"ubesdelight:milk_tea_ube": [
+"harvest:ubesdelight:glass_cup_milk_tea_ube",
+"harvest:ubesdelight:milk_tea_ube_feast"
+],
+"ubesdelight:pandesal": [
+"harvest:ubesdelight:leaf_feast_pandesal"
+],
+"ubesdelight:pandesal_ube": [
+"harvest:ubesdelight:leaf_feast_pandesal_ube"
+],
+"ubesdelight:ube": [
+"harvest:ubesdelight:ube_crop",
+"harvest:ubesdelight:wild_ube",
+"biomes:jungle,bamboo_jungle,sparse_jungle"
+],
+"ubesdelight:ube_cake_slice": [
+"harvest:ubesdelight:ube_cake"
+],
+"ubesdelight:wild_garlic": [
+"harvest:ubesdelight:potted_garlic"
+],
+"ubesdelight:wild_ginger": [
+"harvest:ubesdelight:potted_ginger"
+],
+"ubesdelight:wild_ube": [
+"harvest:ubesdelight:potted_ube"
+],
+"ultramarine:blue_and_white_porcelain_piece": [
+"harvest:ultramarine:blue_and_white_porcelain_bowl",
+"harvest:ultramarine:blue_and_white_porcelain_flowerpot"
+],
+"ultramarine:porcelain_piece": [
+"harvest:ultramarine:blue_porcelain_flowerpot",
+"harvest:ultramarine:green_porcelain_vase_bonsai"
+],
+"undergarden:amorous_bristle": [
+"harvest:undergarden:potted_amorous_bristle"
+],
+"undergarden:blisterberry": [
+"harvest:undergarden:blisterberry_bush"
+],
+"undergarden:blood_globule": [
+"harvest:undergarden:engorged_blood_mushroom_cap"
+],
+"undergarden:blood_mushroom": [
+"harvest:undergarden:blood_mushroom_cap",
+"harvest:undergarden:engorged_blood_mushroom_cap"
+],
+"undergarden:blue_mogmoss": [
+"mob:undergarden:smog_mog"
+],
+"undergarden:brute_tusk": [
+"mob:undergarden:brute"
+],
+"undergarden:butterbunch": [
+"harvest:undergarden:potted_butterbunch"
+],
+"undergarden:cloggrum_axe": [
+"chest:下僻巢穴"
+],
+"undergarden:cloggrum_nugget": [
+"mob:undergarden:muncher"
+],
+"undergarden:cloggrum_sword": [
+"chest:下僻巢穴"
+],
+"undergarden:deepsoil": [
+"harvest:undergarden:ashen_deepturf_block",
+"harvest:undergarden:deepsoil_farmland"
+],
+"undergarden:deepturf": [
+"harvest:undergarden:tall_deepturf"
+],
+"undergarden:depthrock": [
+"harvest:undergarden:smog_vent"
+],
+"undergarden:depthrock_pebble": [
+"mob:undergarden:mog",
+"mob:undergarden:smog_mog",
+"harvest:undergarden:depthrock_pebbles"
+],
+"undergarden:ditchbulb": [
+"harvest:undergarden:ditchbulb_plant"
+],
+"undergarden:droopvine_item": [
+"harvest:undergarden:droopvine",
+"harvest:undergarden:droopvine_plant"
+],
+"undergarden:froststeel_nugget": [
+"mob:undergarden:muncher"
+],
+"undergarden:glitterkelp": [
+"harvest:undergarden:glitterkelp_plant"
+],
+"undergarden:gloomgourd_seeds": [
+"harvest:undergarden:gloomgourd_stem",
+"harvest:undergarden:gloomgourd_stem_attached"
+],
+"undergarden:goo_ball": [
+"mob:undergarden:scintling",
+"harvest:undergarden:goo"
+],
+"undergarden:grongle_hanging_sign": [
+"harvest:undergarden:grongle_wall_hanging_sign"
+],
+"undergarden:grongle_sapling": [
+"harvest:undergarden:grongle_leaves",
+"harvest:undergarden:potted_grongle_sapling"
+],
+"undergarden:grongle_sign": [
+"harvest:undergarden:grongle_wall_sign"
+],
+"undergarden:indigo_mushroom": [
+"harvest:undergarden:indigo_mushroom_cap",
+"harvest:undergarden:potted_indigo_mushroom"
+],
+"undergarden:ink_mushroom": [
+"harvest:undergarden:ink_mushroom_cap",
+"harvest:undergarden:potted_ink_mushroom"
+],
+"undergarden:miserabell": [
+"harvest:undergarden:potted_miserabell"
+],
+"undergarden:mogmoss": [
+"mob:undergarden:mog"
+],
+"undergarden:raw_cloggrum": [
+"harvest:undergarden:depthrock_cloggrum_ore",
+"harvest:undergarden:shiverstone_cloggrum_ore"
+],
+"undergarden:raw_dweller_meat": [
+"mob:undergarden:dweller"
+],
+"undergarden:raw_froststeel": [
+"harvest:undergarden:shiverstone_froststeel_ore"
+],
+"undergarden:raw_gloomper_leg": [
+"mob:undergarden:gloomper"
+],
+"undergarden:raw_gwibling": [
+"mob:undergarden:gwibling"
+],
+"undergarden:rotten_blisterberry": [
+"harvest:undergarden:blisterberry_bush"
+],
+"undergarden:shimmerweed": [
+"harvest:undergarden:potted_shimmerweed",
+"harvest:undergarden:tall_shimmerweed"
+],
+"undergarden:smogstem_hanging_sign": [
+"harvest:undergarden:smogstem_wall_hanging_sign"
+],
+"undergarden:smogstem_sapling": [
+"harvest:undergarden:potted_smogstem_sapling",
+"harvest:undergarden:smogstem_leaves"
+],
+"undergarden:smogstem_sign": [
+"harvest:undergarden:smogstem_wall_sign"
+],
+"undergarden:twistytwig": [
+"harvest:undergarden:wigglewood_leaves"
+],
+"undergarden:underbeans": [
+"harvest:undergarden:underbean_bush"
+],
+"undergarden:utheric_shard": [
+"mob:undergarden:rotbeast",
+"mob:undergarden:rotling"
+],
+"undergarden:utherium_crystal": [
+"harvest:undergarden:depthrock_utherium_ore",
+"harvest:undergarden:shiverstone_utherium_ore"
+],
+"undergarden:veil_mushroom": [
+"harvest:undergarden:potted_veil_mushroom",
+"harvest:undergarden:veil_mushroom_cap"
+],
+"undergarden:wigglewood_hanging_sign": [
+"harvest:undergarden:wigglewood_wall_hanging_sign"
+],
+"undergarden:wigglewood_sapling": [
+"harvest:undergarden:potted_wigglewood_sapling",
+"harvest:undergarden:wigglewood_leaves"
+],
+"undergarden:wigglewood_sign": [
+"harvest:undergarden:wigglewood_wall_sign"
+],
+"untameddelight:arowana": [
+"mob:untamedwilds:arowana"
+],
+"untameddelight:bison_meat": [
+"mob:untamedwilds:bison"
+],
+"untameddelight:boar_chop": [
+"mob:untamedwilds:boar"
+],
+"untameddelight:camel_meat": [
+"mob:minecraft:camel",
+"mob:untamedwilds:camel"
+],
+"untameddelight:catfish": [
+"mob:untamedwilds:catfish"
+],
+"untameddelight:football_fish": [
+"mob:untamedwilds:football_fish"
+],
+"untameddelight:king_crab": [
+"mob:untamedwilds:king_crab"
+],
+"untameddelight:spadefish": [
+"mob:untamedwilds:spadefish"
+],
+"untameddelight:sunfish": [
+"mob:untamedwilds:sunfish"
+],
+"untameddelight:terror_bird_leg": [
+"mob:untamedwilds:terror_bird"
+],
+"untameddelight:trevally": [
+"mob:untamedwilds:trevally"
+],
+"untameddelight:triggerfish": [
+"mob:untamedwilds:triggerfish"
+],
+"untamedwilds:flora_water_hyacinth_item": [
+"harvest:untamedwilds:flora_water_hyacinth"
+],
+"untamedwilds:food_bear_raw": [
+"mob:untamedwilds:bear"
+],
+"untamedwilds:food_pachyderm_raw": [
+"mob:untamedwilds:baleen_whale",
+"mob:untamedwilds:hippo"
+],
+"untamedwilds:food_turtle_raw": [
+"mob:untamedwilds:monitor",
+"mob:untamedwilds:softshell_turtle"
+],
+"untamedwilds:hide_ashen": [
+"mob:untamedwilds:bear"
+],
+"untamedwilds:hide_beige": [
+"mob:untamedwilds:big_cat"
+],
+"untamedwilds:hide_black": [
+"mob:untamedwilds:bear"
+],
+"untamedwilds:hide_brown": [
+"mob:untamedwilds:bear"
+],
+"untamedwilds:hide_golden": [
+"mob:untamedwilds:big_cat"
+],
+"untamedwilds:hide_gray": [
+"mob:untamedwilds:big_cat"
+],
+"untamedwilds:hide_orange": [
+"mob:untamedwilds:big_cat"
+],
+"untamedwilds:hide_tan": [
+"mob:untamedwilds:big_cat"
+],
+"untamedwilds:hide_white": [
+"mob:untamedwilds:bear"
+],
+"untamedwilds:material_blubber": [
+"mob:alexsmobs:cachalot_whale",
+"mob:alexsmobs:orca"
+],
+"untamedwilds:material_shark_tooth": [
+"mob:untamedwilds:sawfish",
+"mob:untamedwilds:shark"
+],
+"unusualend:bolok_fin": [
+"mob:unusualend:bolok"
+],
+"unusualend:bolok_scale": [
+"mob:unusualend:bolok"
+],
+"unusualend:chorus_cane": [
+"harvest:unusualend:blooming_chorus_cane"
+],
+"unusualend:chorus_cane_flower": [
+"chest:飞行末地船（不同寻常的末地）"
+],
+"unusualend:chorus_fungus": [
+"chest:飞行末地船（不同寻常的末地）、流浪商人之岛（不同寻常的末地）"
+],
+"unusualend:chorus_nest_planks": [
+"harvest:unusualend:gloopy_urn"
+],
+"unusualend:chorus_petal": [
+"harvest:unusualend:flowering_purpur_grass"
+],
+"unusualend:chorus_roots": [
+"chest:飞行末地船（不同寻常的末地）、流浪商人之岛（不同寻常的末地）"
+],
+"unusualend:cooked_bluk": [
+"loot_chest"
+],
+"unusualend:end_blob": [
+"mob:unusualend:ender_blob",
+"mob:unusualend:enderbulb",
+"harvest:unusualend:gloopy_urn"
+],
+"unusualend:ender_firefly_egg": [
+"harvest:unusualend:gloopy_urn"
+],
+"unusualend:enderblob_block": [
+"harvest:unusualend:gloopy_urn"
+],
+"unusualend:enderblob_moult": [
+"mob:minecraft:endermite",
+"mob:unusualend:ender_blob",
+"harvest:unusualend:gloopy_urn"
+],
+"unusualend:enderling_scrap": [
+"mob:unusualend:undead_enderling"
+],
+"unusualend:endstone_tiles": [
+"harvest:unusualend:infused_end_stone_tiles"
+],
+"unusualend:firefly_bulb": [
+"harvest:unusualend:gloopy_urn"
+],
+"unusualend:gloopilon_seeds": [
+"harvest:unusualend:gloopilon_stem",
+"harvest:unusualend:gloopy_urn"
+],
+"unusualend:gloopilon_slice": [
+"harvest:unusualend:gloopilon_bulb",
+"harvest:unusualend:gloopy_urn"
+],
+"unusualend:gneiss": [
+"loot_chest"
+],
+"unusualend:lurker_sludge": [
+"mob:minecraft:shulker",
+"mob:unusualend:shulker_additional_drops"
+],
+"unusualend:lurker_spine": [
+"mob:unusualend:spunkler"
+],
+"unusualend:raw_bluk": [
+"loot_chest"
+],
+"unusualend:raw_purpur_block": [
+"chest:流浪商人之岛（不同寻常的末地）"
+],
+"unusualend:shiny_crystal": [
+"mob:unusualend:enderbulb",
+"harvest:unusualend:crystal_flower",
+"harvest:unusualend:gloopy_urn",
+"biomes:unusualend:gloopstone_lands"
+],
+"unusualend:shiny_crystal_block": [
+"harvest:unusualend:gloopy_urn"
+],
+"unusualend:shiny_spirea": [
+"harvest:unusualend:gloopy_urn"
+],
+"unusualend:wandering_pearl": [
+"mob:minecraft:shulker",
+"mob:unusualend:shulker_additional_drops",
+"harvest:unusualend:gloopy_urn"
+],
+"unusualend:warped_berries": [
+"loot_chest"
+],
+"unusualend:warped_moss": [
+"mob:unusualend:bolok"
+],
+"unusualend:warped_spores": [
+"loot_chest"
+],
+"upgrade_aquatic:acan_coral_fan": [
+"harvest:upgrade_aquatic:acan_coral_wall_fan"
+],
+"upgrade_aquatic:beachgrass": [
+"harvest:upgrade_aquatic:tall_beachgrass"
+],
+"upgrade_aquatic:branch_coral_fan": [
+"harvest:upgrade_aquatic:branch_coral_wall_fan"
+],
+"upgrade_aquatic:chrome_coral_fan": [
+"harvest:upgrade_aquatic:chrome_coral_wall_fan"
+],
+"upgrade_aquatic:finger_coral_fan": [
+"harvest:upgrade_aquatic:finger_coral_wall_fan"
+],
+"upgrade_aquatic:lionfish": [
+"mob:upgrade_aquatic:lionfish"
+],
+"upgrade_aquatic:moss_coral_fan": [
+"harvest:upgrade_aquatic:moss_coral_wall_fan"
+],
+"upgrade_aquatic:mulberry": [
+"harvest:upgrade_aquatic:mulberry_vine"
+],
+"upgrade_aquatic:perch": [
+"mob:upgrade_aquatic:perch"
+],
+"upgrade_aquatic:petal_coral_fan": [
+"harvest:upgrade_aquatic:petal_coral_wall_fan"
+],
+"upgrade_aquatic:pickerelweed": [
+"harvest:upgrade_aquatic:potted_pickerelweed",
+"harvest:upgrade_aquatic:tall_pickerelweed"
+],
+"upgrade_aquatic:pike": [
+"mob:upgrade_aquatic:pike"
+],
+"upgrade_aquatic:pillow_coral_fan": [
+"harvest:upgrade_aquatic:pillow_coral_wall_fan"
+],
+"upgrade_aquatic:pink_searocket": [
+"harvest:upgrade_aquatic:potted_pink_searocket"
+],
+"upgrade_aquatic:river_sapling": [
+"harvest:upgrade_aquatic:potted_river_sapling",
+"harvest:upgrade_aquatic:river_leaves",
+"biomes:frozen_river,river,regions_unexplored:cold_river,regions_unexplored:muddy_river,regions_unexplored:tropical_river,terralith:warm_river"
+],
+"upgrade_aquatic:rock_coral_fan": [
+"harvest:upgrade_aquatic:rock_coral_wall_fan"
+],
+"upgrade_aquatic:silk_coral_fan": [
+"harvest:upgrade_aquatic:silk_coral_wall_fan"
+],
+"upgrade_aquatic:star_coral_fan": [
+"harvest:upgrade_aquatic:dead_star_coral_wall_fan",
+"harvest:upgrade_aquatic:star_coral_wall_fan"
+],
+"upgrade_aquatic:thrasher_tooth": [
+"mob:upgrade_aquatic:great_thrasher",
+"mob:upgrade_aquatic:thrasher"
+],
+"upgrade_aquatic:white_searocket": [
+"harvest:upgrade_aquatic:potted_white_searocket"
+],
+"vanillacookbook:book_cake": [
+"chest:要塞"
+],
+"vanillacookbook:cactus_juice": [
+"loot_chest"
+],
+"vanillacookbook:cheese": [
+"loot_chest"
+],
+"vanillacookbook:chorus_cake": [
+"loot_chest"
+],
+"vanillacookbook:chorus_juice": [
+"loot_chest"
+],
+"vanillacookbook:mohnkuchen": [
+"loot_chest"
+],
+"vanillacookbook:netherite_apple": [
+"loot_chest"
+],
+"vanillacookbook:pancake": [
+"loot_chest"
+],
+"veggiesdelight:bellpepper": [
+"harvest:veggiesdelight:bellpepper_crop",
+"harvest:veggiesdelight:wild_bellpeppers"
+],
+"veggiesdelight:bellpepper_seeds": [
+"harvest:veggiesdelight:bellpepper_crop",
+"harvest:veggiesdelight:wild_bellpeppers"
+],
+"veggiesdelight:broccoli": [
+"harvest:veggiesdelight:broccoli_crop",
+"harvest:veggiesdelight:wild_broccoli"
+],
+"veggiesdelight:broccoli_seeds": [
+"harvest:veggiesdelight:broccoli_crop",
+"harvest:veggiesdelight:wild_broccoli"
+],
+"veggiesdelight:cauliflower": [
+"harvest:veggiesdelight:cauliflower_crop",
+"harvest:veggiesdelight:wild_cauliflowers"
+],
+"veggiesdelight:cauliflower_bread": [
+"chest:鬼屋（trek）"
+],
+"veggiesdelight:cauliflower_seeds": [
+"harvest:veggiesdelight:cauliflower_crop",
+"harvest:veggiesdelight:wild_cauliflowers"
+],
+"veggiesdelight:dandelion_leaf": [
+"harvest:veggiesdelight:mature_dandelion"
+],
+"veggiesdelight:garlic": [
+"harvest:veggiesdelight:garlic_crop"
+],
+"veggiesdelight:garlic_clove": [
+"harvest:veggiesdelight:garlic_crop",
+"harvest:veggiesdelight:wild_garlic"
+],
+"veggiesdelight:sweet_potato": [
+"harvest:veggiesdelight:sweet_potato_crop",
+"harvest:veggiesdelight:wild_sweet_potatoes"
+],
+"veggiesdelight:turnip": [
+"harvest:veggiesdelight:turnip_crop",
+"harvest:veggiesdelight:wild_turnips",
+"biomes:beach"
+],
+"veggiesdelight:turnip_crate": [
+"chest:平原房屋"
+],
+"veggiesdelight:turnip_seeds": [
+"harvest:veggiesdelight:turnip_crop",
+"harvest:veggiesdelight:wild_turnips",
+"biomes:beach"
+],
+"veggiesdelight:zucchini": [
+"harvest:veggiesdelight:wild_zucchinis",
+"harvest:veggiesdelight:zucchini_crop"
+],
+"veggiesdelight:zucchini_seeds": [
+"harvest:veggiesdelight:wild_zucchinis",
+"harvest:veggiesdelight:zucchini_crop"
+],
+"vinery:apple_tree_sapling": [
+"harvest:vinery:apple_leaves",
+"biomes:plains,sunflower_plains,meadow"
+],
+"vinery:cherry": [
+"harvest:vinery:dark_cherry_leaves",
+"harvest:vinery:grapevine_leaves",
+"biomes:plains,sunflower_plains,meadow"
+],
+"vinery:creepers_crush": [
+"chest:绿荫酒吧2、绿荫酒吧"
+],
+"vinery:dark_cherry_leaves": [
+"harvest:vinery:grapevine_leaves"
+],
+"vinery:dark_cherry_sapling": [
+"harvest:vinery:dark_cherry_leaves",
+"harvest:vinery:grapevine_leaves",
+"biomes:plains,sunflower_plains,meadow"
+],
+"vinery:dark_cherry_sign": [
+"harvest:vinery:dark_cherry_wall_sign"
+],
+"vinery:jungle_grape_seeds_red": [
+"harvest:vinery:jungle_grape_bush_red",
+"biomes:jungle,bamboo_jungle,sparse_jungle,wooded_badlands,biomesoplenty:floodplain,biomesoplenty:fungal_jungle,biomesoplenty:rainforest,biomesoplenty:rocky_rainforest,biomeswevegone:crag_gardens,biomeswevegone:fragment_jungle,biomeswevegone:jacaranda_jungle,biomeswevegone:tropical_rainforest,natures_spirit:bamboo_wetlands,regions_unexplored:eucalyptus_forest,regions_unexplored:rainforest,regions_unexplored:sparse_rainforest,terralith:amethyst_canyon,terralith:amethyst_rainforest,terralith:jungle_mountains,terralith:rocky_jungle,terralith:tropical_jungle"
+],
+"vinery:jungle_grape_seeds_white": [
+"harvest:vinery:jungle_grape_bush_white",
+"biomes:jungle,bamboo_jungle,sparse_jungle,wooded_badlands,biomesoplenty:floodplain,biomesoplenty:fungal_jungle,biomesoplenty:rainforest,biomesoplenty:rocky_rainforest,biomeswevegone:crag_gardens,biomeswevegone:fragment_jungle,biomeswevegone:jacaranda_jungle,biomeswevegone:tropical_rainforest,natures_spirit:bamboo_wetlands,regions_unexplored:eucalyptus_forest,regions_unexplored:rainforest,regions_unexplored:sparse_rainforest,terralith:amethyst_canyon,terralith:amethyst_rainforest,terralith:jungle_mountains,terralith:rocky_jungle,terralith:tropical_jungle"
+],
+"vinery:red_grape_seeds": [
+"harvest:vinery:red_grape_bush"
+],
+"vinery:red_wine": [
+"chest:绿荫酒吧2、绿荫酒吧"
+],
+"vinery:savanna_grape_seeds_red": [
+"harvest:vinery:savanna_grape_bush_red",
+"biomes:savanna,savanna_plateau,wooded_badlands,biomesoplenty:lush_savanna,biomesoplenty:scrubland,biomeswevegone:araucaria_savanna,biomeswevegone:baobab_savanna,biomeswevegone:ironwood_gour,windswept_savanna,natures_spirit:arid_savanna,regions_unexplored:baobab_savanna,regions_unexplored:dry_bushland,regions_unexplored:steppe,terralith:fractured_savanna,terralith:savanna_slopes"
+],
+"vinery:savanna_grape_seeds_white": [
+"harvest:vinery:savanna_grape_bush_white",
+"biomes:savanna,savanna_plateau,wooded_badlands,biomesoplenty:lush_savanna,biomesoplenty:scrubland,biomeswevegone:araucaria_savanna,biomeswevegone:baobab_savanna,biomeswevegone:ironwood_gour,windswept_savanna,natures_spirit:arid_savanna,regions_unexplored:baobab_savanna,regions_unexplored:dry_bushland,regions_unexplored:steppe,terralith:fractured_savanna,terralith:savanna_slopes"
+],
+"vinery:solaris_wine": [
+"chest:绿荫酒吧2、绿荫酒吧"
+],
+"vinery:stal_wine": [
+"chest:绿荫酒吧2、绿荫酒吧"
+],
+"vinery:taiga_grape_seeds_red": [
+"harvest:vinery:taiga_grape_bush_red"
+],
+"vinery:taiga_grape_seeds_white": [
+"harvest:vinery:taiga_grape_bush_white"
+],
+"vinery:white_grape_seeds": [
+"harvest:vinery:white_grape_bush"
+],
+"vintagedelight:apple_sauce_mason_jar": [
+"harvest:vintagedelight:apple_sauce_jar"
+],
+"vintagedelight:cheese_wheel": [
+"harvest:vintagedelight:cheese_mold"
+],
+"vintagedelight:cucumber": [
+"harvest:vintagedelight:cucumber_crop",
+"harvest:vintagedelight:wild_cucumbers"
+],
+"vintagedelight:cucumber_seeds": [
+"harvest:vintagedelight:cucumber_crop",
+"harvest:vintagedelight:wild_cucumbers"
+],
+"vintagedelight:gearo_berry": [
+"harvest:vintagedelight:gearo_berry_bush",
+"biomes:dark_forest"
+],
+"vintagedelight:gearo_berry_bag": [
+"chest:平原房屋"
+],
+"vintagedelight:gearo_berry_mason_jar": [
+"harvest:vintagedelight:gearo_berry_jam_jar"
+],
+"vintagedelight:ghost_pepper": [
+"harvest:vintagedelight:ghost_pepper_crop",
+"harvest:vintagedelight:wild_ghost_peppers",
+"biomes:biomesoplenty:crystalline_chasm,biomesoplenty:erupting_inferno,biomesoplenty:undergrowth,biomesoplenty:visceral_heap,biomesoplenty:withered_abyss,basalt_deltas,crimson_forest,nether_wastes,soul_sand_valley,warped_forest,netherexp:black_ice_glaciers,regions_unexplored:blackstone_basin,regions_unexplored:glistering_meadow,regions_unexplored:infernal_holt,regions_unexplored:mycotoxic_undergrowth,regions_unexplored:redstone_abyss"
+],
+"vintagedelight:ghost_pepper_seeds": [
+"harvest:vintagedelight:ghost_pepper_crop",
+"harvest:vintagedelight:wild_ghost_peppers",
+"biomes:biomesoplenty:crystalline_chasm,biomesoplenty:erupting_inferno,biomesoplenty:undergrowth,biomesoplenty:visceral_heap,biomesoplenty:withered_abyss,basalt_deltas,crimson_forest,nether_wastes,soul_sand_valley,warped_forest,netherexp:black_ice_glaciers,regions_unexplored:blackstone_basin,regions_unexplored:glistering_meadow,regions_unexplored:infernal_holt,regions_unexplored:mycotoxic_undergrowth,regions_unexplored:redstone_abyss"
+],
+"vintagedelight:glow_berry_mason_jar": [
+"harvest:vintagedelight:glow_berry_jam_jar"
+],
+"vintagedelight:honey_mason_jar": [
+"harvest:vintagedelight:honey_jar"
+],
+"vintagedelight:magic_peanut": [
+"harvest:vintagedelight:peanut_crop"
+],
+"vintagedelight:mason_jar": [
+"harvest:vintagedelight:empty_mason_jar"
+],
+"vintagedelight:nut_mash_mason_jar": [
+"harvest:vintagedelight:nut_mash_jar"
+],
+"vintagedelight:oat": [
+"harvest:vintagedelight:oat_crop",
+"harvest:vintagedelight:wild_oats"
+],
+"vintagedelight:oat_seeds": [
+"harvest:vintagedelight:oat_crop",
+"harvest:vintagedelight:wild_oats"
+],
+"vintagedelight:peanut": [
+"harvest:vintagedelight:peanut_crop",
+"harvest:vintagedelight:wild_peanuts"
+],
+"vintagedelight:pepper_jam_mason_jar": [
+"harvest:vintagedelight:pepper_jam_jar"
+],
+"vintagedelight:pickled_pepper": [
+"loot_chest"
+],
+"vintagedelight:raw_oats": [
+"harvest:vintagedelight:oat_crop"
+],
+"vintagedelight:relish_mason_jar": [
+"harvest:vintagedelight:relish_jar"
+],
+"vintagedelight:salt_dust": [
+"harvest:vintagedelight:salt",
+"harvest:vintagedelight:salt_block",
+"biomes:beach,snowy_beach,stony_shore"
+],
+"vintagedelight:sweet_berry_mason_jar": [
+"harvest:vintagedelight:sweet_berry_jam_jar"
+],
+"vintagedelight:vinegar_mason_jar": [
+"harvest:vintagedelight:vinegar_jar"
+],
+"youkaishomecoming:black_grape": [
+"harvest:youkaishomecoming:black_grape_branches",
+"harvest:youkaishomecoming:black_grape_fruits"
+],
+"youkaishomecoming:black_grape_seeds": [
+"harvest:youkaishomecoming:black_grape",
+"harvest:youkaishomecoming:black_grape_trunk"
+],
+"youkaishomecoming:coffee_berries": [
+"harvest:youkaishomecoming:coffea"
+],
+"youkaishomecoming:coffee_mochi": [
+"loot_chest"
+],
+"youkaishomecoming:crab": [
+"mob:youkaishomecoming:crab"
+],
+"youkaishomecoming:cucumber": [
+"harvest:youkaishomecoming:cucumber_basket",
+"harvest:youkaishomecoming:wild_cucumber"
+],
+"youkaishomecoming:cucumber_seeds": [
+"harvest:youkaishomecoming:cucumber"
+],
+"youkaishomecoming:fairy_ice_crystal": [
+"mob:youkaishomecoming:cirno"
+],
+"youkaishomecoming:flesh": [
+"loot_chest"
+],
+"youkaishomecoming:green_coffee_bean": [
+"harvest:youkaishomecoming:coffea"
+],
+"youkaishomecoming:green_tea_leaves": [
+"loot_chest"
+],
+"youkaishomecoming:mandrake_root": [
+"harvest:youkaishomecoming:mandrake",
+"harvest:youkaishomecoming:wild_mandrake",
+"biomes:dark_forest,alexscaves:candy_cavity,biomesoplenty:auroral_garden,biomesoplenty:crystalline_chasm,biomesoplenty:fungal_jungle,biomesoplenty:jade_cliffs,biomesoplenty:mystic_grove,biomesoplenty:snowblossom_grove,biomeswevegone:enchanted_tangle,biomeswevegone:forgotten_forest,biomeswevegone:skyrise_vale,biomeswevegone:weeping_witch_forest,endergetic:poise_forest,quark:glimmering_weald"
+],
+"youkaishomecoming:matcha": [
+"loot_chest"
+],
+"youkaishomecoming:matcha_mochi": [
+"loot_chest"
+],
+"youkaishomecoming:mochi": [
+"loot_chest"
+],
+"youkaishomecoming:oily_bean_curd": [
+"loot_chest"
+],
+"youkaishomecoming:pods": [
+"harvest:youkaishomecoming:wild_soybean"
+],
+"youkaishomecoming:raw_boarchop": [
+"mob:youkaishomecoming:boar"
+],
+"youkaishomecoming:raw_lamprey": [
+"mob:youkaishomecoming:lamprey"
+],
+"youkaishomecoming:raw_tuna": [
+"mob:youkaishomecoming:tuna"
+],
+"youkaishomecoming:raw_venison": [
+"mob:youkaishomecoming:deer"
+],
+"youkaishomecoming:red_grape": [
+"harvest:youkaishomecoming:red_grape_branches",
+"harvest:youkaishomecoming:red_grape_fruits"
+],
+"youkaishomecoming:red_grape_seeds": [
+"harvest:youkaishomecoming:red_grape",
+"harvest:youkaishomecoming:red_grape_trunk"
+],
+"youkaishomecoming:roasted_lamprey_fillet": [
+"loot_chest"
+],
+"youkaishomecoming:sakura_mochi": [
+"loot_chest"
+],
+"youkaishomecoming:soybean": [
+"loot_chest"
+],
+"youkaishomecoming:tea_leaves": [
+"loot_chest"
+],
+"youkaishomecoming:tea_seeds": [
+"harvest:youkaishomecoming:tea",
+"harvest:youkaishomecoming:wild_tea",
+"biomes:meadow,flower_forest,cherry_grove,biomesoplenty:crag,biomesoplenty:jade_cliffs,biomeswevegone:crag_gardens,biomeswevegone:howling_peaks,frozen_peaks,grove,jagged_peaks,snowy_slopes,stony_peaks,natures_spirit:alpine_highlands,natures_spirit:blooming_highlands,natures_spirit:dusty_slopes,natures_spirit:red_peaks,natures_spirit:sleeted_slopes,natures_spirit:snowcapped_red_peaks,regions_unexplored:arid_mountains,regions_unexplored:highland_fields,regions_unexplored:icy_heights,regions_unexplored:mountains,regions_unexplored:towering_cliffs,terralith:caldera,terralith:emerald_peaks,terralith:rocky_mountains,terralith:scarlet_mountains,terralith:snowy_cherry_grove,terralith:volcanic_peaks"
+],
+"youkaishomecoming:tsukimi_dango": [
+"loot_chest"
+],
+"youkaishomecoming:udumbara_flower": [
+"harvest:youkaishomecoming:udumbara"
+],
+"youkaishomecoming:udumbara_seeds": [
+"harvest:youkaishomecoming:udumbara",
+"harvest:youkaishomecoming:wild_udumbara",
+"biomes:swamp,mangrove_swamp,biomesoplenty:bayou,biomesoplenty:bog,biomesoplenty:floodplain,biomesoplenty:marsh,biomesoplenty:moor,biomesoplenty:muskeg,biomesoplenty:wetland,biomeswevegone:bayou,biomeswevegone:cypress_swamplands,biomeswevegone:white_mangrove_marshes,regions_unexplored:bayou,regions_unexplored:fen,regions_unexplored:fungal_fen,regions_unexplored:marsh,regions_unexplored:old_growth_bayou,terralith:ice_marsh,terralith:orchid_swamp"
+],
+"youkaishomecoming:white_grape": [
+"harvest:youkaishomecoming:white_grape_branches",
+"harvest:youkaishomecoming:white_grape_fruits"
+],
+"youkaishomecoming:white_grape_seeds": [
+"harvest:youkaishomecoming:white_grape",
+"harvest:youkaishomecoming:white_grape_trunk"
+],
+"youkaishomecoming:yashouma_dango": [
+"loot_chest"
+],
+"yuushya:egg_cobblestone": [
+"harvest:yuushya:carver_gift_box"
+],
+"yuushya:gray_tile": [
+"harvest:yuushya:carver_gift_box"
+],
+"yuushya:lime__concrete": [
+"harvest:yuushya:carver_gift_box"
+],
+"yuushya:marble": [
+"harvest:yuushya:carver_gift_box"
+],
+"yuushya:pale_bricks_0": [
+"harvest:yuushya:carver_gift_box"
+],
+"yuushya:pale_bricks_1": [
+"harvest:yuushya:carver_gift_box"
+],
+"yuushya:pale_bricks_2": [
+"harvest:yuushya:carver_gift_box"
+],
+"yuushya:pale_bricks_3": [
+"harvest:yuushya:carver_gift_box"
+]
+}

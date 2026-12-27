@@ -1,0 +1,537 @@
+{
+ "minecraft:wheat": [
+  "farm",
+  "village"
+ ],
+ "minecraft:wheat_seeds": [
+  "seeds_grass"
+ ],
+ "minecraft:beetroot_seeds": [
+  "beetroot_seeds"
+ ],
+ "minecraft:beetroot": [
+  "farm",
+  "village"
+ ],
+ "minecraft:carrot": [
+  "farm",
+  "village",
+  "mob:zombie"
+ ],
+ "minecraft:potato": [
+  "farm",
+  "village",
+  "mob:zombie"
+ ],
+ "minecraft:poisonous_potato": [
+  "farm_rare"
+ ],
+ "minecraft:pumpkin": [
+  "farm_stem",
+  "village"
+ ],
+ "minecraft:melon_slice": [
+  "farm_stem"
+ ],
+ "minecraft:melon": [
+  "farm_stem"
+ ],
+ "minecraft:sugar_cane": [
+  "shore",
+  "farm"
+ ],
+ "minecraft:cocoa_beans": [
+  "jungle_cocoa"
+ ],
+ "minecraft:apple": [
+  "apple_leaves"
+ ],
+ "minecraft:sweet_berries": [
+  "berry_bush"
+ ],
+ "minecraft:glow_berries": [
+  "cave_vines"
+ ],
+ "minecraft:kelp": [
+  "ocean_kelp"
+ ],
+ "minecraft:brown_mushroom": [
+  "mushroom"
+ ],
+ "minecraft:red_mushroom": [
+  "mushroom"
+ ],
+ "minecraft:beef": [
+  "mob:cow"
+ ],
+ "minecraft:porkchop": [
+  "mob:pig"
+ ],
+ "minecraft:chicken": [
+  "mob:chicken"
+ ],
+ "minecraft:mutton": [
+  "mob:sheep"
+ ],
+ "minecraft:rabbit": [
+  "mob:rabbit"
+ ],
+ "minecraft:rotten_flesh": [
+  "mob:zombie"
+ ],
+ "minecraft:spider_eye": [
+  "mob:spider"
+ ],
+ "minecraft:egg": [
+  "lay:chicken"
+ ],
+ "minecraft:milk_bucket": [
+  "milk"
+ ],
+ "minecraft:cod": [
+  "fishing",
+  "mob:cod"
+ ],
+ "minecraft:salmon": [
+  "fishing",
+  "mob:salmon"
+ ],
+ "minecraft:tropical_fish": [
+  "fishing",
+  "mob:tropical_fish"
+ ],
+ "minecraft:pufferfish": [
+  "fishing",
+  "mob:pufferfish"
+ ],
+ "minecraft:honey_bottle": [
+  "beehive"
+ ],
+ "minecraft:chorus_fruit": [
+  "end_islands"
+ ],
+ "minecraft:enchanted_golden_apple": [],
+ "minecraft:suspicious_stew": [
+  "craft_suspicious_stew"
+ ],
+ "minecraft:raw_gold": [
+  "mine_gold"
+ ],
+ "minecraft:gold_ore": [
+  "mine_gold"
+ ],
+ "minecraft:deepslate_gold_ore": [
+  "mine_gold"
+ ],
+ "minecraft:gold_nugget": [
+  "mob:zombified_piglin",
+  "mine_nether_gold"
+ ],
+ "minecraft:raw_iron": [
+  "mine_iron"
+ ],
+ "minecraft:ink_sac": [
+  "mob:squid"
+ ],
+ "minecraft:cactus": [
+  "desert"
+ ],
+ "minecraft:bamboo": [
+  "jungle_bamboo"
+ ],
+ "minecraft:sea_pickle": [
+  "warm_ocean"
+ ],
+ "minecraft:bowl": [
+  "craft_planks"
+ ],
+ "minecraft:bone": [
+  "mob:skeleton"
+ ],
+ "minecraft:blaze_rod": [
+  "mob:blaze"
+ ],
+ "minecraft:ghast_tear": [
+  "mob:ghast"
+ ],
+ "minecraft:dragon_breath": [
+  "dragon_breath"
+ ],
+ "minecraft:nether_quartz_ore": [
+  "mine_nether_quartz"
+ ],
+ "minecraft:tuff": [
+  "mine_stone_deep"
+ ],
+ "minecraft:torchflower": [
+  "torchflower"
+ ],
+ "minecraft:fern": [
+  "fern"
+ ],
+ "minecraft:slime_ball": [
+  "mob:slime"
+ ],
+ "minecraft:gunpowder": [
+  "mob:creeper"
+ ],
+ "minecraft:string": [
+  "mob:spider"
+ ],
+ "minecraft:feather": [
+  "mob:chicken"
+ ],
+ "minecraft:leather": [
+  "mob:cow"
+ ],
+ "minecraft:rabbit_hide": [
+  "mob:rabbit"
+ ],
+ "minecraft:honeycomb": [
+  "honeycomb"
+ ],
+ "minecraft:glow_ink_sac": [
+  "mob:glow_squid"
+ ],
+ "minecraft:nautilus_shell": [
+  "mob:drowned",
+  "fishing",
+  "wandering_trader"
+ ],
+ "minecraft:prismarine_shard": [
+  "mob:guardian"
+ ],
+ "minecraft:salmon_bucket": [
+  "bucket_fish"
+ ],
+ "minecraft:cod_bucket": [
+  "bucket_fish"
+ ],
+ "minecraft:pufferfish_bucket": [
+  "bucket_fish"
+ ],
+ "minecraft:tropical_fish_bucket": [
+  "bucket_fish"
+ ],
+ "minecraft:oak_sapling": [
+  "sapling"
+ ],
+ "minecraft:spruce_sapling": [
+  "sapling"
+ ],
+ "minecraft:birch_sapling": [
+  "sapling"
+ ],
+ "minecraft:jungle_sapling": [
+  "sapling"
+ ],
+ "minecraft:acacia_sapling": [
+  "sapling"
+ ],
+ "minecraft:dark_oak_sapling": [
+  "sapling"
+ ],
+ "minecraft:cherry_sapling": [
+  "sapling"
+ ],
+ "minecraft:mangrove_propagule": [
+  "mangrove_propagule"
+ ],
+ "minecraft:oak_leaves": [
+  "leaves"
+ ],
+ "minecraft:spruce_leaves": [
+  "leaves"
+ ],
+ "minecraft:birch_leaves": [
+  "leaves"
+ ],
+ "minecraft:jungle_leaves": [
+  "leaves"
+ ],
+ "minecraft:acacia_leaves": [
+  "leaves"
+ ],
+ "minecraft:dark_oak_leaves": [
+  "leaves"
+ ],
+ "minecraft:mangrove_leaves": [
+  "leaves"
+ ],
+ "minecraft:cherry_leaves": [
+  "leaves"
+ ],
+ "minecraft:azalea_leaves": [
+  "leaves"
+ ],
+ "minecraft:flowering_azalea_leaves": [
+  "leaves"
+ ],
+ "minecraft:oak_log": [
+  "log"
+ ],
+ "minecraft:spruce_log": [
+  "log"
+ ],
+ "minecraft:birch_log": [
+  "log"
+ ],
+ "minecraft:jungle_log": [
+  "log"
+ ],
+ "minecraft:acacia_log": [
+  "log"
+ ],
+ "minecraft:dark_oak_log": [
+  "log"
+ ],
+ "minecraft:mangrove_log": [
+  "log"
+ ],
+ "minecraft:cherry_log": [
+  "log"
+ ],
+ "minecraft:dandelion": [
+  "wild_flower"
+ ],
+ "minecraft:poppy": [
+  "wild_flower"
+ ],
+ "minecraft:blue_orchid": [
+  "wild_flower"
+ ],
+ "minecraft:allium": [
+  "wild_flower"
+ ],
+ "minecraft:azure_bluet": [
+  "wild_flower"
+ ],
+ "minecraft:red_tulip": [
+  "wild_flower"
+ ],
+ "minecraft:orange_tulip": [
+  "wild_flower"
+ ],
+ "minecraft:white_tulip": [
+  "wild_flower"
+ ],
+ "minecraft:pink_tulip": [
+  "wild_flower"
+ ],
+ "minecraft:oxeye_daisy": [
+  "wild_flower"
+ ],
+ "minecraft:cornflower": [
+  "wild_flower"
+ ],
+ "minecraft:lily_of_the_valley": [
+  "wild_flower"
+ ],
+ "minecraft:sunflower": [
+  "tall_flower"
+ ],
+ "minecraft:lilac": [
+  "tall_flower"
+ ],
+ "minecraft:rose_bush": [
+  "tall_flower"
+ ],
+ "minecraft:peony": [
+  "tall_flower"
+ ],
+ "minecraft:pink_petals": [
+  "pink_petals"
+ ],
+ "minecraft:wither_rose": [
+  "wither_rose"
+ ],
+ "minecraft:pitcher_plant": [
+  "pitcher"
+ ],
+ "minecraft:pitcher_pod": [
+  "pitcher"
+ ],
+ "minecraft:grass": [
+  "grass"
+ ],
+ "minecraft:tall_grass": [
+  "grass"
+ ],
+ "minecraft:large_fern": [
+  "grass"
+ ],
+ "minecraft:vine": [
+  "vine"
+ ],
+ "minecraft:twisting_vines": [
+  "twisting_vines"
+ ],
+ "minecraft:weeping_vines": [
+  "weeping_vines"
+ ],
+ "minecraft:crimson_roots": [
+  "nether_roots"
+ ],
+ "minecraft:warped_roots": [
+  "nether_roots"
+ ],
+ "minecraft:nether_sprouts": [
+  "nether_sprouts"
+ ],
+ "minecraft:sculk": [
+  "sculk"
+ ],
+ "minecraft:sculk_vein": [
+  "sculk"
+ ],
+ "minecraft:sculk_sensor": [
+  "sculk"
+ ],
+ "minecraft:sculk_catalyst": [
+  "sculk"
+ ],
+ "minecraft:sculk_shrieker": [
+  "sculk"
+ ],
+ "minecraft:copper_ore": [
+  "mine_copper"
+ ],
+ "minecraft:deepslate_copper_ore": [
+  "mine_copper"
+ ],
+ "minecraft:raw_copper": [
+  "mine_copper"
+ ],
+ "minecraft:exposed_copper": [
+  "copper_weathering"
+ ],
+ "minecraft:weathered_copper": [
+  "copper_weathering"
+ ],
+ "minecraft:oxidized_copper": [
+  "copper_weathering"
+ ],
+ "minecraft:pointed_dripstone": [
+  "dripstone"
+ ],
+ "minecraft:dripstone_block": [
+  "dripstone"
+ ],
+ "minecraft:big_dripleaf": [
+  "lush_cave"
+ ],
+ "minecraft:small_dripleaf": [
+  "small_dripleaf"
+ ],
+ "minecraft:spore_blossom": [
+  "lush_cave"
+ ],
+ "minecraft:moss_block": [
+  "lush_cave"
+ ],
+ "minecraft:glow_lichen": [
+  "glow_lichen"
+ ],
+ "minecraft:amethyst_cluster": [
+  "amethyst"
+ ],
+ "minecraft:large_amethyst_bud": [
+  "amethyst_bud"
+ ],
+ "minecraft:medium_amethyst_bud": [
+  "amethyst_bud"
+ ],
+ "minecraft:small_amethyst_bud": [
+  "amethyst_bud"
+ ],
+ "minecraft:amethyst_shard": [
+  "amethyst"
+ ],
+ "minecraft:shulker_shell": [
+  "shulker_shell"
+ ],
+ "minecraft:nether_star": [
+  "nether_star"
+ ],
+ "minecraft:dragon_head": [
+  "dragon_head"
+ ],
+ "minecraft:creeper_head": [
+  "creeper_head"
+ ],
+ "minecraft:ender_pearl": [
+  "mob:enderman"
+ ],
+ "minecraft:phantom_membrane": [
+  "mob:phantom"
+ ],
+ "minecraft:scute": [
+  "scute"
+ ],
+ "minecraft:rabbit_foot": [
+  "mob:rabbit"
+ ],
+ "minecraft:magma_cream": [
+  "mob:magma_cube"
+ ],
+ "minecraft:turtle_egg": [
+  "turtle_egg"
+ ],
+ "minecraft:heart_of_the_sea": [
+  "heart_of_the_sea"
+ ],
+ "minecraft:gravel": [
+  "gravel"
+ ],
+ "minecraft:red_sand": [
+  "red_sand"
+ ],
+ "minecraft:basalt": [
+  "basalt"
+ ],
+ "minecraft:lily_pad": [
+  "lily_pad"
+ ],
+ "minecraft:dead_fire_coral_fan": [
+  "dead_coral"
+ ],
+ "minecraft:dead_tube_coral": [
+  "dead_coral"
+ ],
+ "minecraft:dead_brain_coral": [
+  "dead_coral"
+ ],
+ "minecraft:dead_bubble_coral": [
+  "dead_coral"
+ ],
+ "minecraft:dead_horn_coral": [
+  "dead_coral"
+ ],
+ "minecraft:dead_tube_coral_fan": [
+  "dead_coral"
+ ],
+ "minecraft:dead_brain_coral_fan": [
+  "dead_coral"
+ ],
+ "minecraft:dead_bubble_coral_fan": [
+  "dead_coral"
+ ],
+ "minecraft:dead_horn_coral_fan": [
+  "dead_coral"
+ ],
+ "minecraft:dead_fire_coral": [
+  "dead_coral"
+ ],
+ "minecraft:carved_pumpkin": [
+  "carved_pumpkin"
+ ],
+ "minecraft:gilded_blackstone": [
+  "gilded_blackstone"
+ ],
+ "minecraft:chorus_flower": [
+  "chorus_flower"
+ ],
+ "minecraft:nether_wart": [
+  "nether_wart"
+ ]
+}

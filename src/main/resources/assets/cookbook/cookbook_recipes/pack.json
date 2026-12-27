@@ -1,0 +1,10770 @@
+[
+{
+"result": "composite_material:allay_steel_sword_reinforced",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"composite_material:evolutium"
+],
+[
+"composite_material:allay_steel_sword"
+],
+[
+"minecraft:allay_spawn_egg"
+]
+]
+},
+{
+"result": "composite_material:dungeon_sword_reinforced",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"composite_material:evolutium"
+],
+[
+"composite_material:dungeon_sword"
+],
+[
+"minecraft:spawner"
+]
+]
+},
+{
+"result": "composite_material:echoium_sword_reinforced",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"composite_material:evolutium"
+],
+[
+"composite_material:echoium_sword"
+],
+[
+"minecraft:sculk_shrieker"
+]
+]
+},
+{
+"result": "composite_material:etherite_boots",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"composite_material:etherite_upgrade_smithing_template"
+],
+[
+"composite_material:echoium_boots"
+],
+[
+"composite_material:etherite_ingot"
+]
+]
+},
+{
+"result": "composite_material:etherite_boots",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"composite_material:etherite_upgrade_smithing_template"
+],
+[
+"composite_material:allay_steel_boots"
+],
+[
+"composite_material:etherite_ingot"
+]
+]
+},
+{
+"result": "composite_material:etherite_chestplate",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"composite_material:etherite_upgrade_smithing_template"
+],
+[
+"composite_material:echoium_chestplate"
+],
+[
+"composite_material:etherite_ingot"
+]
+]
+},
+{
+"result": "composite_material:etherite_chestplate",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"composite_material:etherite_upgrade_smithing_template"
+],
+[
+"composite_material:allay_steel_chestplate"
+],
+[
+"composite_material:etherite_ingot"
+]
+]
+},
+{
+"result": "composite_material:etherite_helmet",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"composite_material:etherite_upgrade_smithing_template"
+],
+[
+"composite_material:echoium_helmet"
+],
+[
+"composite_material:etherite_ingot"
+]
+]
+},
+{
+"result": "composite_material:etherite_helmet",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"composite_material:etherite_upgrade_smithing_template"
+],
+[
+"composite_material:allay_steel_helmet"
+],
+[
+"composite_material:etherite_ingot"
+]
+]
+},
+{
+"result": "composite_material:etherite_leggings",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"composite_material:etherite_upgrade_smithing_template"
+],
+[
+"composite_material:echoium_leggings"
+],
+[
+"composite_material:etherite_ingot"
+]
+]
+},
+{
+"result": "composite_material:etherite_leggings",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"composite_material:etherite_upgrade_smithing_template"
+],
+[
+"composite_material:allay_steel_leggings"
+],
+[
+"composite_material:etherite_ingot"
+]
+]
+},
+{
+"result": "composite_material:etherite_sword_reinforced",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"composite_material:evolutium"
+],
+[
+"composite_material:etherite_sword"
+],
+[
+"minecraft:beacon"
+]
+]
+},
+{
+"result": "composite_material:obsidian_sword_reinforced",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"composite_material:evolutium"
+],
+[
+"composite_material:obsidian_sword"
+],
+[
+"minecraft:enchanting_table"
+]
+]
+},
+{
+"result": "composite_material:primitive_axe",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"composite_material:primitive_upgrade_smithing_template"
+],
+[
+"composite_material:flint_axe"
+],
+[
+"composite_material:primitive_tenacity"
+]
+]
+},
+{
+"result": "composite_material:primitive_boots",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"composite_material:primitive_upgrade_smithing_template"
+],
+[
+"minecraft:leather_boots"
+],
+[
+"composite_material:primitive_tenacity"
+]
+]
+},
+{
+"result": "composite_material:primitive_chestplate",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"composite_material:primitive_upgrade_smithing_template"
+],
+[
+"minecraft:leather_chestplate"
+],
+[
+"composite_material:primitive_tenacity"
+]
+]
+},
+{
+"result": "composite_material:primitive_helmet",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"composite_material:primitive_upgrade_smithing_template"
+],
+[
+"minecraft:leather_helmet"
+],
+[
+"composite_material:primitive_tenacity"
+]
+]
+},
+{
+"result": "composite_material:primitive_hoe",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"composite_material:primitive_upgrade_smithing_template"
+],
+[
+"composite_material:flint_hoe"
+],
+[
+"composite_material:primitive_tenacity"
+]
+]
+},
+{
+"result": "composite_material:primitive_leggings",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"composite_material:primitive_upgrade_smithing_template"
+],
+[
+"minecraft:leather_leggings"
+],
+[
+"composite_material:primitive_tenacity"
+]
+]
+},
+{
+"result": "composite_material:primitive_pickaxe",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"composite_material:primitive_upgrade_smithing_template"
+],
+[
+"composite_material:flint_pickaxe"
+],
+[
+"composite_material:primitive_tenacity"
+]
+]
+},
+{
+"result": "composite_material:primitive_shovel",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"composite_material:primitive_upgrade_smithing_template"
+],
+[
+"composite_material:flint_shovel"
+],
+[
+"composite_material:primitive_tenacity"
+]
+]
+},
+{
+"result": "composite_material:primitive_sword",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"composite_material:primitive_upgrade_smithing_template"
+],
+[
+"composite_material:flint_sword"
+],
+[
+"composite_material:primitive_tenacity"
+]
+]
+},
+{
+"result": "composite_material:primitive_sword_reinforced",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"composite_material:evolutium"
+],
+[
+"composite_material:primitive_sword"
+],
+[
+"composite_material:abyss_fang"
+]
+]
+},
+{
+"result": "composite_material:vanitatium_axe",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"composite_material:vanitatium_upgrade_smithing_template"
+],
+[
+"composite_material:amethyst_axe"
+],
+[
+"composite_material:vanitatium_crystal"
+]
+]
+},
+{
+"result": "composite_material:vanitatium_boots",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"composite_material:vanitatium_upgrade_smithing_template"
+],
+[
+"composite_material:amethyst_boots"
+],
+[
+"composite_material:vanitatium_crystal"
+]
+]
+},
+{
+"result": "composite_material:vanitatium_chestplate",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"composite_material:vanitatium_upgrade_smithing_template"
+],
+[
+"composite_material:amethyst_chestplate"
+],
+[
+"composite_material:vanitatium_crystal"
+]
+]
+},
+{
+"result": "composite_material:vanitatium_helmet",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"composite_material:vanitatium_upgrade_smithing_template"
+],
+[
+"composite_material:amethyst_helmet"
+],
+[
+"composite_material:vanitatium_crystal"
+]
+]
+},
+{
+"result": "composite_material:vanitatium_hoe",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"composite_material:vanitatium_upgrade_smithing_template"
+],
+[
+"composite_material:amethyst_hoe"
+],
+[
+"composite_material:vanitatium_crystal"
+]
+]
+},
+{
+"result": "composite_material:vanitatium_leggings",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"composite_material:vanitatium_upgrade_smithing_template"
+],
+[
+"composite_material:amethyst_leggings"
+],
+[
+"composite_material:vanitatium_crystal"
+]
+]
+},
+{
+"result": "composite_material:vanitatium_pickaxe",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"composite_material:vanitatium_upgrade_smithing_template"
+],
+[
+"composite_material:amethyst_pickaxe"
+],
+[
+"composite_material:vanitatium_crystal"
+]
+]
+},
+{
+"result": "composite_material:vanitatium_shovel",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"composite_material:vanitatium_upgrade_smithing_template"
+],
+[
+"composite_material:amethyst_shovel"
+],
+[
+"composite_material:vanitatium_crystal"
+]
+]
+},
+{
+"result": "composite_material:vanitatium_sword",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"composite_material:vanitatium_upgrade_smithing_template"
+],
+[
+"composite_material:amethyst_sword"
+],
+[
+"composite_material:vanitatium_crystal"
+]
+]
+},
+{
+"result": "composite_material:vanitatium_sword_reinforced",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"composite_material:evolutium"
+],
+[
+"composite_material:vanitatium_sword"
+],
+[
+"composite_material:vanitatium_block"
+]
+]
+},
+{
+"result": "crockpot:portable_crock_pot",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"crockpot:pot_upgrade_smithing_template"
+],
+[
+"crockpot:crock_pot"
+]
+]
+},
+{
+"result": "farmersdelight:netherite_knife",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"minecraft:netherite_upgrade_smithing_template"
+],
+[
+"farmersdelight:diamond_knife"
+],
+[
+"minecraft:netherite_ingot"
+]
+]
+},
+{
+"result": "galosphere:saltbound_tablet",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"galosphere:preserved_template"
+],
+[
+"galosphere:preserved_flesh"
+],
+[
+"galosphere:pink_salt_shard"
+]
+]
+},
+{
+"result": "galosphere:sterling_boots",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"galosphere:silver_upgrade_smithing_template"
+],
+[
+"minecraft:leather_boots"
+],
+[
+"galosphere:silver_ingot"
+]
+]
+},
+{
+"result": "galosphere:sterling_chestplate",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"galosphere:silver_upgrade_smithing_template"
+],
+[
+"minecraft:leather_chestplate"
+],
+[
+"galosphere:silver_ingot"
+]
+]
+},
+{
+"result": "galosphere:sterling_helmet",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"galosphere:silver_upgrade_smithing_template"
+],
+[
+"minecraft:leather_helmet"
+],
+[
+"galosphere:silver_ingot"
+]
+]
+},
+{
+"result": "galosphere:sterling_horse_armor",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"galosphere:silver_upgrade_smithing_template"
+],
+[
+"minecraft:leather_horse_armor"
+],
+[
+"galosphere:silver_ingot"
+]
+]
+},
+{
+"result": "galosphere:sterling_leggings",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"galosphere:silver_upgrade_smithing_template"
+],
+[
+"minecraft:leather_leggings"
+],
+[
+"galosphere:silver_ingot"
+]
+]
+},
+{
+"result": "netherexp:pump_charge_shotgun",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"netherexp:pump_charge_upgrade_smithing_template"
+],
+[
+"netherexp:shotgun_fist"
+],
+[
+"netherexp:treacherous_flame"
+]
+]
+},
+{
+"result": "jellyfishing:golden_spatula",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"jellyfishing:grease_upgrade_template"
+],
+[
+"jellyfishing:spatula"
+],
+[
+"jellyfishing:grease_ball"
+]
+]
+},
+{
+"result": "jellyfishing:master_karate_glove",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"jellyfishing:grease_upgrade_template"
+],
+[
+"jellyfishing:karate_glove"
+],
+[
+"jellyfishing:grease_ball"
+]
+]
+},
+{
+"result": "jellyfishing:power_karate_glove",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"minecraft:netherite_upgrade_smithing_template"
+],
+[
+"jellyfishing:karate_glove"
+],
+[
+"minecraft:netherite_ingot"
+]
+]
+},
+{
+"result": "cataclysm:blessed_amethyst_crab_meat",
+"count": 1,
+"station": "cataclysm:amethyst_bless",
+"ingredients": [
+[
+"cataclysm:amethyst_crab_meat"
+]
+]
+},
+{
+"result": "cataclysm:cursium_boots",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"cataclysm:cursium_upgrade_smithing_template"
+],
+[
+"minecraft:netherite_boots"
+],
+[
+"cataclysm:cursium_ingot"
+]
+]
+},
+{
+"result": "cataclysm:cursium_chestplate",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"cataclysm:cursium_upgrade_smithing_template"
+],
+[
+"minecraft:netherite_chestplate"
+],
+[
+"cataclysm:cursium_ingot"
+]
+]
+},
+{
+"result": "cataclysm:cursium_helmet",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"cataclysm:cursium_upgrade_smithing_template"
+],
+[
+"minecraft:netherite_helmet"
+],
+[
+"cataclysm:cursium_ingot"
+]
+]
+},
+{
+"result": "cataclysm:cursium_leggings",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"cataclysm:cursium_upgrade_smithing_template"
+],
+[
+"minecraft:netherite_leggings"
+],
+[
+"cataclysm:cursium_ingot"
+]
+]
+},
+{
+"result": "cataclysm:ignitium_boots",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"cataclysm:ignitium_upgrade_smithing_template"
+],
+[
+"minecraft:netherite_boots"
+],
+[
+"cataclysm:ignitium_ingot"
+]
+]
+},
+{
+"result": "cataclysm:ignitium_chestplate",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"cataclysm:ignitium_upgrade_smithing_template"
+],
+[
+"minecraft:netherite_chestplate"
+],
+[
+"cataclysm:ignitium_ingot"
+]
+]
+},
+{
+"result": "cataclysm:ignitium_helmet",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"cataclysm:ignitium_upgrade_smithing_template"
+],
+[
+"minecraft:netherite_helmet"
+],
+[
+"cataclysm:ignitium_ingot"
+]
+]
+},
+{
+"result": "cataclysm:ignitium_leggings",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"cataclysm:ignitium_upgrade_smithing_template"
+],
+[
+"minecraft:netherite_leggings"
+],
+[
+"cataclysm:ignitium_ingot"
+]
+]
+},
+{
+"result": "cataclysm:monstrous_helm",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"minecraft:netherite_upgrade_smithing_template"
+],
+[
+"minecraft:netherite_helmet"
+],
+[
+"cataclysm:monstrous_horn"
+]
+]
+},
+{
+"result": "pasterdream:titanium_sword",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"minecraft:flint"
+],
+[
+"minecraft:diamond_sword"
+],
+[
+"pasterdream:titanium_upgrade"
+]
+]
+},
+{
+"result": "pasterdream:sculk_armor_chestplate",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"minecraft:sculk_vein"
+],
+[
+"minecraft:netherite_chestplate"
+],
+[
+"pasterdream:sculk_upgrade"
+]
+]
+},
+{
+"result": "pasterdream:sculk_armor_leggings",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"minecraft:sculk_vein"
+],
+[
+"minecraft:netherite_leggings"
+],
+[
+"pasterdream:sculk_upgrade"
+]
+]
+},
+{
+"result": "pasterdream:sculk_armor_boots",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"minecraft:sculk_vein"
+],
+[
+"minecraft:netherite_boots"
+],
+[
+"pasterdream:sculk_upgrade"
+]
+]
+},
+{
+"result": "pasterdream:dyedream_sword",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"pasterdream:dyedream_bud_nugget"
+],
+[
+"pasterdream:titanium_sword"
+],
+[
+"pasterdream:dyedream_upgrade"
+]
+]
+},
+{
+"result": "pasterdream:dyedream_pickaxe",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"pasterdream:dyedream_bud_nugget"
+],
+[
+"pasterdream:titanium_pickaxe"
+],
+[
+"pasterdream:dyedream_upgrade"
+]
+]
+},
+{
+"result": "pasterdream:dyedream_axe",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"pasterdream:dyedream_bud_nugget"
+],
+[
+"pasterdream:titanium_axe"
+],
+[
+"pasterdream:dyedream_upgrade"
+]
+]
+},
+{
+"result": "pasterdream:dyedream_shovel",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"pasterdream:dyedream_bud_nugget"
+],
+[
+"pasterdream:titanium_shovel"
+],
+[
+"pasterdream:dyedream_upgrade"
+]
+]
+},
+{
+"result": "pasterdream:dyedream_armor_helmet",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"pasterdream:protect_deck"
+],
+[
+"pasterdream:titanium_armor_helmet"
+],
+[
+"pasterdream:dyedream_upgrade"
+]
+]
+},
+{
+"result": "pasterdream:dyedream_armor_chestplate",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"pasterdream:protect_deck"
+],
+[
+"pasterdream:titanium_armor_chestplate"
+],
+[
+"pasterdream:dyedream_upgrade"
+]
+]
+},
+{
+"result": "pasterdream:dyedream_armor_leggings",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"pasterdream:protect_deck"
+],
+[
+"pasterdream:titanium_armor_leggings"
+],
+[
+"pasterdream:dyedream_upgrade"
+]
+]
+},
+{
+"result": "pasterdream:titanium_pickaxe",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"minecraft:flint"
+],
+[
+"minecraft:diamond_pickaxe"
+],
+[
+"pasterdream:titanium_upgrade"
+]
+]
+},
+{
+"result": "pasterdream:dyedream_armor_boots",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"pasterdream:protect_deck"
+],
+[
+"pasterdream:titanium_armor_boots"
+],
+[
+"pasterdream:dyedream_upgrade"
+]
+]
+},
+{
+"result": "pasterdream:dyedream_sword_0",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"pasterdream:dyedream_dust"
+],
+[
+"pasterdream:dyedream_sword"
+],
+[
+"pasterdream:meltdream_crystal_0"
+]
+]
+},
+{
+"result": "pasterdream:truest_moltengold_sword",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"minecraft:nether_brick"
+],
+[
+"pasterdream:true_moltengold_sword"
+],
+[
+"minecraft:nether_star"
+]
+]
+},
+{
+"result": "pasterdream:truest_moltengold_wand",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"minecraft:nether_brick"
+],
+[
+"pasterdream:true_moltengold_wand"
+],
+[
+"minecraft:nether_star"
+]
+]
+},
+{
+"result": "pasterdream:true_tide_sword",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"minecraft:prismarine_crystals"
+],
+[
+"pasterdream:tide_sword"
+],
+[
+"pasterdream:blue_heart_of_the_sea"
+]
+]
+},
+{
+"result": "pasterdream:dyedream_hoe",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"pasterdream:dyedream_bud_nugget"
+],
+[
+"pasterdream:titanium_hoe"
+],
+[
+"pasterdream:dyedream_upgrade"
+]
+]
+},
+{
+"result": "pasterdream:meltdream_axe",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"pasterdream:dyedream_upgrade"
+],
+[
+"pasterdream:meltdream_crystal_0"
+],
+[
+"pasterdream:dyedream_axe"
+]
+]
+},
+{
+"result": "pasterdream:meltdream_shovel",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"pasterdream:dyedream_upgrade"
+],
+[
+"pasterdream:meltdream_crystal_0"
+],
+[
+"pasterdream:dyedream_shovel"
+]
+]
+},
+{
+"result": "pasterdream:meltdream_hoe",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"pasterdream:dyedream_upgrade"
+],
+[
+"pasterdream:meltdream_crystal_0"
+],
+[
+"pasterdream:dyedream_hoe"
+]
+]
+},
+{
+"result": "pasterdream:meltdream_pickaxe",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"pasterdream:dyedream_upgrade"
+],
+[
+"pasterdream:meltdream_crystal_0"
+],
+[
+"pasterdream:dyedream_pickaxe"
+]
+]
+},
+{
+"result": "pasterdream:titanium_axe",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"minecraft:flint"
+],
+[
+"minecraft:diamond_axe"
+],
+[
+"pasterdream:titanium_upgrade"
+]
+]
+},
+{
+"result": "pasterdream:titanium_shovel",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"minecraft:flint"
+],
+[
+"minecraft:diamond_shovel"
+],
+[
+"pasterdream:titanium_upgrade"
+]
+]
+},
+{
+"result": "pasterdream:titanium_armor_helmet",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"pasterdream:protect_deck"
+],
+[
+"minecraft:diamond_helmet"
+],
+[
+"pasterdream:titanium_upgrade"
+]
+]
+},
+{
+"result": "pasterdream:titanium_armor_chestplate",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"pasterdream:protect_deck"
+],
+[
+"minecraft:diamond_chestplate"
+],
+[
+"pasterdream:titanium_upgrade"
+]
+]
+},
+{
+"result": "pasterdream:titanium_armor_leggings",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"pasterdream:protect_deck"
+],
+[
+"minecraft:diamond_leggings"
+],
+[
+"pasterdream:titanium_upgrade"
+]
+]
+},
+{
+"result": "pasterdream:titanium_armor_boots",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"pasterdream:protect_deck"
+],
+[
+"minecraft:diamond_boots"
+],
+[
+"pasterdream:titanium_upgrade"
+]
+]
+},
+{
+"result": "pasterdream:sculk_armor_helmet",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"minecraft:sculk_vein"
+],
+[
+"minecraft:netherite_helmet"
+],
+[
+"pasterdream:sculk_upgrade"
+]
+]
+},
+{
+"result": "quark:flamerang",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"minecraft:netherite_upgrade_smithing_template"
+],
+[
+"quark:pickarang"
+],
+[
+"minecraft:netherite_ingot"
+]
+]
+},
+{
+"result": "undergarden:forgotten_axe",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"undergarden:forgotten_upgrade_smithing_template"
+],
+[
+"undergarden:cloggrum_axe"
+],
+[
+"undergarden:forgotten_ingot"
+]
+]
+},
+{
+"result": "undergarden:forgotten_battleaxe",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"undergarden:forgotten_upgrade_smithing_template"
+],
+[
+"undergarden:cloggrum_battleaxe"
+],
+[
+"undergarden:forgotten_ingot"
+]
+]
+},
+{
+"result": "undergarden:forgotten_hoe",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"undergarden:forgotten_upgrade_smithing_template"
+],
+[
+"undergarden:cloggrum_hoe"
+],
+[
+"undergarden:forgotten_ingot"
+]
+]
+},
+{
+"result": "undergarden:forgotten_pickaxe",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"undergarden:forgotten_upgrade_smithing_template"
+],
+[
+"undergarden:cloggrum_pickaxe"
+],
+[
+"undergarden:forgotten_ingot"
+]
+]
+},
+{
+"result": "undergarden:forgotten_shovel",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"undergarden:forgotten_upgrade_smithing_template"
+],
+[
+"undergarden:cloggrum_shovel"
+],
+[
+"undergarden:forgotten_ingot"
+]
+]
+},
+{
+"result": "undergarden:forgotten_sword",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"undergarden:forgotten_upgrade_smithing_template"
+],
+[
+"undergarden:cloggrum_sword"
+],
+[
+"undergarden:forgotten_ingot"
+]
+]
+},
+{
+"result": "vanillacookbook:netherite_apple",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"minecraft:paper"
+],
+[
+"minecraft:golden_apple"
+],
+[
+"minecraft:netherite_ingot"
+]
+]
+},
+{
+"result": "butchercraft:cubed_beef",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"minecraft:beef"
+]
+]
+},
+{
+"result": "minecraft:beef",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:beef_roast"
+]
+]
+},
+{
+"result": "butchercraft:ground_beef",
+"count": 2,
+"station": "butchercraft:grinder",
+"ingredients": [
+[
+"butchercraft:beef_scraps"
+]
+]
+},
+{
+"result": "butchercraft:beef_stewmeat",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:cubed_beef"
+]
+]
+},
+{
+"result": "butchercraft:black_bunny_ears",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:rabbit_black_head_item"
+]
+]
+},
+{
+"result": "butchercraft:black_bunny_tail",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:rabbit_black_head_item"
+]
+]
+},
+{
+"result": "butchercraft:eyeball",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:rabbit_black_head_item"
+]
+]
+},
+{
+"result": "butchercraft:brain",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:rabbit_black_head_item"
+]
+]
+},
+{
+"result": "butchercraft:rabbit_skull_head_item",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:rabbit_black_head_item"
+]
+]
+},
+{
+"result": "butchercraft:rabbit_scraps",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:rabbit_black_head_item"
+]
+]
+},
+{
+"result": "butchercraft:leather_scrap",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:rabbit_black_head_item"
+]
+]
+},
+{
+"result": "butchercraft:blood_sausage",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:blood_sausage_linked"
+]
+]
+},
+{
+"result": "butchercraft:blood_sausage_linked",
+"count": 1,
+"station": "butchercraft:grinder",
+"ingredients": [
+[
+"butchercraft:blood_sausage_mix"
+],
+[
+"butchercraft:blood_sausage_mix"
+],
+[
+"butchercraft:blood_sausage_mix"
+],
+[
+"butchercraft:blood_sausage_mix"
+],
+[
+"butchercraft:blood_sausage_mix"
+],
+[
+"butchercraft:blood_sausage_mix"
+],
+[
+"butchercraft:blood_sausage_mix"
+],
+[
+"butchercraft:blood_sausage_mix"
+]
+]
+},
+{
+"result": "butchercraft:brown_bunny_ears",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:rabbit_brown_head_item"
+]
+]
+},
+{
+"result": "butchercraft:brown_bunny_tail",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:rabbit_brown_head_item"
+]
+]
+},
+{
+"result": "butchercraft:eyeball",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:rabbit_brown_head_item"
+]
+]
+},
+{
+"result": "butchercraft:brain",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:rabbit_brown_head_item"
+]
+]
+},
+{
+"result": "butchercraft:rabbit_skull_head_item",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:rabbit_brown_head_item"
+]
+]
+},
+{
+"result": "butchercraft:rabbit_scraps",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:rabbit_brown_head_item"
+]
+]
+},
+{
+"result": "butchercraft:leather_scrap",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:rabbit_brown_head_item"
+]
+]
+},
+{
+"result": "butchercraft:blood_fluid_bottle",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:black_rabbit_carcass"
+]
+]
+},
+{
+"result": "minecraft:rabbit_hide",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:black_rabbit_carcass"
+]
+]
+},
+{
+"result": "minecraft:rabbit_foot",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:black_rabbit_carcass"
+]
+]
+},
+{
+"result": "butchercraft:kidney",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:black_rabbit_carcass"
+]
+]
+},
+{
+"result": "butchercraft:liver",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:black_rabbit_carcass"
+]
+]
+},
+{
+"result": "butchercraft:stomach",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:black_rabbit_carcass"
+]
+]
+},
+{
+"result": "butchercraft:lung",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:black_rabbit_carcass"
+]
+]
+},
+{
+"result": "butchercraft:tripe",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:black_rabbit_carcass"
+]
+]
+},
+{
+"result": "butchercraft:sinew",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:black_rabbit_carcass"
+]
+]
+},
+{
+"result": "butchercraft:fat",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:black_rabbit_carcass"
+]
+]
+},
+{
+"result": "butchercraft:rabbit_black_head_item",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:black_rabbit_carcass"
+]
+]
+},
+{
+"result": "minecraft:rabbit",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:black_rabbit_carcass"
+]
+]
+},
+{
+"result": "butchercraft:blood_fluid_bottle",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:brown_rabbit_carcass"
+]
+]
+},
+{
+"result": "minecraft:rabbit_hide",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:brown_rabbit_carcass"
+]
+]
+},
+{
+"result": "minecraft:rabbit_foot",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:brown_rabbit_carcass"
+]
+]
+},
+{
+"result": "butchercraft:kidney",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:brown_rabbit_carcass"
+]
+]
+},
+{
+"result": "butchercraft:liver",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:brown_rabbit_carcass"
+]
+]
+},
+{
+"result": "butchercraft:stomach",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:brown_rabbit_carcass"
+]
+]
+},
+{
+"result": "butchercraft:lung",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:brown_rabbit_carcass"
+]
+]
+},
+{
+"result": "butchercraft:tripe",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:brown_rabbit_carcass"
+]
+]
+},
+{
+"result": "butchercraft:sinew",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:brown_rabbit_carcass"
+]
+]
+},
+{
+"result": "butchercraft:fat",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:brown_rabbit_carcass"
+]
+]
+},
+{
+"result": "butchercraft:rabbit_brown_head_item",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:brown_rabbit_carcass"
+]
+]
+},
+{
+"result": "minecraft:rabbit",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:brown_rabbit_carcass"
+]
+]
+},
+{
+"result": "butchercraft:blood_fluid_bottle",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:chicken_carcass"
+]
+]
+},
+{
+"result": "butchercraft:heart",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:chicken_carcass"
+]
+]
+},
+{
+"result": "butchercraft:kidney",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:chicken_carcass"
+]
+]
+},
+{
+"result": "butchercraft:liver",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:chicken_carcass"
+]
+]
+},
+{
+"result": "butchercraft:stomach",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:chicken_carcass"
+]
+]
+},
+{
+"result": "butchercraft:lung",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:chicken_carcass"
+]
+]
+},
+{
+"result": "butchercraft:tripe",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:chicken_carcass"
+]
+]
+},
+{
+"result": "butchercraft:sinew",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:chicken_carcass"
+]
+]
+},
+{
+"result": "butchercraft:fat",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:chicken_carcass"
+]
+]
+},
+{
+"result": "minecraft:chicken",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:chicken_carcass"
+]
+]
+},
+{
+"result": "minecraft:feather",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:chicken_carcass"
+]
+]
+},
+{
+"result": "butchercraft:chicken_head_item",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:chicken_carcass"
+]
+]
+},
+{
+"result": "butchercraft:blood_fluid_bottle",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:gold_rabbit_carcass"
+]
+]
+},
+{
+"result": "minecraft:rabbit_hide",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:gold_rabbit_carcass"
+]
+]
+},
+{
+"result": "minecraft:rabbit_foot",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:gold_rabbit_carcass"
+]
+]
+},
+{
+"result": "butchercraft:kidney",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:gold_rabbit_carcass"
+]
+]
+},
+{
+"result": "butchercraft:liver",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:gold_rabbit_carcass"
+]
+]
+},
+{
+"result": "butchercraft:stomach",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:gold_rabbit_carcass"
+]
+]
+},
+{
+"result": "butchercraft:lung",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:gold_rabbit_carcass"
+]
+]
+},
+{
+"result": "butchercraft:tripe",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:gold_rabbit_carcass"
+]
+]
+},
+{
+"result": "butchercraft:sinew",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:gold_rabbit_carcass"
+]
+]
+},
+{
+"result": "butchercraft:fat",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:gold_rabbit_carcass"
+]
+]
+},
+{
+"result": "butchercraft:rabbit_gold_head_item",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:gold_rabbit_carcass"
+]
+]
+},
+{
+"result": "minecraft:rabbit",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:gold_rabbit_carcass"
+]
+]
+},
+{
+"result": "butchercraft:blood_fluid_bottle",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:salt_rabbit_carcass"
+]
+]
+},
+{
+"result": "minecraft:rabbit_hide",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:salt_rabbit_carcass"
+]
+]
+},
+{
+"result": "minecraft:rabbit_foot",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:salt_rabbit_carcass"
+]
+]
+},
+{
+"result": "butchercraft:kidney",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:salt_rabbit_carcass"
+]
+]
+},
+{
+"result": "butchercraft:liver",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:salt_rabbit_carcass"
+]
+]
+},
+{
+"result": "butchercraft:stomach",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:salt_rabbit_carcass"
+]
+]
+},
+{
+"result": "butchercraft:lung",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:salt_rabbit_carcass"
+]
+]
+},
+{
+"result": "butchercraft:tripe",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:salt_rabbit_carcass"
+]
+]
+},
+{
+"result": "butchercraft:sinew",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:salt_rabbit_carcass"
+]
+]
+},
+{
+"result": "butchercraft:fat",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:salt_rabbit_carcass"
+]
+]
+},
+{
+"result": "butchercraft:rabbit_salt_head_item",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:salt_rabbit_carcass"
+]
+]
+},
+{
+"result": "minecraft:rabbit",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:salt_rabbit_carcass"
+]
+]
+},
+{
+"result": "butchercraft:blood_fluid_bottle",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:splotched_rabbit_carcass"
+]
+]
+},
+{
+"result": "minecraft:rabbit_hide",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:splotched_rabbit_carcass"
+]
+]
+},
+{
+"result": "minecraft:rabbit_foot",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:splotched_rabbit_carcass"
+]
+]
+},
+{
+"result": "butchercraft:kidney",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:splotched_rabbit_carcass"
+]
+]
+},
+{
+"result": "butchercraft:liver",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:splotched_rabbit_carcass"
+]
+]
+},
+{
+"result": "butchercraft:stomach",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:splotched_rabbit_carcass"
+]
+]
+},
+{
+"result": "butchercraft:lung",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:splotched_rabbit_carcass"
+]
+]
+},
+{
+"result": "butchercraft:tripe",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:splotched_rabbit_carcass"
+]
+]
+},
+{
+"result": "butchercraft:sinew",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:splotched_rabbit_carcass"
+]
+]
+},
+{
+"result": "butchercraft:fat",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:splotched_rabbit_carcass"
+]
+]
+},
+{
+"result": "butchercraft:rabbit_splotched_head_item",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:splotched_rabbit_carcass"
+]
+]
+},
+{
+"result": "minecraft:rabbit",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:splotched_rabbit_carcass"
+]
+]
+},
+{
+"result": "butchercraft:blood_fluid_bottle",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:white_rabbit_carcass"
+]
+]
+},
+{
+"result": "minecraft:rabbit_hide",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:white_rabbit_carcass"
+]
+]
+},
+{
+"result": "minecraft:rabbit_foot",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:white_rabbit_carcass"
+]
+]
+},
+{
+"result": "butchercraft:kidney",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:white_rabbit_carcass"
+]
+]
+},
+{
+"result": "butchercraft:liver",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:white_rabbit_carcass"
+]
+]
+},
+{
+"result": "butchercraft:stomach",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:white_rabbit_carcass"
+]
+]
+},
+{
+"result": "butchercraft:lung",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:white_rabbit_carcass"
+]
+]
+},
+{
+"result": "butchercraft:tripe",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:white_rabbit_carcass"
+]
+]
+},
+{
+"result": "butchercraft:sinew",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:white_rabbit_carcass"
+]
+]
+},
+{
+"result": "butchercraft:fat",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:white_rabbit_carcass"
+]
+]
+},
+{
+"result": "butchercraft:rabbit_white_head_item",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:white_rabbit_carcass"
+]
+]
+},
+{
+"result": "minecraft:rabbit",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:white_rabbit_carcass"
+]
+]
+},
+{
+"result": "butchercraft:chicken_breast",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"minecraft:chicken"
+]
+]
+},
+{
+"result": "butchercraft:chicken_leg",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"minecraft:chicken"
+]
+]
+},
+{
+"result": "butchercraft:chicken_thigh",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"minecraft:chicken"
+]
+]
+},
+{
+"result": "butchercraft:chicken_wing",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"minecraft:chicken"
+]
+]
+},
+{
+"result": "butchercraft:chicken_scraps",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"minecraft:chicken"
+]
+]
+},
+{
+"result": "minecraft:bone_meal",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"minecraft:chicken"
+]
+]
+},
+{
+"result": "butchercraft:rabbit_leg",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"minecraft:rabbit"
+]
+]
+},
+{
+"result": "butchercraft:rabbit_saddle",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"minecraft:rabbit"
+]
+]
+},
+{
+"result": "butchercraft:rabbit_thigh",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"minecraft:rabbit"
+]
+]
+},
+{
+"result": "butchercraft:rabbit_scraps",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"minecraft:rabbit"
+]
+]
+},
+{
+"result": "minecraft:bone_meal",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"minecraft:rabbit"
+]
+]
+},
+{
+"result": "butchercraft:casing",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:tripe"
+]
+]
+},
+{
+"result": "butchercraft:cubed_chicken",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:chicken_breast"
+]
+]
+},
+{
+"result": "butchercraft:eyeball",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:chicken_head_item"
+]
+]
+},
+{
+"result": "butchercraft:brain",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:chicken_head_item"
+]
+]
+},
+{
+"result": "butchercraft:chicken_scraps",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:chicken_head_item"
+]
+]
+},
+{
+"result": "butchercraft:leather_scrap",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:chicken_head_item"
+]
+]
+},
+{
+"result": "butchercraft:chicken_skull_head_item",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:chicken_head_item"
+]
+]
+},
+{
+"result": "butchercraft:beak",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:chicken_head_item"
+]
+]
+},
+{
+"result": "butchercraft:wattle",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:chicken_head_item"
+]
+]
+},
+{
+"result": "minecraft:feather",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:chicken_head_item"
+]
+]
+},
+{
+"result": "butchercraft:ground_chicken",
+"count": 2,
+"station": "butchercraft:grinder",
+"ingredients": [
+[
+"butchercraft:chicken_scraps"
+]
+]
+},
+{
+"result": "butchercraft:chicken_stewmeat",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:cubed_chicken"
+]
+]
+},
+{
+"result": "butchercraft:cooked_cubed_beef",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"minecraft:cooked_beef"
+]
+]
+},
+{
+"result": "minecraft:cooked_beef",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:cooked_beef_roast"
+]
+]
+},
+{
+"result": "butchercraft:cooked_beef_stewmeat",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:cooked_cubed_beef"
+]
+]
+},
+{
+"result": "butchercraft:cooked_cubed_chicken",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:cooked_chicken_breast"
+]
+]
+},
+{
+"result": "butchercraft:cooked_chicken_stewmeat",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:cooked_cubed_chicken"
+]
+]
+},
+{
+"result": "butchercraft:cooked_cubed_goat",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:cooked_goat_chop"
+]
+]
+},
+{
+"result": "butchercraft:cooked_goat_chop",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:cooked_goat_roast"
+]
+]
+},
+{
+"result": "butchercraft:cooked_goat_stewmeat",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:cooked_cubed_goat"
+]
+]
+},
+{
+"result": "butchercraft:cooked_cubed_lamb",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"minecraft:cooked_mutton"
+]
+]
+},
+{
+"result": "minecraft:cooked_mutton",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:cooked_lamb_roast"
+]
+]
+},
+{
+"result": "butchercraft:cooked_lamb_stewmeat",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:cooked_cubed_lamb"
+]
+]
+},
+{
+"result": "butchercraft:cooked_cubed_pork",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"minecraft:cooked_porkchop"
+]
+]
+},
+{
+"result": "minecraft:cooked_porkchop",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:cooked_pork_roast"
+]
+]
+},
+{
+"result": "butchercraft:cooked_pork_stewmeat",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:cooked_cubed_pork"
+]
+]
+},
+{
+"result": "butchercraft:cooked_cubed_rabbit",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:cooked_rabbit_saddle"
+]
+]
+},
+{
+"result": "butchercraft:cooked_rabbit_stewmeat",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:cooked_cubed_rabbit"
+]
+]
+},
+{
+"result": "butchercraft:eyeball",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:cow_head_item"
+]
+]
+},
+{
+"result": "butchercraft:brain",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:cow_head_item"
+]
+]
+},
+{
+"result": "butchercraft:tongue",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:cow_head_item"
+]
+]
+},
+{
+"result": "butchercraft:horn",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:cow_head_item"
+]
+]
+},
+{
+"result": "butchercraft:cow_skull_head_item",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:cow_head_item"
+]
+]
+},
+{
+"result": "butchercraft:beef_scraps",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:cow_head_item"
+]
+]
+},
+{
+"result": "butchercraft:leather_scrap",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:cow_head_item"
+]
+]
+},
+{
+"result": "butchercraft:cubed_goat",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:goat_chop"
+]
+]
+},
+{
+"result": "butchercraft:eyeball",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:goat_head_item"
+]
+]
+},
+{
+"result": "butchercraft:brain",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:goat_head_item"
+]
+]
+},
+{
+"result": "butchercraft:tongue",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:goat_head_item"
+]
+]
+},
+{
+"result": "butchercraft:goat_skull_head_item",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:goat_head_item"
+]
+]
+},
+{
+"result": "butchercraft:goat_scraps",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:goat_head_item"
+]
+]
+},
+{
+"result": "butchercraft:leather_scrap",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:goat_head_item"
+]
+]
+},
+{
+"result": "butchercraft:goat_chop",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:goat_roast"
+]
+]
+},
+{
+"result": "butchercraft:ground_goat",
+"count": 2,
+"station": "butchercraft:grinder",
+"ingredients": [
+[
+"butchercraft:goat_scraps"
+]
+]
+},
+{
+"result": "butchercraft:goat_stewmeat",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:cubed_goat"
+]
+]
+},
+{
+"result": "butchercraft:gold_bunny_ears",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:rabbit_gold_head_item"
+]
+]
+},
+{
+"result": "butchercraft:gold_bunny_tail",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:rabbit_gold_head_item"
+]
+]
+},
+{
+"result": "butchercraft:eyeball",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:rabbit_gold_head_item"
+]
+]
+},
+{
+"result": "butchercraft:brain",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:rabbit_gold_head_item"
+]
+]
+},
+{
+"result": "butchercraft:rabbit_skull_head_item",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:rabbit_gold_head_item"
+]
+]
+},
+{
+"result": "butchercraft:rabbit_scraps",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:rabbit_gold_head_item"
+]
+]
+},
+{
+"result": "butchercraft:leather_scrap",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:rabbit_gold_head_item"
+]
+]
+},
+{
+"result": "butchercraft:sausage_linked",
+"count": 1,
+"station": "butchercraft:grinder",
+"ingredients": [
+[
+"butchercraft:ground_beef",
+"butchercraft:ground_lamb",
+"butchercraft:ground_pork",
+"butchercraft:ground_chicken",
+"butchercraft:ground_rabbit",
+"butchercraft:ground_goat"
+],
+[
+"butchercraft:ground_beef",
+"butchercraft:ground_lamb",
+"butchercraft:ground_pork",
+"butchercraft:ground_chicken",
+"butchercraft:ground_rabbit",
+"butchercraft:ground_goat"
+],
+[
+"butchercraft:ground_beef",
+"butchercraft:ground_lamb",
+"butchercraft:ground_pork",
+"butchercraft:ground_chicken",
+"butchercraft:ground_rabbit",
+"butchercraft:ground_goat"
+],
+[
+"butchercraft:ground_beef",
+"butchercraft:ground_lamb",
+"butchercraft:ground_pork",
+"butchercraft:ground_chicken",
+"butchercraft:ground_rabbit",
+"butchercraft:ground_goat"
+],
+[
+"butchercraft:ground_beef",
+"butchercraft:ground_lamb",
+"butchercraft:ground_pork",
+"butchercraft:ground_chicken",
+"butchercraft:ground_rabbit",
+"butchercraft:ground_goat"
+],
+[
+"butchercraft:ground_beef",
+"butchercraft:ground_lamb",
+"butchercraft:ground_pork",
+"butchercraft:ground_chicken",
+"butchercraft:ground_rabbit",
+"butchercraft:ground_goat"
+],
+[
+"butchercraft:ground_beef",
+"butchercraft:ground_lamb",
+"butchercraft:ground_pork",
+"butchercraft:ground_chicken",
+"butchercraft:ground_rabbit",
+"butchercraft:ground_goat"
+],
+[
+"butchercraft:ground_beef",
+"butchercraft:ground_lamb",
+"butchercraft:ground_pork",
+"butchercraft:ground_chicken",
+"butchercraft:ground_rabbit",
+"butchercraft:ground_goat"
+]
+]
+},
+{
+"result": "butchercraft:cubed_lamb",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"minecraft:mutton"
+]
+]
+},
+{
+"result": "minecraft:mutton",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:lamb_roast"
+]
+]
+},
+{
+"result": "butchercraft:ground_lamb",
+"count": 2,
+"station": "butchercraft:grinder",
+"ingredients": [
+[
+"butchercraft:lamb_scraps"
+]
+]
+},
+{
+"result": "butchercraft:lamb_stewmeat",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:cubed_lamb"
+]
+]
+},
+{
+"result": "butchercraft:eyeball",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:pig_head_item"
+]
+]
+},
+{
+"result": "butchercraft:brain",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:pig_head_item"
+]
+]
+},
+{
+"result": "butchercraft:tongue",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:pig_head_item"
+]
+]
+},
+{
+"result": "butchercraft:pig_skull_head_item",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:pig_head_item"
+]
+]
+},
+{
+"result": "butchercraft:pork_scraps",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:pig_head_item"
+]
+]
+},
+{
+"result": "butchercraft:leather_scrap",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:pig_head_item"
+]
+]
+},
+{
+"result": "butchercraft:cubed_pork",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"minecraft:porkchop"
+]
+]
+},
+{
+"result": "minecraft:porkchop",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:pork_roast"
+]
+]
+},
+{
+"result": "butchercraft:ground_pork",
+"count": 2,
+"station": "butchercraft:grinder",
+"ingredients": [
+[
+"butchercraft:pork_scraps"
+]
+]
+},
+{
+"result": "butchercraft:pork_stewmeat",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:cubed_pork"
+]
+]
+},
+{
+"result": "butchercraft:cubed_rabbit",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:rabbit_saddle"
+]
+]
+},
+{
+"result": "butchercraft:ground_rabbit",
+"count": 2,
+"station": "butchercraft:grinder",
+"ingredients": [
+[
+"butchercraft:rabbit_scraps"
+]
+]
+},
+{
+"result": "butchercraft:rabbit_stewmeat",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:cubed_rabbit"
+]
+]
+},
+{
+"result": "butchercraft:salt_bunny_ears",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:rabbit_salt_head_item"
+]
+]
+},
+{
+"result": "butchercraft:salt_bunny_tail",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:rabbit_salt_head_item"
+]
+]
+},
+{
+"result": "butchercraft:eyeball",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:rabbit_salt_head_item"
+]
+]
+},
+{
+"result": "butchercraft:brain",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:rabbit_salt_head_item"
+]
+]
+},
+{
+"result": "butchercraft:rabbit_skull_head_item",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:rabbit_salt_head_item"
+]
+]
+},
+{
+"result": "butchercraft:rabbit_scraps",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:rabbit_salt_head_item"
+]
+]
+},
+{
+"result": "butchercraft:leather_scrap",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:rabbit_salt_head_item"
+]
+]
+},
+{
+"result": "butchercraft:sausage",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:sausage_linked"
+]
+]
+},
+{
+"result": "butchercraft:eyeball",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:sheep_head_item"
+]
+]
+},
+{
+"result": "butchercraft:brain",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:sheep_head_item"
+]
+]
+},
+{
+"result": "butchercraft:tongue",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:sheep_head_item"
+]
+]
+},
+{
+"result": "butchercraft:sheep_skull_head_item",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:sheep_head_item"
+]
+]
+},
+{
+"result": "butchercraft:lamb_scraps",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:sheep_head_item"
+]
+]
+},
+{
+"result": "butchercraft:leather_scrap",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:sheep_head_item"
+]
+]
+},
+{
+"result": "minecraft:string",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:sheep_head_item"
+]
+]
+},
+{
+"result": "butchercraft:splotched_bunny_ears",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:rabbit_splotched_head_item"
+]
+]
+},
+{
+"result": "butchercraft:splotched_bunny_tail",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:rabbit_splotched_head_item"
+]
+]
+},
+{
+"result": "butchercraft:eyeball",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:rabbit_splotched_head_item"
+]
+]
+},
+{
+"result": "butchercraft:brain",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:rabbit_splotched_head_item"
+]
+]
+},
+{
+"result": "butchercraft:rabbit_skull_head_item",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:rabbit_splotched_head_item"
+]
+]
+},
+{
+"result": "butchercraft:rabbit_scraps",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:rabbit_splotched_head_item"
+]
+]
+},
+{
+"result": "butchercraft:leather_scrap",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:rabbit_splotched_head_item"
+]
+]
+},
+{
+"result": "butchercraft:white_bunny_ears",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:rabbit_white_head_item"
+]
+]
+},
+{
+"result": "butchercraft:white_bunny_tail",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:rabbit_white_head_item"
+]
+]
+},
+{
+"result": "butchercraft:eyeball",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:rabbit_white_head_item"
+]
+]
+},
+{
+"result": "butchercraft:brain",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:rabbit_white_head_item"
+]
+]
+},
+{
+"result": "butchercraft:rabbit_skull_head_item",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:rabbit_white_head_item"
+]
+]
+},
+{
+"result": "butchercraft:rabbit_scraps",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:rabbit_white_head_item"
+]
+]
+},
+{
+"result": "butchercraft:leather_scrap",
+"count": 1,
+"station": "butchercraft:butcher_block",
+"ingredients": [
+[
+"butchercraft:rabbit_white_head_item"
+]
+]
+},
+{
+"result": "abnormals_delight:necromium_knife",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"minecraft:netherite_upgrade_smithing_template"
+],
+[
+"farmersdelight:diamond_knife"
+]
+]
+},
+{
+"result": "additionaladditions:gilded_netherite_axe",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"additionaladditions:gilded_netherite_upgrade"
+],
+[
+"minecraft:netherite_axe"
+],
+[
+"additionaladditions:gold_ring"
+]
+]
+},
+{
+"result": "additionaladditions:gilded_netherite_sword",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"additionaladditions:gilded_netherite_upgrade"
+],
+[
+"minecraft:netherite_sword"
+],
+[
+"additionaladditions:gold_ring"
+]
+]
+},
+{
+"result": "additionaladditions:rose_gold_leggings",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"additionaladditions:rose_gold_upgrade"
+],
+[
+"minecraft:iron_leggings"
+],
+[
+"additionaladditions:rose_gold_alloy"
+]
+]
+},
+{
+"result": "additionaladditions:gilded_netherite_hoe",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"additionaladditions:gilded_netherite_upgrade"
+],
+[
+"minecraft:netherite_hoe"
+],
+[
+"additionaladditions:gold_ring"
+]
+]
+},
+{
+"result": "additionaladditions:rose_gold_axe",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"additionaladditions:rose_gold_upgrade"
+],
+[
+"minecraft:iron_axe"
+],
+[
+"additionaladditions:rose_gold_alloy"
+]
+]
+},
+{
+"result": "additionaladditions:rose_gold_helmet",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"additionaladditions:rose_gold_upgrade"
+],
+[
+"minecraft:iron_helmet"
+],
+[
+"additionaladditions:rose_gold_alloy"
+]
+]
+},
+{
+"result": "additionaladditions:gilded_netherite_boots",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"additionaladditions:gilded_netherite_upgrade"
+],
+[
+"minecraft:netherite_boots"
+],
+[
+"additionaladditions:gold_ring"
+]
+]
+},
+{
+"result": "additionaladditions:rose_gold_chestplate",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"additionaladditions:rose_gold_upgrade"
+],
+[
+"minecraft:iron_chestplate"
+],
+[
+"additionaladditions:rose_gold_alloy"
+]
+]
+},
+{
+"result": "additionaladditions:rose_gold_shovel",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"additionaladditions:rose_gold_upgrade"
+],
+[
+"minecraft:iron_shovel"
+],
+[
+"additionaladditions:rose_gold_alloy"
+]
+]
+},
+{
+"result": "additionaladditions:gilded_netherite_pickaxe",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"additionaladditions:gilded_netherite_upgrade"
+],
+[
+"minecraft:netherite_pickaxe"
+],
+[
+"additionaladditions:gold_ring"
+]
+]
+},
+{
+"result": "additionaladditions:rose_gold_sword",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"additionaladditions:rose_gold_upgrade"
+],
+[
+"minecraft:iron_sword"
+],
+[
+"additionaladditions:rose_gold_alloy"
+]
+]
+},
+{
+"result": "additionaladditions:gilded_netherite_shovel",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"additionaladditions:gilded_netherite_upgrade"
+],
+[
+"minecraft:netherite_shovel"
+],
+[
+"additionaladditions:gold_ring"
+]
+]
+},
+{
+"result": "additionaladditions:gilded_netherite_leggings",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"additionaladditions:gilded_netherite_upgrade"
+],
+[
+"minecraft:netherite_leggings"
+],
+[
+"additionaladditions:gold_ring"
+]
+]
+},
+{
+"result": "additionaladditions:rose_gold_hoe",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"additionaladditions:rose_gold_upgrade"
+],
+[
+"minecraft:iron_hoe"
+],
+[
+"additionaladditions:rose_gold_alloy"
+]
+]
+},
+{
+"result": "additionaladditions:rose_gold_pickaxe",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"additionaladditions:rose_gold_upgrade"
+],
+[
+"minecraft:iron_pickaxe"
+],
+[
+"additionaladditions:rose_gold_alloy"
+]
+]
+},
+{
+"result": "additionaladditions:rose_gold_boots",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"additionaladditions:rose_gold_upgrade"
+],
+[
+"minecraft:iron_boots"
+],
+[
+"additionaladditions:rose_gold_alloy"
+]
+]
+},
+{
+"result": "additionaladditions:gilded_netherite_chestplate",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"additionaladditions:gilded_netherite_upgrade"
+],
+[
+"minecraft:netherite_chestplate"
+],
+[
+"additionaladditions:gold_ring"
+]
+]
+},
+{
+"result": "additionaladditions:gilded_netherite_helmet",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"additionaladditions:gilded_netherite_upgrade"
+],
+[
+"minecraft:netherite_helmet"
+],
+[
+"additionaladditions:gold_ring"
+]
+]
+},
+{
+"result": "armamentarium:adamantine_boots",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"armamentarium:adam_template"
+],
+[
+"minecraft:netherite_boots"
+],
+[
+"armamentarium:raw_adamantium"
+]
+]
+},
+{
+"result": "armamentarium:adamantine_chestplate",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"armamentarium:adam_template"
+],
+[
+"minecraft:netherite_chestplate"
+],
+[
+"armamentarium:raw_adamantium"
+]
+]
+},
+{
+"result": "armamentarium:adamantine_helmet",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"armamentarium:adam_template"
+],
+[
+"minecraft:netherite_helmet"
+],
+[
+"armamentarium:raw_adamantium"
+]
+]
+},
+{
+"result": "armamentarium:adamantine_leggings",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"armamentarium:adam_template"
+],
+[
+"minecraft:netherite_leggings"
+],
+[
+"armamentarium:raw_adamantium"
+]
+]
+},
+{
+"result": "armamentarium:death_prince_boots",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"armamentarium:damon_template"
+],
+[
+"minecraft:netherite_boots"
+],
+[
+"armamentarium:desecrated_stonecrown"
+]
+]
+},
+{
+"result": "armamentarium:death_prince_chestplate",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"armamentarium:damon_template"
+],
+[
+"minecraft:netherite_chestplate"
+],
+[
+"armamentarium:desecrated_stonecrown"
+]
+]
+},
+{
+"result": "armamentarium:death_prince_helmet",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"armamentarium:damon_template"
+],
+[
+"minecraft:netherite_helmet"
+],
+[
+"armamentarium:desecrated_stonecrown"
+]
+]
+},
+{
+"result": "armamentarium:death_prince_leggings",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"armamentarium:damon_template"
+],
+[
+"minecraft:netherite_leggings"
+],
+[
+"armamentarium:desecrated_stonecrown"
+]
+]
+},
+{
+"result": "armamentarium:lone_graveseeker_boots",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"armamentarium:theron_template"
+],
+[
+"minecraft:netherite_boots"
+],
+[
+"armamentarium:mandible_of_a_misbegotten"
+]
+]
+},
+{
+"result": "armamentarium:lone_graveseeker_chestplate",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"armamentarium:theron_template"
+],
+[
+"minecraft:netherite_chestplate"
+],
+[
+"armamentarium:mandible_of_a_misbegotten"
+]
+]
+},
+{
+"result": "armamentarium:lone_graveseeker_helmet",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"armamentarium:theron_template"
+],
+[
+"minecraft:netherite_helmet"
+],
+[
+"armamentarium:mandible_of_a_misbegotten"
+]
+]
+},
+{
+"result": "armamentarium:lone_graveseeker_leggings",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"armamentarium:theron_template"
+],
+[
+"minecraft:netherite_leggings"
+],
+[
+"armamentarium:mandible_of_a_misbegotten"
+]
+]
+},
+{
+"result": "barbequesdelight:grilled_beef_skewer",
+"count": 1,
+"station": "barbequesdelight:grilling",
+"ingredients": [
+[
+"barbequesdelight:raw_beef_skewer"
+]
+]
+},
+{
+"result": "barbequesdelight:grilled_chicken_skewer",
+"count": 1,
+"station": "barbequesdelight:grilling",
+"ingredients": [
+[
+"barbequesdelight:raw_chicken_skewer"
+]
+]
+},
+{
+"result": "barbequesdelight:grilled_cod_skewer",
+"count": 1,
+"station": "barbequesdelight:grilling",
+"ingredients": [
+[
+"barbequesdelight:raw_cod_skewer"
+]
+]
+},
+{
+"result": "barbequesdelight:grilled_lamb_skewer",
+"count": 1,
+"station": "barbequesdelight:grilling",
+"ingredients": [
+[
+"barbequesdelight:raw_lamb_skewer"
+]
+]
+},
+{
+"result": "barbequesdelight:grilled_mushroom_skewer",
+"count": 1,
+"station": "barbequesdelight:grilling",
+"ingredients": [
+[
+"barbequesdelight:raw_mushroom_skewer"
+]
+]
+},
+{
+"result": "barbequesdelight:grilled_pork_sausage_skewer",
+"count": 1,
+"station": "barbequesdelight:grilling",
+"ingredients": [
+[
+"barbequesdelight:raw_pork_sausage_skewer"
+]
+]
+},
+{
+"result": "barbequesdelight:grilled_potato_skewer",
+"count": 1,
+"station": "barbequesdelight:grilling",
+"ingredients": [
+[
+"barbequesdelight:raw_potato_skewer"
+]
+]
+},
+{
+"result": "barbequesdelight:grilled_rabbit_skewer",
+"count": 1,
+"station": "barbequesdelight:grilling",
+"ingredients": [
+[
+"barbequesdelight:raw_rabbit_skewer"
+]
+]
+},
+{
+"result": "barbequesdelight:grilled_salmon_skewer",
+"count": 1,
+"station": "barbequesdelight:grilling",
+"ingredients": [
+[
+"barbequesdelight:raw_salmon_skewer"
+]
+]
+},
+{
+"result": "barbequesdelight:grilled_vegetable_skewer",
+"count": 1,
+"station": "barbequesdelight:grilling",
+"ingredients": [
+[
+"barbequesdelight:raw_vegetable_skewer"
+]
+]
+},
+{
+"result": "xiangcaomengjia:netherite_selling_bin",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"minecraft:netherite_upgrade_smithing_template"
+],
+[
+"xiangcaomengjia:diamond_selling_bin"
+],
+[
+"minecraft:netherite_ingot"
+]
+]
+},
+{
+"result": "cosmopolitan:netherite_frozen_dessert_tub",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"minecraft:gold_nugget"
+],
+[
+"cosmopolitan:copper_frozen_dessert_tub"
+],
+[
+"minecraft:netherite_ingot"
+]
+]
+},
+{
+"result": "cosmopolitan:netherite_frozen_dessert_tub",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"minecraft:gold_nugget"
+],
+[
+"cosmopolitan:frozen_dessert_tub"
+],
+[
+"minecraft:netherite_ingot"
+]
+]
+},
+{
+"result": "deeperdarker:resonarium_axe",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"minecraft:iron_axe"
+],
+[
+"deeperdarker:resonarium_plate"
+]
+]
+},
+{
+"result": "deeperdarker:resonarium_boots",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"minecraft:iron_boots"
+],
+[
+"deeperdarker:resonarium_plate"
+]
+]
+},
+{
+"result": "deeperdarker:resonarium_chestplate",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"minecraft:iron_chestplate"
+],
+[
+"deeperdarker:resonarium_plate"
+]
+]
+},
+{
+"result": "deeperdarker:resonarium_helmet",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"minecraft:iron_helmet"
+],
+[
+"deeperdarker:resonarium_plate"
+]
+]
+},
+{
+"result": "deeperdarker:resonarium_hoe",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"minecraft:iron_hoe"
+],
+[
+"deeperdarker:resonarium_plate"
+]
+]
+},
+{
+"result": "deeperdarker:resonarium_leggings",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"minecraft:iron_leggings"
+],
+[
+"deeperdarker:resonarium_plate"
+]
+]
+},
+{
+"result": "deeperdarker:resonarium_pickaxe",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"minecraft:iron_pickaxe"
+],
+[
+"deeperdarker:resonarium_plate"
+]
+]
+},
+{
+"result": "deeperdarker:resonarium_shovel",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"minecraft:iron_shovel"
+],
+[
+"deeperdarker:resonarium_plate"
+]
+]
+},
+{
+"result": "deeperdarker:resonarium_sword",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"minecraft:iron_sword"
+],
+[
+"deeperdarker:resonarium_plate"
+]
+]
+},
+{
+"result": "deeperdarker:warden_axe",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"deeperdarker:warden_upgrade_smithing_template"
+],
+[
+"minecraft:netherite_axe"
+],
+[
+"deeperdarker:reinforced_echo_shard"
+]
+]
+},
+{
+"result": "deeperdarker:warden_boots",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"deeperdarker:warden_upgrade_smithing_template"
+],
+[
+"minecraft:netherite_boots"
+],
+[
+"deeperdarker:reinforced_echo_shard"
+]
+]
+},
+{
+"result": "deeperdarker:warden_chestplate",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"deeperdarker:warden_upgrade_smithing_template"
+],
+[
+"minecraft:netherite_chestplate"
+],
+[
+"deeperdarker:reinforced_echo_shard"
+]
+]
+},
+{
+"result": "deeperdarker:warden_helmet",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"deeperdarker:warden_upgrade_smithing_template"
+],
+[
+"minecraft:netherite_helmet"
+],
+[
+"deeperdarker:reinforced_echo_shard"
+]
+]
+},
+{
+"result": "deeperdarker:warden_hoe",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"deeperdarker:warden_upgrade_smithing_template"
+],
+[
+"minecraft:netherite_hoe"
+],
+[
+"deeperdarker:reinforced_echo_shard"
+]
+]
+},
+{
+"result": "deeperdarker:warden_leggings",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"deeperdarker:warden_upgrade_smithing_template"
+],
+[
+"minecraft:netherite_leggings"
+],
+[
+"deeperdarker:reinforced_echo_shard"
+]
+]
+},
+{
+"result": "deeperdarker:warden_pickaxe",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"deeperdarker:warden_upgrade_smithing_template"
+],
+[
+"minecraft:netherite_pickaxe"
+],
+[
+"deeperdarker:reinforced_echo_shard"
+]
+]
+},
+{
+"result": "deeperdarker:warden_shovel",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"deeperdarker:warden_upgrade_smithing_template"
+],
+[
+"minecraft:netherite_shovel"
+],
+[
+"deeperdarker:reinforced_echo_shard"
+]
+]
+},
+{
+"result": "deeperdarker:warden_sword",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"deeperdarker:warden_upgrade_smithing_template"
+],
+[
+"minecraft:netherite_sword"
+],
+[
+"deeperdarker:reinforced_echo_shard"
+]
+]
+},
+{
+"result": "dragonloot:dragon_anvil",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"minecraft:netherite_upgrade_smithing_template"
+],
+[
+"minecraft:anvil"
+],
+[
+"dragonloot:dragon_scale"
+]
+]
+},
+{
+"result": "dragonloot:dragon_axe",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"minecraft:netherite_upgrade_smithing_template"
+],
+[
+"minecraft:netherite_axe"
+],
+[
+"dragonloot:dragon_scale"
+]
+]
+},
+{
+"result": "dragonloot:dragon_boots",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"minecraft:netherite_upgrade_smithing_template"
+],
+[
+"minecraft:netherite_boots"
+],
+[
+"dragonloot:dragon_scale"
+]
+]
+},
+{
+"result": "dragonloot:dragon_chestplate",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"minecraft:netherite_upgrade_smithing_template"
+],
+[
+"minecraft:netherite_chestplate"
+],
+[
+"dragonloot:dragon_scale"
+]
+]
+},
+{
+"result": "dragonloot:dragon_helmet",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"minecraft:netherite_upgrade_smithing_template"
+],
+[
+"minecraft:netherite_helmet"
+],
+[
+"dragonloot:dragon_scale"
+]
+]
+},
+{
+"result": "dragonloot:dragon_hoe",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"minecraft:netherite_upgrade_smithing_template"
+],
+[
+"minecraft:netherite_hoe"
+],
+[
+"dragonloot:dragon_scale"
+]
+]
+},
+{
+"result": "dragonloot:dragon_leggings",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"minecraft:netherite_upgrade_smithing_template"
+],
+[
+"minecraft:netherite_leggings"
+],
+[
+"dragonloot:dragon_scale"
+]
+]
+},
+{
+"result": "dragonloot:dragon_pickaxe",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"minecraft:netherite_upgrade_smithing_template"
+],
+[
+"minecraft:netherite_pickaxe"
+],
+[
+"dragonloot:dragon_scale"
+]
+]
+},
+{
+"result": "dragonloot:dragon_shovel",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"minecraft:netherite_upgrade_smithing_template"
+],
+[
+"minecraft:netherite_shovel"
+],
+[
+"dragonloot:dragon_scale"
+]
+]
+},
+{
+"result": "dragonloot:dragon_sword",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"minecraft:netherite_upgrade_smithing_template"
+],
+[
+"minecraft:netherite_sword"
+],
+[
+"dragonloot:dragon_scale"
+]
+]
+},
+{
+"result": "eeeabsmobs:chainsword",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"eeeabsmobs:relicron_upgrade_smithing_template"
+],
+[
+"minecraft:netherite_sword"
+],
+[
+"eeeabsmobs:chain_gear"
+]
+]
+},
+{
+"result": "eeeabsmobs:doombolt_battleaxe",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"eeeabsmobs:relicron_upgrade_smithing_template"
+],
+[
+"minecraft:netherite_axe"
+],
+[
+"eeeabsmobs:guardian_cube"
+]
+]
+},
+{
+"result": "eeeabsmobs:ghost_warrior_boots",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"eeeabsmobs:ghost_warrior_upgrade_smithing_template"
+],
+[
+"minecraft:netherite_boots"
+],
+[
+"eeeabsmobs:ghost_steel_ingot"
+]
+]
+},
+{
+"result": "eeeabsmobs:ghost_warrior_chestplate",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"eeeabsmobs:ghost_warrior_upgrade_smithing_template"
+],
+[
+"minecraft:netherite_chestplate"
+],
+[
+"eeeabsmobs:ghost_steel_ingot"
+]
+]
+},
+{
+"result": "eeeabsmobs:ghost_warrior_helmet",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"eeeabsmobs:ghost_warrior_upgrade_smithing_template"
+],
+[
+"minecraft:netherite_helmet"
+],
+[
+"eeeabsmobs:ghost_steel_ingot"
+]
+]
+},
+{
+"result": "eeeabsmobs:ghost_warrior_leggings",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"eeeabsmobs:ghost_warrior_upgrade_smithing_template"
+],
+[
+"minecraft:netherite_leggings"
+],
+[
+"eeeabsmobs:ghost_steel_ingot"
+]
+]
+},
+{
+"result": "ends_delight:dragon_tooth_knife",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"minecraft:netherite_upgrade_smithing_template"
+],
+[
+"ends_delight:dragon_egg_shell_knife"
+],
+[
+"ends_delight:dragon_tooth"
+]
+]
+},
+{
+"result": "enlightened_end:adamantite_axe",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"enlightened_end:adamantite_smithing_template"
+],
+[
+"minecraft:iron_axe"
+],
+[
+"enlightened_end:adamantite_ingot"
+]
+]
+},
+{
+"result": "enlightened_end:adamantite_armor_boots",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"enlightened_end:adamantite_smithing_template"
+],
+[
+"minecraft:iron_boots"
+],
+[
+"enlightened_end:adamantite_ingot"
+]
+]
+},
+{
+"result": "enlightened_end:adamantite_armor_chestplate",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"enlightened_end:adamantite_smithing_template"
+],
+[
+"minecraft:iron_chestplate"
+],
+[
+"enlightened_end:adamantite_ingot"
+]
+]
+},
+{
+"result": "enlightened_end:adamantite_armor_helmet",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"enlightened_end:adamantite_smithing_template"
+],
+[
+"minecraft:iron_helmet"
+],
+[
+"enlightened_end:adamantite_ingot"
+]
+]
+},
+{
+"result": "enlightened_end:adamantite_hoe",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"enlightened_end:adamantite_smithing_template"
+],
+[
+"minecraft:iron_hoe"
+],
+[
+"enlightened_end:adamantite_ingot"
+]
+]
+},
+{
+"result": "enlightened_end:adamantite_armor_leggings",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"enlightened_end:adamantite_smithing_template"
+],
+[
+"minecraft:iron_leggings"
+],
+[
+"enlightened_end:adamantite_ingot"
+]
+]
+},
+{
+"result": "enlightened_end:adamantite_pickaxe",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"enlightened_end:adamantite_smithing_template"
+],
+[
+"minecraft:iron_pickaxe"
+],
+[
+"enlightened_end:adamantite_ingot"
+]
+]
+},
+{
+"result": "enlightened_end:adamantite_shovel",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"enlightened_end:adamantite_smithing_template"
+],
+[
+"minecraft:iron_shovel"
+],
+[
+"enlightened_end:adamantite_ingot"
+]
+]
+},
+{
+"result": "enlightened_end:adamantite_sword",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"enlightened_end:adamantite_smithing_template"
+],
+[
+"minecraft:iron_sword"
+],
+[
+"enlightened_end:adamantite_ingot"
+]
+]
+},
+{
+"result": "expandedstorage:wood_to_netherite_conversion_kit",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"minecraft:netherite_upgrade_smithing_template"
+],
+[
+"expandedstorage:wood_to_obsidian_conversion_kit"
+]
+]
+},
+{
+"result": "expandedstorage:old_netherite_chest",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"minecraft:netherite_upgrade_smithing_template"
+],
+[
+"expandedstorage:old_obsidian_chest"
+]
+]
+},
+{
+"result": "expandedstorage:obsidian_to_netherite_conversion_kit",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"regions_unexplored:cobalt_obsidian"
+]
+]
+},
+{
+"result": "expandedstorage:netherite_chest",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"minecraft:netherite_upgrade_smithing_template"
+],
+[
+"expandedstorage:obsidian_chest"
+]
+]
+},
+{
+"result": "expandedstorage:netherite_barrel",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"minecraft:netherite_upgrade_smithing_template"
+],
+[
+"expandedstorage:obsidian_barrel"
+]
+]
+},
+{
+"result": "expandedstorage:iron_to_netherite_conversion_kit",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"minecraft:netherite_upgrade_smithing_template"
+],
+[
+"expandedstorage:iron_to_obsidian_conversion_kit"
+]
+]
+},
+{
+"result": "expandedstorage:gold_to_netherite_conversion_kit",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"minecraft:netherite_upgrade_smithing_template"
+],
+[
+"expandedstorage:gold_to_obsidian_conversion_kit"
+]
+]
+},
+{
+"result": "expandedstorage:diamond_to_netherite_conversion_kit",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"minecraft:netherite_upgrade_smithing_template"
+],
+[
+"expandedstorage:diamond_to_obsidian_conversion_kit"
+]
+]
+},
+{
+"result": "expandedstorage:copper_to_netherite_conversion_kit",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"minecraft:netherite_upgrade_smithing_template"
+],
+[
+"expandedstorage:copper_to_obsidian_conversion_kit"
+]
+]
+},
+{
+"result": "dungeonsdelight:netherite_cleaver",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"minecraft:netherite_upgrade_smithing_template"
+],
+[
+"dungeonsdelight:diamond_cleaver"
+],
+[
+"minecraft:netherite_ingot"
+]
+]
+},
+{
+"result": "immortalers_delight:ancient_blade",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"minecraft:blade_pottery_sherd"
+],
+[
+"immortalers_delight:rusty_ancient_blade"
+],
+[
+"immortalers_delight:golden_fabric"
+]
+]
+},
+{
+"result": "kaleidoscope_end:dragon_tooth_knife",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"kaleidoscope_end:ender_dragon_smithing_template"
+],
+[
+"kaleidoscope_cookery:netherite_kitchen_knife"
+],
+[
+"kaleidoscope_end:dragon_dust"
+]
+]
+},
+{
+"result": "kaleidoscope_cookery:netherite_kitchen_knife",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"minecraft:netherite_upgrade_smithing_template"
+],
+[
+"kaleidoscope_cookery:diamond_kitchen_knife"
+],
+[
+"minecraft:netherite_ingot"
+]
+]
+},
+{
+"result": "kitchenkarrot:canned_beef_potato",
+"count": 1,
+"station": "kitchenkarrot:air_compressing",
+"ingredients": [
+[
+"kitchenkarrot:sunflower_oil",
+"kitchenkarrot:acorn_oil",
+"kitchenkarrot:chorus_oil"
+],
+[
+"pasterdream:salt",
+"braziliandelight:salt",
+"kitchenkarrot:rock_salt",
+"kitchenkarrot:sea_salt",
+"kitchenkarrot:fine_salt",
+"ltc2:salt"
+],
+[
+"minecraft:cooked_beef",
+"farmersdelight:beef_patty",
+"alexsmobsdelight:cooked_bison_meat",
+"alexsmobsdelight:cooked_bison_meat_cubes",
+"immortalers_delight:cooked_sniffer_steak",
+"immortalers_delight:cooked_sniffer_slice"
+],
+[
+"minecraft:potato"
+],
+[
+"kitchenkarrot:empty_can"
+]
+]
+},
+{
+"result": "kitchenkarrot:canned_candied_apple",
+"count": 1,
+"station": "kitchenkarrot:air_compressing",
+"ingredients": [
+[
+"minecraft:sugar"
+],
+[
+"minecraft:honeycomb"
+],
+[
+"minecraft:apple"
+],
+[
+"minecraft:apple"
+],
+[
+"kitchenkarrot:empty_can"
+]
+]
+},
+{
+"result": "kitchenkarrot:canned_mutton_pumpkin",
+"count": 1,
+"station": "kitchenkarrot:air_compressing",
+"ingredients": [
+[
+"kitchenkarrot:sunflower_oil",
+"kitchenkarrot:acorn_oil",
+"kitchenkarrot:chorus_oil"
+],
+[
+"pasterdream:salt",
+"braziliandelight:salt",
+"kitchenkarrot:rock_salt",
+"kitchenkarrot:sea_salt",
+"kitchenkarrot:fine_salt",
+"ltc2:salt"
+],
+[
+"minecraft:cooked_mutton",
+"farmersdelight:cooked_mutton_chops",
+"kaleidoscope_cookery:cooked_lamb_chops",
+"kitchenkarrot:cooked_vegan_mutton",
+"farm_and_charm:baked_lamb_ham",
+"farm_and_charm:lamb_with_corn"
+],
+[
+"minecraft:pumpkin"
+],
+[
+"kitchenkarrot:empty_can"
+]
+]
+},
+{
+"result": "kitchenkarrot:canned_pork_beetroot",
+"count": 1,
+"station": "kitchenkarrot:air_compressing",
+"ingredients": [
+[
+"kitchenkarrot:sunflower_oil",
+"kitchenkarrot:acorn_oil",
+"kitchenkarrot:chorus_oil"
+],
+[
+"pasterdream:salt",
+"braziliandelight:salt",
+"kitchenkarrot:rock_salt",
+"kitchenkarrot:sea_salt",
+"kitchenkarrot:fine_salt",
+"ltc2:salt"
+],
+[
+"minecraft:cooked_porkchop",
+"farmersdelight:cooked_bacon",
+"mynethersdelight:roasted_sausage",
+"mynethersdelight:cooked_loin",
+"nethersdelight:hoglin_sirloin",
+"alexsmobsdelight:cooked_tusklin_meat"
+],
+[
+"minecraft:beetroot"
+],
+[
+"kitchenkarrot:empty_can"
+]
+]
+},
+{
+"result": "kitchenkarrot:canned_sweet_berry_milk",
+"count": 1,
+"station": "kitchenkarrot:air_compressing",
+"ingredients": [
+[
+"minecraft:sugar"
+],
+[
+"minecraft:sugar"
+],
+[
+"kitchenkarrot:sweet_berry_milk"
+],
+[
+"kitchenkarrot:sweet_berry_milk"
+],
+[
+"kitchenkarrot:empty_can"
+]
+]
+},
+{
+"result": "kitchenkarrot:coral_coke",
+"count": 1,
+"station": "kitchenkarrot:air_compressing",
+"ingredients": [
+[
+"minecraft:water_bucket",
+"kitchenkarrot:water"
+],
+[
+"minecraft:sugar"
+],
+[
+"kitchenkarrot:ice_cubes"
+],
+[
+"minecraft:tube_coral_block",
+"minecraft:tube_coral",
+"minecraft:brain_coral_block",
+"minecraft:brain_coral",
+"minecraft:bubble_coral_block",
+"minecraft:bubble_coral"
+],
+[
+"kitchenkarrot:empty_can"
+]
+]
+},
+{
+"result": "kitchenkarrot:dandelion_coke",
+"count": 1,
+"station": "kitchenkarrot:air_compressing",
+"ingredients": [
+[
+"minecraft:water_bucket",
+"kitchenkarrot:water"
+],
+[
+"minecraft:sugar"
+],
+[
+"kitchenkarrot:ice_cubes"
+],
+[
+"minecraft:dandelion"
+],
+[
+"kitchenkarrot:empty_can"
+]
+]
+},
+{
+"result": "kitchenkarrot:dragon_breath_coke",
+"count": 1,
+"station": "kitchenkarrot:air_compressing",
+"ingredients": [
+[
+"minecraft:water_bucket",
+"kitchenkarrot:water"
+],
+[
+"minecraft:sugar"
+],
+[
+"kitchenkarrot:ice_cubes"
+],
+[
+"minecraft:dragon_breath"
+],
+[
+"kitchenkarrot:empty_can"
+]
+]
+},
+{
+"result": "kitchenkarrot:kelp_soda",
+"count": 1,
+"station": "kitchenkarrot:air_compressing",
+"ingredients": [
+[
+"minecraft:water_bucket",
+"kitchenkarrot:water"
+],
+[
+"minecraft:water_bucket",
+"kitchenkarrot:water"
+],
+[
+"minecraft:kelp"
+],
+[
+"minecraft:kelp"
+]
+]
+},
+{
+"result": "kitchenkarrot:light_soda",
+"count": 1,
+"station": "kitchenkarrot:air_compressing",
+"ingredients": [
+[
+"minecraft:water_bucket",
+"kitchenkarrot:water"
+],
+[
+"minecraft:water_bucket",
+"kitchenkarrot:water"
+],
+[
+"biomeswevegone:araucaria_leaves",
+"biomeswevegone:aspen_leaves",
+"biomeswevegone:baobab_leaves",
+"biomeswevegone:blooming_witch_hazel_leaves",
+"biomeswevegone:blue_enchanted_leaves",
+"biomeswevegone:blue_spruce_leaves"
+],
+[
+"biomeswevegone:araucaria_leaves",
+"biomeswevegone:aspen_leaves",
+"biomeswevegone:baobab_leaves",
+"biomeswevegone:blooming_witch_hazel_leaves",
+"biomeswevegone:blue_enchanted_leaves",
+"biomeswevegone:blue_spruce_leaves"
+]
+]
+},
+{
+"result": "kitchenkarrot:twisting_soda",
+"count": 1,
+"station": "kitchenkarrot:air_compressing",
+"ingredients": [
+[
+"minecraft:water_bucket",
+"kitchenkarrot:water"
+],
+[
+"minecraft:water_bucket",
+"kitchenkarrot:water"
+],
+[
+"minecraft:twisting_vines"
+],
+[
+"minecraft:twisting_vines"
+]
+]
+},
+{
+"result": "kitchenkarrot:acorn_wine",
+"count": 1,
+"station": "kitchenkarrot:brewing_barrel",
+"ingredients": [
+[
+"delightful:acorn",
+"kitchenkarrot:acorn"
+],
+[
+"delightful:acorn",
+"kitchenkarrot:acorn"
+],
+[
+"kitchenkarrot:carrot_spices"
+],
+[
+"kitchenkarrot:carrot_spices"
+]
+]
+},
+{
+"result": "kitchenkarrot:cheese_wheel",
+"count": 1,
+"station": "kitchenkarrot:brewing_barrel",
+"ingredients": [
+[
+"crockpot:milk_bottle",
+"farmersdelight:milk_bottle",
+"vanillacookbook:milk_bottle",
+"neapolitan:milk_bottle",
+"crabbersdelight:coconut_milk",
+"minecraft:milk_bucket"
+],
+[
+"crockpot:milk_bottle",
+"farmersdelight:milk_bottle",
+"vanillacookbook:milk_bottle",
+"neapolitan:milk_bottle",
+"crabbersdelight:coconut_milk",
+"minecraft:milk_bucket"
+],
+[
+"crockpot:milk_bottle",
+"farmersdelight:milk_bottle",
+"vanillacookbook:milk_bottle",
+"neapolitan:milk_bottle",
+"crabbersdelight:coconut_milk",
+"minecraft:milk_bucket"
+],
+[
+"crockpot:milk_bottle",
+"farmersdelight:milk_bottle",
+"vanillacookbook:milk_bottle",
+"neapolitan:milk_bottle",
+"crabbersdelight:coconut_milk",
+"minecraft:milk_bucket"
+],
+[
+"crockpot:milk_bottle",
+"farmersdelight:milk_bottle",
+"vanillacookbook:milk_bottle",
+"neapolitan:milk_bottle",
+"crabbersdelight:coconut_milk",
+"minecraft:milk_bucket"
+],
+[
+"crockpot:milk_bottle",
+"farmersdelight:milk_bottle",
+"vanillacookbook:milk_bottle",
+"neapolitan:milk_bottle",
+"crabbersdelight:coconut_milk",
+"minecraft:milk_bucket"
+]
+]
+},
+{
+"result": "kitchenkarrot:glow_berry_lager",
+"count": 1,
+"station": "kitchenkarrot:brewing_barrel",
+"ingredients": [
+[
+"minecraft:wheat"
+],
+[
+"minecraft:wheat"
+],
+[
+"minecraft:wheat"
+],
+[
+"minecraft:glow_berries"
+],
+[
+"minecraft:glow_berries"
+],
+[
+"minecraft:glow_berries"
+]
+]
+},
+{
+"result": "kitchenkarrot:iced_melon_lager",
+"count": 1,
+"station": "kitchenkarrot:brewing_barrel",
+"ingredients": [
+[
+"minecraft:melon_slice"
+],
+[
+"minecraft:melon_slice"
+],
+[
+"minecraft:wheat"
+],
+[
+"minecraft:wheat"
+],
+[
+"kitchenkarrot:ice_cubes",
+"neapolitan:ice_cubes",
+"youkaishomecoming:ice_cube"
+],
+[
+"kitchenkarrot:ice_cubes",
+"neapolitan:ice_cubes",
+"youkaishomecoming:ice_cube"
+]
+]
+},
+{
+"result": "kitchenkarrot:mead",
+"count": 1,
+"station": "kitchenkarrot:brewing_barrel",
+"ingredients": [
+[
+"minecraft:honeycomb"
+],
+[
+"minecraft:honeycomb"
+],
+[
+"minecraft:honeycomb"
+],
+[
+"kitchenkarrot:water"
+],
+[
+"kitchenkarrot:water"
+],
+[
+"kitchenkarrot:water"
+]
+]
+},
+{
+"result": "kitchenkarrot:pickled_sea_pickles",
+"count": 4,
+"station": "kitchenkarrot:brewing_barrel",
+"ingredients": [
+[
+"minecraft:sea_pickle"
+],
+[
+"minecraft:sea_pickle"
+],
+[
+"minecraft:sea_pickle"
+],
+[
+"minecraft:sea_pickle"
+],
+[
+"pasterdream:salt",
+"braziliandelight:salt",
+"kitchenkarrot:rock_salt",
+"kitchenkarrot:sea_salt",
+"kitchenkarrot:fine_salt",
+"ltc2:salt"
+],
+[
+"pasterdream:salt",
+"braziliandelight:salt",
+"kitchenkarrot:rock_salt",
+"kitchenkarrot:sea_salt",
+"kitchenkarrot:fine_salt",
+"ltc2:salt"
+]
+]
+},
+{
+"result": "kitchenkarrot:rum",
+"count": 1,
+"station": "kitchenkarrot:brewing_barrel",
+"ingredients": [
+[
+"minecraft:sugar_cane"
+],
+[
+"minecraft:sugar_cane"
+],
+[
+"delighto_flight:clear_cloudshroom",
+"delighto_flight:rainy_cloudshroom",
+"delighto_flight:thunder_cloudshroom",
+"biomeswevegone:green_mushroom",
+"biomeswevegone:weeping_milkcap",
+"biomeswevegone:wood_blewit"
+],
+[
+"delighto_flight:clear_cloudshroom",
+"delighto_flight:rainy_cloudshroom",
+"delighto_flight:thunder_cloudshroom",
+"biomeswevegone:green_mushroom",
+"biomeswevegone:weeping_milkcap",
+"biomeswevegone:wood_blewit"
+]
+]
+},
+{
+"result": "kitchenkarrot:vodka",
+"count": 1,
+"station": "kitchenkarrot:brewing_barrel",
+"ingredients": [
+[
+"moredelight:diced_potatoes",
+"casualness_delight:potato_slice",
+"cosmopolitan:cut_potatoes",
+"minecraft:potato"
+],
+[
+"moredelight:diced_potatoes",
+"casualness_delight:potato_slice",
+"cosmopolitan:cut_potatoes",
+"minecraft:potato"
+],
+[
+"moredelight:diced_potatoes",
+"casualness_delight:potato_slice",
+"cosmopolitan:cut_potatoes",
+"minecraft:potato"
+],
+[
+"moredelight:diced_potatoes",
+"casualness_delight:potato_slice",
+"cosmopolitan:cut_potatoes",
+"minecraft:potato"
+],
+[
+"some_assembly_required:chopped_beetroot"
+],
+[
+"some_assembly_required:chopped_beetroot"
+]
+]
+},
+{
+"result": "kitchenkarrot:small_beef_in_dripleaf",
+"count": 1,
+"station": "kitchenkarrot:plate",
+"ingredients": [
+[
+"kitchenkarrot:beef_in_dripleaf"
+]
+]
+},
+{
+"result": "kitchenkarrot:cheese_slice",
+"count": 1,
+"station": "kitchenkarrot:plate",
+"ingredients": [
+[
+"kitchenkarrot:cheese_wheel"
+]
+]
+},
+{
+"result": "kitchenkarrot:small_chorus_mousse",
+"count": 1,
+"station": "kitchenkarrot:plate",
+"ingredients": [
+[
+"kitchenkarrot:chorus_mousse"
+]
+]
+},
+{
+"result": "kitchenkarrot:dungeon_pizza_slice",
+"count": 1,
+"station": "kitchenkarrot:plate",
+"ingredients": [
+[
+"kitchenkarrot:dungeon_pizza"
+]
+]
+},
+{
+"result": "kitchenkarrot:feast_pizza_slice",
+"count": 1,
+"station": "kitchenkarrot:plate",
+"ingredients": [
+[
+"kitchenkarrot:feast_pizza"
+]
+]
+},
+{
+"result": "minecraft:melon_slice",
+"count": 1,
+"station": "kitchenkarrot:plate",
+"ingredients": [
+[
+"minecraft:melon"
+]
+]
+},
+{
+"result": "kitchenkarrot:small_monster_lasagna",
+"count": 1,
+"station": "kitchenkarrot:plate",
+"ingredients": [
+[
+"kitchenkarrot:monster_lasagna"
+]
+]
+},
+{
+"result": "kitchenkarrot:shiny_pizza_slice",
+"count": 1,
+"station": "kitchenkarrot:plate",
+"ingredients": [
+[
+"kitchenkarrot:shiny_pizza"
+]
+]
+},
+{
+"result": "kitchenkarrot:beef_grains",
+"count": 1,
+"station": "kitchenkarrot:plate",
+"ingredients": [
+[
+"kitchenkarrot:sirloin_steak"
+]
+]
+},
+{
+"result": "kitchenkarrot:small_slime_mousse",
+"count": 1,
+"station": "kitchenkarrot:plate",
+"ingredients": [
+[
+"kitchenkarrot:slime_mousse"
+]
+]
+},
+{
+"result": "kitchenkarrot:sweet_loaf_slice",
+"count": 1,
+"station": "kitchenkarrot:plate",
+"ingredients": [
+[
+"kitchenkarrot:sweet_loaf"
+]
+]
+},
+{
+"result": "kitchenkarrot:shaker",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"minecraft:iron_nugget"
+],
+[
+"minecraft:bucket"
+],
+[
+"minecraft:iron_nugget"
+]
+]
+},
+{
+"result": "ltc2:hotaurum_cleaver",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"ltc2:hotaurum_upgrade_smithing_template"
+],
+[
+"dungeonsdelight:netherite_cleaver"
+],
+[
+"ltc2:hotaurum_ingot"
+]
+]
+},
+{
+"result": "ltc2:evil_sword",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"ltc2:evil"
+],
+[
+"ltc2:hotaurum_sword"
+],
+[
+"minecraft:crying_obsidian"
+]
+]
+},
+{
+"result": "ltc2:hotaurum_knife",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"ltc2:hotaurum_upgrade_smithing_template"
+],
+[
+"farmersdelight:netherite_knife"
+],
+[
+"ltc2:hotaurum_ingot"
+]
+]
+},
+{
+"result": "ltc2:hotaurum_axe",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"ltc2:hotaurum_upgrade_smithing_template"
+],
+[
+"minecraft:netherite_axe"
+],
+[
+"ltc2:hotaurum_ingot"
+]
+]
+},
+{
+"result": "ltc2:hotaurum_boots",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"ltc2:hotaurum_upgrade_smithing_template"
+],
+[
+"minecraft:netherite_boots"
+],
+[
+"ltc2:hotaurum_ingot"
+]
+]
+},
+{
+"result": "ltc2:hotaurum_chestplate",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"ltc2:hotaurum_upgrade_smithing_template"
+],
+[
+"minecraft:netherite_chestplate"
+],
+[
+"ltc2:hotaurum_ingot"
+]
+]
+},
+{
+"result": "ltc2:hotaurum_helmet",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"ltc2:hotaurum_upgrade_smithing_template"
+],
+[
+"minecraft:netherite_helmet"
+],
+[
+"ltc2:hotaurum_ingot"
+]
+]
+},
+{
+"result": "ltc2:hotaurum_hoe",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"ltc2:hotaurum_upgrade_smithing_template"
+],
+[
+"minecraft:netherite_hoe"
+],
+[
+"ltc2:hotaurum_ingot"
+]
+]
+},
+{
+"result": "ltc2:hotaurum_leggings",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"ltc2:hotaurum_upgrade_smithing_template"
+],
+[
+"minecraft:netherite_leggings"
+],
+[
+"ltc2:hotaurum_ingot"
+]
+]
+},
+{
+"result": "ltc2:hotaurum_pickaxe",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"ltc2:hotaurum_upgrade_smithing_template"
+],
+[
+"minecraft:netherite_pickaxe"
+],
+[
+"ltc2:hotaurum_ingot"
+]
+]
+},
+{
+"result": "ltc2:hotaurum_shovel",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"ltc2:hotaurum_upgrade_smithing_template"
+],
+[
+"minecraft:netherite_shovel"
+],
+[
+"ltc2:hotaurum_ingot"
+]
+]
+},
+{
+"result": "ltc2:hotaurum_sword",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"ltc2:hotaurum_upgrade_smithing_template"
+],
+[
+"minecraft:netherite_sword"
+],
+[
+"ltc2:hotaurum_ingot"
+]
+]
+},
+{
+"result": "legendary_monsters:annihilator_boots",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"legendary_monsters:annihilator_upgrade_smithing_template"
+],
+[
+"minecraft:netherite_boots"
+],
+[
+"legendary_monsters:portal_shard"
+]
+]
+},
+{
+"result": "legendary_monsters:annihilator_chestplate",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"legendary_monsters:annihilator_upgrade_smithing_template"
+],
+[
+"minecraft:netherite_chestplate"
+],
+[
+"legendary_monsters:portal_shard"
+]
+]
+},
+{
+"result": "legendary_monsters:annihilator_helmet",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"legendary_monsters:annihilator_upgrade_smithing_template"
+],
+[
+"minecraft:netherite_helmet"
+],
+[
+"legendary_monsters:portal_shard"
+]
+]
+},
+{
+"result": "legendary_monsters:annihilator_leggings",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"legendary_monsters:annihilator_upgrade_smithing_template"
+],
+[
+"minecraft:netherite_leggings"
+],
+[
+"legendary_monsters:portal_shard"
+]
+]
+},
+{
+"result": "legendary_monsters:enderitium_axe",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"legendary_monsters:enderitium_upgrade_smithing_template"
+],
+[
+"minecraft:diamond_axe"
+],
+[
+"legendary_monsters:enderitium_ingot"
+]
+]
+},
+{
+"result": "legendary_monsters:enderitium_hoe",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"legendary_monsters:enderitium_upgrade_smithing_template"
+],
+[
+"minecraft:diamond_hoe"
+],
+[
+"legendary_monsters:enderitium_ingot"
+]
+]
+},
+{
+"result": "minecraft:netherite_axe",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"minecraft:netherite_upgrade_smithing_template"
+],
+[
+"legendary_monsters:enderitium_axe"
+],
+[
+"minecraft:netherite_ingot"
+]
+]
+},
+{
+"result": "minecraft:netherite_hoe",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"minecraft:netherite_upgrade_smithing_template"
+],
+[
+"legendary_monsters:enderitium_hoe"
+],
+[
+"minecraft:netherite_ingot"
+]
+]
+},
+{
+"result": "minecraft:netherite_pickaxe",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"minecraft:netherite_upgrade_smithing_template"
+],
+[
+"legendary_monsters:enderitium_pickaxe"
+],
+[
+"minecraft:netherite_ingot"
+]
+]
+},
+{
+"result": "minecraft:netherite_shovel",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"minecraft:netherite_upgrade_smithing_template"
+],
+[
+"legendary_monsters:enderitium_shovel"
+],
+[
+"minecraft:netherite_ingot"
+]
+]
+},
+{
+"result": "minecraft:netherite_sword",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"minecraft:netherite_upgrade_smithing_template"
+],
+[
+"legendary_monsters:enderitium_sword"
+],
+[
+"minecraft:netherite_ingot"
+]
+]
+},
+{
+"result": "legendary_monsters:enderitium_pickaxe",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"legendary_monsters:enderitium_upgrade_smithing_template"
+],
+[
+"minecraft:diamond_pickaxe"
+],
+[
+"legendary_monsters:enderitium_ingot"
+]
+]
+},
+{
+"result": "legendary_monsters:enderitium_shovel",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"legendary_monsters:enderitium_upgrade_smithing_template"
+],
+[
+"minecraft:diamond_shovel"
+],
+[
+"legendary_monsters:enderitium_ingot"
+]
+]
+},
+{
+"result": "legendary_monsters:enderitium_sword",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"legendary_monsters:enderitium_upgrade_smithing_template"
+],
+[
+"minecraft:diamond_sword"
+],
+[
+"legendary_monsters:enderitium_ingot"
+]
+]
+},
+{
+"result": "lethality:conductite_bafpb",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"terramity:conductite_upgrade_smithing_template"
+],
+[
+"terramity:conductite_sword"
+],
+[
+"terramity:conductite_block"
+]
+]
+},
+{
+"result": "lethality:cosmilite_bafs",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"terramity:cosmilite_upgrade_smithing_template"
+],
+[
+"terramity:cosmilite_sword"
+],
+[
+"terramity:cosmilite_block"
+]
+]
+},
+{
+"result": "lethality:dimlite_bafs",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"terramity:dimlite_upgrade_smithing_template"
+],
+[
+"terramity:dimlite_sword"
+],
+[
+"terramity:dimlite_block"
+]
+]
+},
+{
+"result": "lethality:exodium_bafs",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"minecraft:netherite_upgrade_smithing_template"
+],
+[
+"terramity:exodium_sword"
+],
+[
+"terramity:exodium_block"
+]
+]
+},
+{
+"result": "lethality:hellspec_bafs",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"terramity:hellspec_upgrade_smithing_template"
+],
+[
+"terramity:hellspec_sword"
+],
+[
+"terramity:hellspec_alloy_block"
+]
+]
+},
+{
+"result": "lethality:hf_battle_maid_boots",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"terramity:hellspec_upgrade_smithing_template"
+],
+[
+"lethality:battle_maid_boots"
+],
+[
+"lethality:pixie_alloy"
+]
+]
+},
+{
+"result": "lethality:hf_battle_maid_chestplate",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"terramity:hellspec_upgrade_smithing_template"
+],
+[
+"lethality:battle_maid_chestplate"
+],
+[
+"lethality:pixie_alloy"
+]
+]
+},
+{
+"result": "lethality:hf_battle_maid_helmet",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"terramity:hellspec_upgrade_smithing_template"
+],
+[
+"lethality:battle_maid_helmet"
+],
+[
+"lethality:pixie_alloy"
+]
+]
+},
+{
+"result": "lethality:hf_battle_maid_leggings",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"terramity:hellspec_upgrade_smithing_template"
+],
+[
+"lethality:battle_maid_leggings"
+],
+[
+"lethality:pixie_alloy"
+]
+]
+},
+{
+"result": "lethality:netherite_bafs",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"minecraft:netherite_upgrade_smithing_template"
+],
+[
+"minecraft:netherite_sword"
+],
+[
+"minecraft:netherite_block"
+]
+]
+},
+{
+"result": "lethality:nyxium_bafs",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"minecraft:netherite_upgrade_smithing_template"
+],
+[
+"terramity:nyxium_greatsword"
+],
+[
+"terramity:nyxium_block"
+]
+]
+},
+{
+"result": "lethality:reverium_bafs",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"minecraft:netherite_upgrade_smithing_template"
+],
+[
+"terramity:reverium_sword"
+],
+[
+"terramity:reverium_block"
+]
+]
+},
+{
+"result": "lethality:virentium_bafs",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"terramity:virentium_upgrade_smithing_template"
+],
+[
+"terramity:virentium_sword"
+],
+[
+"terramity:virentium_alloy_block"
+]
+]
+},
+{
+"result": "lethality:void_bafs",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"terramity:void_upgrade_smithing_template"
+],
+[
+"terramity:void_sword"
+],
+[
+"terramity:void_alloy_block"
+]
+]
+},
+{
+"result": "bakery:bakery_standard",
+"count": 2,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"minecraft:netherite_upgrade_smithing_template"
+],
+[
+"bakery:bakery_standard"
+],
+[
+"minecraft:netherite_ingot"
+]
+]
+},
+{
+"result": "brewery:beer_standard",
+"count": 2,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"minecraft:netherite_upgrade_smithing_template"
+],
+[
+"brewery:beer_standard"
+],
+[
+"minecraft:netherite_ingot"
+]
+]
+},
+{
+"result": "brewery:copper_brewingstation",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"minecraft:sentry_armor_trim_smithing_template"
+],
+[
+"brewery:wooden_brewingstation"
+],
+[
+"minecraft:copper_ingot"
+]
+]
+},
+{
+"result": "brewery:netherite_brewingstation",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"minecraft:netherite_upgrade_smithing_template"
+],
+[
+"brewery:copper_brewingstation"
+],
+[
+"minecraft:netherite_ingot"
+]
+]
+},
+{
+"result": "candlelight:candlelight_standard",
+"count": 2,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"minecraft:netherite_upgrade_smithing_template"
+],
+[
+"candlelight:candlelight_standard"
+],
+[
+"minecraft:netherite_ingot"
+]
+]
+},
+{
+"result": "herbalbrews:herbalbrews_banner",
+"count": 2,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"minecraft:netherite_upgrade_smithing_template"
+],
+[
+"herbalbrews:herbalbrews_banner"
+],
+[
+"minecraft:netherite_ingot"
+]
+]
+},
+{
+"result": "meadow:meadow_banner",
+"count": 2,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"minecraft:netherite_upgrade_smithing_template"
+],
+[
+"meadow:meadow_banner"
+],
+[
+"minecraft:netherite_ingot"
+]
+]
+},
+{
+"result": "vinery:vinery_standard",
+"count": 2,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"minecraft:netherite_upgrade_smithing_template"
+],
+[
+"vinery:vinery_standard"
+],
+[
+"minecraft:netherite_ingot"
+]
+]
+},
+{
+"result": "lightmanscurrency:hopper_upgrade",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"lightmanscurrency:upgrade_smithing_template"
+],
+[
+"minecraft:hopper"
+]
+]
+},
+{
+"result": "lightmanscurrency:interaction_upgrade_1",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"lightmanscurrency:upgrade_smithing_template"
+],
+[
+"lightmanscurrency:network_upgrade"
+]
+]
+},
+{
+"result": "lightmanscurrency:interaction_upgrade_2",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"lightmanscurrency:upgrade_smithing_template"
+],
+[
+"lightmanscurrency:interaction_upgrade_1"
+]
+]
+},
+{
+"result": "lightmanscurrency:interaction_upgrade_3",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"lightmanscurrency:upgrade_smithing_template"
+],
+[
+"lightmanscurrency:interaction_upgrade_2"
+]
+]
+},
+{
+"result": "lightmanscurrency:item_capacity_upgrade_1",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"lightmanscurrency:upgrade_smithing_template"
+],
+[
+"quark:oak_chest",
+"quark:spruce_chest",
+"quark:birch_chest",
+"quark:jungle_chest",
+"quark:acacia_chest",
+"quark:dark_oak_chest"
+]
+]
+},
+{
+"result": "lightmanscurrency:item_capacity_upgrade_2",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"lightmanscurrency:upgrade_smithing_template"
+],
+[
+"lightmanscurrency:item_capacity_upgrade_1"
+]
+]
+},
+{
+"result": "lightmanscurrency:item_capacity_upgrade_3",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"lightmanscurrency:upgrade_smithing_template"
+],
+[
+"lightmanscurrency:item_capacity_upgrade_2"
+]
+]
+},
+{
+"result": "lightmanscurrency:item_capacity_upgrade_4",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"lightmanscurrency:upgrade_smithing_template"
+],
+[
+"lightmanscurrency:item_capacity_upgrade_3"
+]
+]
+},
+{
+"result": "lightmanscurrency:network_upgrade",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"lightmanscurrency:upgrade_smithing_template"
+],
+[
+"minecraft:ender_eye"
+]
+]
+},
+{
+"result": "lightmanscurrency:offer_upgrade_1",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"lightmanscurrency:upgrade_smithing_template"
+],
+[
+"lightmanscurrency:trading_core"
+],
+[
+"minecraft:copper_ingot"
+]
+]
+},
+{
+"result": "lightmanscurrency:offer_upgrade_2",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"lightmanscurrency:upgrade_smithing_template"
+],
+[
+"lightmanscurrency:offer_upgrade_1"
+]
+]
+},
+{
+"result": "lightmanscurrency:offer_upgrade_3",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"lightmanscurrency:upgrade_smithing_template"
+],
+[
+"lightmanscurrency:offer_upgrade_2"
+]
+]
+},
+{
+"result": "lightmanscurrency:offer_upgrade_4",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"lightmanscurrency:upgrade_smithing_template"
+],
+[
+"lightmanscurrency:offer_upgrade_3"
+]
+]
+},
+{
+"result": "lightmanscurrency:offer_upgrade_5",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"lightmanscurrency:upgrade_smithing_template"
+],
+[
+"lightmanscurrency:offer_upgrade_4"
+]
+]
+},
+{
+"result": "lightmanscurrency:offer_upgrade_6",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"lightmanscurrency:upgrade_smithing_template"
+],
+[
+"lightmanscurrency:offer_upgrade_5"
+]
+]
+},
+{
+"result": "lightmanscurrency:speed_upgrade_1",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"lightmanscurrency:upgrade_smithing_template"
+],
+[
+"minecraft:clock"
+]
+]
+},
+{
+"result": "lightmanscurrency:speed_upgrade_2",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"lightmanscurrency:upgrade_smithing_template"
+],
+[
+"lightmanscurrency:speed_upgrade_1"
+]
+]
+},
+{
+"result": "lightmanscurrency:speed_upgrade_3",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"lightmanscurrency:upgrade_smithing_template"
+],
+[
+"lightmanscurrency:speed_upgrade_2"
+]
+]
+},
+{
+"result": "lightmanscurrency:speed_upgrade_4",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"lightmanscurrency:upgrade_smithing_template"
+],
+[
+"lightmanscurrency:speed_upgrade_3"
+]
+]
+},
+{
+"result": "lightmanscurrency:speed_upgrade_5",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"lightmanscurrency:upgrade_smithing_template"
+],
+[
+"lightmanscurrency:speed_upgrade_4"
+]
+]
+},
+{
+"result": "makit_better:abyss_prismarine_helmet",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"makit_better:abyss_prismarine_upgrade_smithing_template"
+],
+[
+"minecraft:turtle_helmet"
+],
+[
+"makit_better:elder_prismarine_keratin"
+]
+]
+},
+{
+"result": "minecraft:netherite_axe",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"minecraft:netherite_upgrade_smithing_template"
+],
+[
+"makit_better:titanium_alloy_axe"
+],
+[
+"minecraft:netherite_ingot"
+]
+]
+},
+{
+"result": "minecraft:netherite_boots",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"minecraft:netherite_upgrade_smithing_template"
+],
+[
+"makit_better:titanium_alloy_boots"
+],
+[
+"minecraft:netherite_ingot"
+]
+]
+},
+{
+"result": "minecraft:netherite_chestplate",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"minecraft:netherite_upgrade_smithing_template"
+],
+[
+"makit_better:titanium_alloy_chestplate"
+],
+[
+"minecraft:netherite_ingot"
+]
+]
+},
+{
+"result": "minecraft:netherite_helmet",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"minecraft:netherite_upgrade_smithing_template"
+],
+[
+"makit_better:titanium_alloy_helmet"
+],
+[
+"minecraft:netherite_ingot"
+]
+]
+},
+{
+"result": "minecraft:netherite_hoe",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"minecraft:netherite_upgrade_smithing_template"
+],
+[
+"makit_better:titanium_alloy_hoe"
+],
+[
+"minecraft:netherite_ingot"
+]
+]
+},
+{
+"result": "minecraft:netherite_leggings",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"minecraft:netherite_upgrade_smithing_template"
+],
+[
+"makit_better:titanium_alloy_leggings"
+],
+[
+"minecraft:netherite_ingot"
+]
+]
+},
+{
+"result": "minecraft:netherite_pickaxe",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"minecraft:netherite_upgrade_smithing_template"
+],
+[
+"makit_better:titanium_alloy_pickaxe"
+],
+[
+"minecraft:netherite_ingot"
+]
+]
+},
+{
+"result": "minecraft:netherite_shovel",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"minecraft:netherite_upgrade_smithing_template"
+],
+[
+"makit_better:titanium_alloy_shovel"
+],
+[
+"minecraft:netherite_ingot"
+]
+]
+},
+{
+"result": "minecraft:netherite_sword",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"minecraft:netherite_upgrade_smithing_template"
+],
+[
+"makit_better:titanium_alloy_sword"
+],
+[
+"minecraft:netherite_ingot"
+]
+]
+},
+{
+"result": "makit_better:titandent",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"makit_better:bio_titanium_upgrade_smithing_template"
+],
+[
+"minecraft:trident"
+],
+[
+"makit_better:activated_bio_titanium"
+]
+]
+},
+{
+"result": "mpekka:pk_sword",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"minecraft:diamond"
+],
+[
+"minecraft:netherite_sword"
+],
+[
+"minecraft:diamond"
+]
+]
+},
+{
+"result": "royalvariations:royal_knight_boots",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"royalvariations:royal_upgrade_smithing_template"
+],
+[
+"minecraft:chainmail_boots"
+],
+[
+"royalvariations:royal_armor_fragments"
+]
+]
+},
+{
+"result": "royalvariations:royal_knight_cuirass",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"royalvariations:royal_upgrade_smithing_template"
+],
+[
+"minecraft:chainmail_chestplate"
+],
+[
+"royalvariations:royal_armor_fragments"
+]
+]
+},
+{
+"result": "royalvariations:royal_knight_helmet",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"royalvariations:royal_upgrade_smithing_template"
+],
+[
+"minecraft:chainmail_helmet"
+],
+[
+"royalvariations:royal_armor_fragments"
+]
+]
+},
+{
+"result": "royalvariations:royal_knight_leggings",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"royalvariations:royal_upgrade_smithing_template"
+],
+[
+"minecraft:chainmail_leggings"
+],
+[
+"royalvariations:royal_armor_fragments"
+]
+]
+},
+{
+"result": "simplyswords:runic_warglaive",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"simplyswords:runic_tablet"
+],
+[
+"simplyswords:netherite_warglaive"
+],
+[
+"minecraft:diamond"
+]
+]
+},
+{
+"result": "simplyswords:runic_twinblade",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"simplyswords:runic_tablet"
+],
+[
+"simplyswords:netherite_twinblade"
+],
+[
+"minecraft:diamond"
+]
+]
+},
+{
+"result": "simplyswords:runic_spear",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"simplyswords:runic_tablet"
+],
+[
+"simplyswords:netherite_spear"
+],
+[
+"minecraft:diamond"
+]
+]
+},
+{
+"result": "simplyswords:runic_scythe",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"simplyswords:runic_tablet"
+],
+[
+"simplyswords:netherite_scythe"
+],
+[
+"minecraft:diamond"
+]
+]
+},
+{
+"result": "simplyswords:runic_sai",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"simplyswords:runic_tablet"
+],
+[
+"simplyswords:netherite_sai"
+],
+[
+"minecraft:diamond"
+]
+]
+},
+{
+"result": "simplyswords:runic_rapier",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"simplyswords:runic_tablet"
+],
+[
+"simplyswords:netherite_rapier"
+],
+[
+"minecraft:diamond"
+]
+]
+},
+{
+"result": "simplyswords:runic_longsword",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"simplyswords:runic_tablet"
+],
+[
+"simplyswords:netherite_longsword"
+],
+[
+"minecraft:diamond"
+]
+]
+},
+{
+"result": "simplyswords:runic_katana",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"simplyswords:runic_tablet"
+],
+[
+"simplyswords:netherite_katana"
+],
+[
+"minecraft:diamond"
+]
+]
+},
+{
+"result": "simplyswords:runic_halberd",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"simplyswords:runic_tablet"
+],
+[
+"simplyswords:netherite_halberd"
+],
+[
+"minecraft:diamond"
+]
+]
+},
+{
+"result": "simplyswords:runic_greathammer",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"simplyswords:runic_tablet"
+],
+[
+"simplyswords:netherite_greathammer"
+],
+[
+"minecraft:diamond"
+]
+]
+},
+{
+"result": "simplyswords:runic_greataxe",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"simplyswords:runic_tablet"
+],
+[
+"simplyswords:netherite_greataxe"
+],
+[
+"minecraft:diamond"
+]
+]
+},
+{
+"result": "simplyswords:runic_glaive",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"simplyswords:runic_tablet"
+],
+[
+"simplyswords:netherite_glaive"
+],
+[
+"minecraft:diamond"
+]
+]
+},
+{
+"result": "simplyswords:runic_cutlass",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"simplyswords:runic_tablet"
+],
+[
+"simplyswords:netherite_cutlass"
+],
+[
+"minecraft:diamond"
+]
+]
+},
+{
+"result": "simplyswords:runic_claymore",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"simplyswords:runic_tablet"
+],
+[
+"simplyswords:netherite_claymore"
+],
+[
+"minecraft:diamond"
+]
+]
+},
+{
+"result": "simplyswords:runic_chakram",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"simplyswords:runic_tablet"
+],
+[
+"simplyswords:netherite_chakram"
+],
+[
+"minecraft:diamond"
+]
+]
+},
+{
+"result": "simplyswords:runic_warglaive",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"simplyswords:runic_tablet"
+],
+[
+"simplyswords:runic_warglaive"
+],
+[
+"minecraft:diamond"
+]
+]
+},
+{
+"result": "simplyswords:runic_twinblade",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"simplyswords:runic_tablet"
+],
+[
+"simplyswords:runic_twinblade"
+],
+[
+"minecraft:diamond"
+]
+]
+},
+{
+"result": "simplyswords:runic_spear",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"simplyswords:runic_tablet"
+],
+[
+"simplyswords:runic_spear"
+],
+[
+"minecraft:diamond"
+]
+]
+},
+{
+"result": "simplyswords:runic_scythe",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"simplyswords:runic_tablet"
+],
+[
+"simplyswords:runic_scythe"
+],
+[
+"minecraft:diamond"
+]
+]
+},
+{
+"result": "simplyswords:runic_sai",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"simplyswords:runic_tablet"
+],
+[
+"simplyswords:runic_sai"
+],
+[
+"minecraft:diamond"
+]
+]
+},
+{
+"result": "simplyswords:runic_rapier",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"simplyswords:runic_tablet"
+],
+[
+"simplyswords:runic_rapier"
+],
+[
+"minecraft:diamond"
+]
+]
+},
+{
+"result": "simplyswords:runic_longsword",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"simplyswords:runic_tablet"
+],
+[
+"simplyswords:runic_longsword"
+],
+[
+"minecraft:diamond"
+]
+]
+},
+{
+"result": "simplyswords:runic_katana",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"simplyswords:runic_tablet"
+],
+[
+"simplyswords:runic_katana"
+],
+[
+"minecraft:diamond"
+]
+]
+},
+{
+"result": "simplyswords:runic_halberd",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"simplyswords:runic_tablet"
+],
+[
+"simplyswords:runic_halberd"
+],
+[
+"minecraft:diamond"
+]
+]
+},
+{
+"result": "simplyswords:runic_greathammer",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"simplyswords:runic_tablet"
+],
+[
+"simplyswords:runic_greathammer"
+],
+[
+"minecraft:diamond"
+]
+]
+},
+{
+"result": "simplyswords:runic_greataxe",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"simplyswords:runic_tablet"
+],
+[
+"simplyswords:runic_greataxe"
+],
+[
+"minecraft:diamond"
+]
+]
+},
+{
+"result": "simplyswords:runic_glaive",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"simplyswords:runic_tablet"
+],
+[
+"simplyswords:runic_glaive"
+],
+[
+"minecraft:diamond"
+]
+]
+},
+{
+"result": "simplyswords:runic_cutlass",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"simplyswords:runic_tablet"
+],
+[
+"simplyswords:runic_cutlass"
+],
+[
+"minecraft:diamond"
+]
+]
+},
+{
+"result": "simplyswords:runic_claymore",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"simplyswords:runic_tablet"
+],
+[
+"simplyswords:runic_claymore"
+],
+[
+"minecraft:diamond"
+]
+]
+},
+{
+"result": "simplyswords:runic_chakram",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"simplyswords:runic_tablet"
+],
+[
+"simplyswords:runic_chakram"
+],
+[
+"minecraft:diamond"
+]
+]
+},
+{
+"result": "simplyswords:runefused_gem",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"simplyswords:runic_tablet"
+],
+[
+"simplyswords:runefused_gem"
+],
+[
+"minecraft:crying_obsidian"
+]
+]
+},
+{
+"result": "simplyswords:runefused_gem",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"simplyswords:runic_tablet"
+],
+[
+"simplyswords:empowered_remnant"
+],
+[
+"minecraft:crying_obsidian"
+]
+]
+},
+{
+"result": "simplyswords:netherite_warglaive",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"minecraft:netherite_upgrade_smithing_template"
+],
+[
+"simplyswords:diamond_warglaive"
+],
+[
+"minecraft:netherite_ingot"
+]
+]
+},
+{
+"result": "simplyswords:netherite_twinblade",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"minecraft:netherite_upgrade_smithing_template"
+],
+[
+"simplyswords:diamond_twinblade"
+],
+[
+"minecraft:netherite_ingot"
+]
+]
+},
+{
+"result": "simplyswords:netherite_spear",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"minecraft:netherite_upgrade_smithing_template"
+],
+[
+"simplyswords:diamond_spear"
+],
+[
+"minecraft:netherite_ingot"
+]
+]
+},
+{
+"result": "simplyswords:netherite_scythe",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"minecraft:netherite_upgrade_smithing_template"
+],
+[
+"simplyswords:diamond_scythe"
+],
+[
+"minecraft:netherite_ingot"
+]
+]
+},
+{
+"result": "simplyswords:netherite_sai",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"minecraft:netherite_upgrade_smithing_template"
+],
+[
+"simplyswords:diamond_sai"
+],
+[
+"minecraft:netherite_ingot"
+]
+]
+},
+{
+"result": "simplyswords:netherite_rapier",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"minecraft:netherite_upgrade_smithing_template"
+],
+[
+"simplyswords:diamond_rapier"
+],
+[
+"minecraft:netherite_ingot"
+]
+]
+},
+{
+"result": "simplyswords:netherite_longsword",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"minecraft:netherite_upgrade_smithing_template"
+],
+[
+"simplyswords:diamond_longsword"
+],
+[
+"minecraft:netherite_ingot"
+]
+]
+},
+{
+"result": "simplyswords:netherite_katana",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"minecraft:netherite_upgrade_smithing_template"
+],
+[
+"simplyswords:diamond_katana"
+],
+[
+"minecraft:netherite_ingot"
+]
+]
+},
+{
+"result": "simplyswords:netherite_halberd",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"minecraft:netherite_upgrade_smithing_template"
+],
+[
+"simplyswords:diamond_halberd"
+],
+[
+"minecraft:netherite_ingot"
+]
+]
+},
+{
+"result": "simplyswords:netherite_greathammer",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"minecraft:netherite_upgrade_smithing_template"
+],
+[
+"simplyswords:diamond_greathammer"
+],
+[
+"minecraft:netherite_ingot"
+]
+]
+},
+{
+"result": "simplyswords:netherite_greataxe",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"minecraft:netherite_upgrade_smithing_template"
+],
+[
+"simplyswords:diamond_greataxe"
+],
+[
+"minecraft:netherite_ingot"
+]
+]
+},
+{
+"result": "simplyswords:netherite_glaive",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"minecraft:netherite_upgrade_smithing_template"
+],
+[
+"simplyswords:diamond_glaive"
+],
+[
+"minecraft:netherite_ingot"
+]
+]
+},
+{
+"result": "simplyswords:netherite_cutlass",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"minecraft:netherite_upgrade_smithing_template"
+],
+[
+"simplyswords:diamond_cutlass"
+],
+[
+"minecraft:netherite_ingot"
+]
+]
+},
+{
+"result": "simplyswords:netherite_claymore",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"minecraft:netherite_upgrade_smithing_template"
+],
+[
+"simplyswords:diamond_claymore"
+],
+[
+"minecraft:netherite_ingot"
+]
+]
+},
+{
+"result": "simplyswords:netherite_chakram",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"minecraft:netherite_upgrade_smithing_template"
+],
+[
+"simplyswords:diamond_chakram"
+],
+[
+"minecraft:netherite_ingot"
+]
+]
+},
+{
+"result": "simplyswords:netherfused_gem",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"simplyswords:runic_tablet"
+],
+[
+"simplyswords:empowered_remnant"
+],
+[
+"minecraft:netherite_ingot"
+]
+]
+},
+{
+"result": "simplyswords:mythicmetals_compat/metallurgium/metallurgium_warglaive",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"mythicmetals:unobtainium_smithing_template"
+],
+[
+"simplyswords:netherite_warglaive"
+],
+[
+"mythicmetals:metallurgium_ingot"
+]
+]
+},
+{
+"result": "simplyswords:mythicmetals_compat/metallurgium/metallurgium_twinblade",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"mythicmetals:unobtainium_smithing_template"
+],
+[
+"simplyswords:netherite_twinblade"
+],
+[
+"mythicmetals:metallurgium_ingot"
+]
+]
+},
+{
+"result": "simplyswords:mythicmetals_compat/metallurgium/metallurgium_spear",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"mythicmetals:unobtainium_smithing_template"
+],
+[
+"simplyswords:netherite_spear"
+],
+[
+"mythicmetals:metallurgium_ingot"
+]
+]
+},
+{
+"result": "simplyswords:mythicmetals_compat/metallurgium/metallurgium_scythe",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"mythicmetals:unobtainium_smithing_template"
+],
+[
+"simplyswords:netherite_scythe"
+],
+[
+"mythicmetals:metallurgium_ingot"
+]
+]
+},
+{
+"result": "simplyswords:mythicmetals_compat/metallurgium/metallurgium_sai",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"mythicmetals:unobtainium_smithing_template"
+],
+[
+"simplyswords:netherite_sai"
+],
+[
+"mythicmetals:metallurgium_ingot"
+]
+]
+},
+{
+"result": "simplyswords:mythicmetals_compat/metallurgium/metallurgium_rapier",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"mythicmetals:unobtainium_smithing_template"
+],
+[
+"simplyswords:netherite_rapier"
+],
+[
+"mythicmetals:metallurgium_ingot"
+]
+]
+},
+{
+"result": "simplyswords:mythicmetals_compat/metallurgium/metallurgium_longsword",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"mythicmetals:unobtainium_smithing_template"
+],
+[
+"simplyswords:netherite_longsword"
+],
+[
+"mythicmetals:metallurgium_ingot"
+]
+]
+},
+{
+"result": "simplyswords:mythicmetals_compat/metallurgium/metallurgium_katana",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"mythicmetals:unobtainium_smithing_template"
+],
+[
+"simplyswords:netherite_katana"
+],
+[
+"mythicmetals:metallurgium_ingot"
+]
+]
+},
+{
+"result": "simplyswords:mythicmetals_compat/metallurgium/metallurgium_halberd",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"mythicmetals:unobtainium_smithing_template"
+],
+[
+"simplyswords:netherite_halberd"
+],
+[
+"mythicmetals:metallurgium_ingot"
+]
+]
+},
+{
+"result": "simplyswords:mythicmetals_compat/metallurgium/metallurgium_greathammer",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"mythicmetals:unobtainium_smithing_template"
+],
+[
+"simplyswords:netherite_greathammer"
+],
+[
+"mythicmetals:metallurgium_ingot"
+]
+]
+},
+{
+"result": "simplyswords:mythicmetals_compat/metallurgium/metallurgium_greataxe",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"mythicmetals:unobtainium_smithing_template"
+],
+[
+"simplyswords:netherite_greataxe"
+],
+[
+"mythicmetals:metallurgium_ingot"
+]
+]
+},
+{
+"result": "simplyswords:mythicmetals_compat/metallurgium/metallurgium_glaive",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"mythicmetals:unobtainium_smithing_template"
+],
+[
+"simplyswords:netherite_glaive"
+],
+[
+"mythicmetals:metallurgium_ingot"
+]
+]
+},
+{
+"result": "simplyswords:mythicmetals_compat/metallurgium/metallurgium_cutlass",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"mythicmetals:unobtainium_smithing_template"
+],
+[
+"simplyswords:netherite_cutlass"
+],
+[
+"mythicmetals:metallurgium_ingot"
+]
+]
+},
+{
+"result": "simplyswords:mythicmetals_compat/metallurgium/metallurgium_claymore",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"mythicmetals:unobtainium_smithing_template"
+],
+[
+"simplyswords:netherite_claymore"
+],
+[
+"mythicmetals:metallurgium_ingot"
+]
+]
+},
+{
+"result": "simplyswords:mythicmetals_compat/metallurgium/metallurgium_chakram",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"mythicmetals:unobtainium_smithing_template"
+],
+[
+"simplyswords:netherite_chakram"
+],
+[
+"mythicmetals:metallurgium_ingot"
+]
+]
+},
+{
+"result": "simplyswords:mythicmetals_compat/celestium/celestium_warglaive",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"mythicmetals:unobtainium_smithing_template"
+],
+[
+"simplyswords:diamond_warglaive"
+],
+[
+"mythicmetals:celestium_ingot"
+]
+]
+},
+{
+"result": "simplyswords:mythicmetals_compat/celestium/celestium_twinblade",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"mythicmetals:unobtainium_smithing_template"
+],
+[
+"simplyswords:diamond_twinblade"
+],
+[
+"mythicmetals:celestium_ingot"
+]
+]
+},
+{
+"result": "simplyswords:mythicmetals_compat/celestium/celestium_spear",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"mythicmetals:unobtainium_smithing_template"
+],
+[
+"simplyswords:diamond_spear"
+],
+[
+"mythicmetals:celestium_ingot"
+]
+]
+},
+{
+"result": "simplyswords:mythicmetals_compat/celestium/celestium_scythe",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"mythicmetals:unobtainium_smithing_template"
+],
+[
+"simplyswords:diamond_scythe"
+],
+[
+"mythicmetals:celestium_ingot"
+]
+]
+},
+{
+"result": "simplyswords:mythicmetals_compat/celestium/celestium_sai",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"mythicmetals:unobtainium_smithing_template"
+],
+[
+"simplyswords:diamond_sai"
+],
+[
+"mythicmetals:celestium_ingot"
+]
+]
+},
+{
+"result": "simplyswords:mythicmetals_compat/celestium/celestium_rapier",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"mythicmetals:unobtainium_smithing_template"
+],
+[
+"simplyswords:diamond_rapier"
+],
+[
+"mythicmetals:celestium_ingot"
+]
+]
+},
+{
+"result": "simplyswords:mythicmetals_compat/celestium/celestium_longsword",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"mythicmetals:unobtainium_smithing_template"
+],
+[
+"simplyswords:diamond_longsword"
+],
+[
+"mythicmetals:celestium_ingot"
+]
+]
+},
+{
+"result": "simplyswords:mythicmetals_compat/celestium/celestium_katana",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"mythicmetals:unobtainium_smithing_template"
+],
+[
+"simplyswords:diamond_katana"
+],
+[
+"mythicmetals:celestium_ingot"
+]
+]
+},
+{
+"result": "simplyswords:mythicmetals_compat/celestium/celestium_halberd",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"mythicmetals:unobtainium_smithing_template"
+],
+[
+"simplyswords:diamond_halberd"
+],
+[
+"mythicmetals:celestium_ingot"
+]
+]
+},
+{
+"result": "simplyswords:mythicmetals_compat/celestium/celestium_greathammer",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"mythicmetals:unobtainium_smithing_template"
+],
+[
+"simplyswords:diamond_greathammer"
+],
+[
+"mythicmetals:celestium_ingot"
+]
+]
+},
+{
+"result": "simplyswords:mythicmetals_compat/celestium/celestium_greataxe",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"mythicmetals:unobtainium_smithing_template"
+],
+[
+"simplyswords:diamond_greataxe"
+],
+[
+"mythicmetals:celestium_ingot"
+]
+]
+},
+{
+"result": "simplyswords:mythicmetals_compat/celestium/celestium_glaive",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"mythicmetals:unobtainium_smithing_template"
+],
+[
+"simplyswords:diamond_glaive"
+],
+[
+"mythicmetals:celestium_ingot"
+]
+]
+},
+{
+"result": "simplyswords:mythicmetals_compat/celestium/celestium_cutlass",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"mythicmetals:unobtainium_smithing_template"
+],
+[
+"simplyswords:diamond_cutlass"
+],
+[
+"mythicmetals:celestium_ingot"
+]
+]
+},
+{
+"result": "simplyswords:mythicmetals_compat/celestium/celestium_claymore",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"mythicmetals:unobtainium_smithing_template"
+],
+[
+"simplyswords:diamond_claymore"
+],
+[
+"mythicmetals:celestium_ingot"
+]
+]
+},
+{
+"result": "simplyswords:mythicmetals_compat/celestium/celestium_chakram",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"mythicmetals:unobtainium_smithing_template"
+],
+[
+"simplyswords:diamond_chakram"
+],
+[
+"mythicmetals:celestium_ingot"
+]
+]
+},
+{
+"result": "smc:chocolate_sword",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"smc:chocolate"
+],
+[
+"minecraft:wooden_sword"
+],
+[
+"smc:chocolate"
+]
+]
+},
+{
+"result": "smc:golden_carrot_pickaxe",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"minecraft:rabbit_hide"
+],
+[
+"smc:carrot_pickaxe"
+],
+[
+"minecraft:gold_ingot"
+]
+]
+},
+{
+"result": "smc:netherite_swiss_army_knife",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"minecraft:netherite_upgrade_smithing_template"
+],
+[
+"smc:diamond_swiss_army_knife"
+],
+[
+"minecraft:netherite_ingot"
+]
+]
+},
+{
+"result": "smc:perfrostite_axe",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"smc:perfrostite_upgrade_scroll"
+],
+[
+"minecraft:diamond_axe"
+],
+[
+"smc:perfrostite_ingot"
+]
+]
+},
+{
+"result": "smc:perfrostite_hoe",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"smc:perfrostite_upgrade_scroll"
+],
+[
+"minecraft:diamond_hoe"
+],
+[
+"smc:perfrostite_ingot"
+]
+]
+},
+{
+"result": "smc:perfrostite_pickaxe",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"smc:perfrostite_upgrade_scroll"
+],
+[
+"minecraft:diamond_pickaxe"
+],
+[
+"smc:perfrostite_ingot"
+]
+]
+},
+{
+"result": "smc:perfrostite_shovel",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"smc:perfrostite_upgrade_scroll"
+],
+[
+"minecraft:diamond_shovel"
+],
+[
+"smc:perfrostite_ingot"
+]
+]
+},
+{
+"result": "smc:perfrostite_sword",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"smc:perfrostite_upgrade_scroll"
+],
+[
+"minecraft:diamond_sword"
+],
+[
+"smc:perfrostite_ingot"
+]
+]
+},
+{
+"result": "smc:salt_fish_sword",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"minecraft:tide_armor_trim_smithing_template"
+],
+[
+"minecraft:iron_sword"
+],
+[
+"smc:salt_fish"
+]
+]
+},
+{
+"result": "terramity:conductite_axe",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"terramity:conductite_upgrade_smithing_template"
+],
+[
+"terramity:iridium_axe"
+],
+[
+"terramity:conductite"
+]
+]
+},
+{
+"result": "terramity:conductite_armor_boots",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"terramity:conductite_upgrade_smithing_template"
+],
+[
+"terramity:iridium_armor_boots"
+],
+[
+"terramity:conductite"
+]
+]
+},
+{
+"result": "terramity:conductite_armor_chestplate",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"terramity:conductite_upgrade_smithing_template"
+],
+[
+"terramity:iridium_armor_chestplate"
+],
+[
+"terramity:conductite"
+]
+]
+},
+{
+"result": "terramity:conductite_hoe",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"terramity:conductite_upgrade_smithing_template"
+],
+[
+"terramity:iridium_hoe"
+],
+[
+"terramity:conductite"
+]
+]
+},
+{
+"result": "terramity:conductite_armor_leggings",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"terramity:conductite_upgrade_smithing_template"
+],
+[
+"terramity:iridium_armor_leggings"
+],
+[
+"terramity:conductite"
+]
+]
+},
+{
+"result": "terramity:conductite_pickaxe",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"terramity:conductite_upgrade_smithing_template"
+],
+[
+"terramity:iridium_pickaxe"
+],
+[
+"terramity:conductite"
+]
+]
+},
+{
+"result": "terramity:conductite_scouter_helmet",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"terramity:conductite_upgrade_smithing_template"
+],
+[
+"terramity:iridium_armor_helmet"
+],
+[
+"terramity:conductite"
+]
+]
+},
+{
+"result": "terramity:conductite_shovel",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"terramity:conductite_upgrade_smithing_template"
+],
+[
+"terramity:iridium_shovel"
+],
+[
+"terramity:conductite"
+]
+]
+},
+{
+"result": "terramity:conductite_sword",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"terramity:conductite_upgrade_smithing_template"
+],
+[
+"terramity:iridium_sword"
+],
+[
+"terramity:conductite"
+]
+]
+},
+{
+"result": "terramity:cosmilite_axe",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"terramity:cosmilite_upgrade_smithing_template"
+],
+[
+"minecraft:netherite_axe"
+],
+[
+"terramity:cosmilite_ingot"
+]
+]
+},
+{
+"result": "terramity:cosmilite_armor_boots",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"terramity:cosmilite_upgrade_smithing_template"
+],
+[
+"minecraft:netherite_boots"
+],
+[
+"terramity:cosmilite_ingot"
+]
+]
+},
+{
+"result": "terramity:cosmilite_armor_chestplate",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"terramity:cosmilite_upgrade_smithing_template"
+],
+[
+"minecraft:netherite_chestplate"
+],
+[
+"terramity:cosmilite_ingot"
+]
+]
+},
+{
+"result": "terramity:cosmilite_hoe",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"terramity:cosmilite_upgrade_smithing_template"
+],
+[
+"minecraft:netherite_hoe"
+],
+[
+"terramity:cosmilite_ingot"
+]
+]
+},
+{
+"result": "terramity:cosmilite_armor_leggings",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"terramity:cosmilite_upgrade_smithing_template"
+],
+[
+"minecraft:netherite_leggings"
+],
+[
+"terramity:cosmilite_ingot"
+]
+]
+},
+{
+"result": "terramity:cosmilite_pickaxe",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"terramity:cosmilite_upgrade_smithing_template"
+],
+[
+"minecraft:netherite_pickaxe"
+],
+[
+"terramity:cosmilite_ingot"
+]
+]
+},
+{
+"result": "terramity:cosmilite_shovel",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"terramity:cosmilite_upgrade_smithing_template"
+],
+[
+"minecraft:netherite_shovel"
+],
+[
+"terramity:cosmilite_ingot"
+]
+]
+},
+{
+"result": "terramity:cosmilite_armor_helmet",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"terramity:cosmilite_upgrade_smithing_template"
+],
+[
+"minecraft:netherite_helmet"
+],
+[
+"terramity:cosmilite_ingot"
+]
+]
+},
+{
+"result": "terramity:cosmilite_sword",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"terramity:cosmilite_upgrade_smithing_template"
+],
+[
+"minecraft:netherite_sword"
+],
+[
+"terramity:cosmilite_ingot"
+]
+]
+},
+{
+"result": "terramity:dimlite_axe",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"terramity:dimlite_upgrade_smithing_template"
+],
+[
+"minecraft:netherite_axe"
+],
+[
+"terramity:dimlite_ingot"
+]
+]
+},
+{
+"result": "terramity:dimlite_boots",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"terramity:dimlite_upgrade_smithing_template"
+],
+[
+"minecraft:netherite_boots"
+],
+[
+"terramity:dimlite_ingot"
+]
+]
+},
+{
+"result": "terramity:dimlite_chestplate",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"terramity:dimlite_upgrade_smithing_template"
+],
+[
+"minecraft:netherite_chestplate"
+],
+[
+"terramity:dimlite_ingot"
+]
+]
+},
+{
+"result": "terramity:dimlite_helmet",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"terramity:dimlite_upgrade_smithing_template"
+],
+[
+"minecraft:netherite_helmet"
+],
+[
+"terramity:dimlite_ingot"
+]
+]
+},
+{
+"result": "terramity:dimlite_hoe",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"terramity:dimlite_upgrade_smithing_template"
+],
+[
+"minecraft:netherite_hoe"
+],
+[
+"terramity:dimlite_ingot"
+]
+]
+},
+{
+"result": "terramity:dimlite_leggings",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"terramity:dimlite_upgrade_smithing_template"
+],
+[
+"minecraft:netherite_leggings"
+],
+[
+"terramity:dimlite_ingot"
+]
+]
+},
+{
+"result": "terramity:dimlite_pickaxe",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"terramity:dimlite_upgrade_smithing_template"
+],
+[
+"minecraft:netherite_pickaxe"
+],
+[
+"terramity:dimlite_ingot"
+]
+]
+},
+{
+"result": "terramity:dimlite_shovel",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"terramity:dimlite_upgrade_smithing_template"
+],
+[
+"minecraft:netherite_shovel"
+],
+[
+"terramity:dimlite_ingot"
+]
+]
+},
+{
+"result": "terramity:dimlite_sword",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"terramity:dimlite_upgrade_smithing_template"
+],
+[
+"minecraft:netherite_sword"
+],
+[
+"terramity:dimlite_ingot"
+]
+]
+},
+{
+"result": "terramity:hellspec_axe",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"terramity:hellspec_upgrade_smithing_template"
+],
+[
+"terramity:iridium_axe"
+],
+[
+"terramity:hellspec_alloy"
+]
+]
+},
+{
+"result": "terramity:hellspec_boots",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"terramity:hellspec_upgrade_smithing_template"
+],
+[
+"terramity:iridium_armor_boots"
+],
+[
+"terramity:hellspec_alloy"
+]
+]
+},
+{
+"result": "terramity:hellspec_chestplate",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"terramity:hellspec_upgrade_smithing_template"
+],
+[
+"terramity:iridium_armor_chestplate"
+],
+[
+"terramity:hellspec_alloy"
+]
+]
+},
+{
+"result": "terramity:hellspec_helmet",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"terramity:hellspec_upgrade_smithing_template"
+],
+[
+"terramity:iridium_armor_helmet"
+],
+[
+"terramity:hellspec_alloy"
+]
+]
+},
+{
+"result": "terramity:hellspec_hoe",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"terramity:hellspec_upgrade_smithing_template"
+],
+[
+"terramity:iridium_hoe"
+],
+[
+"terramity:hellspec_alloy"
+]
+]
+},
+{
+"result": "terramity:hellspec_leggings",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"terramity:hellspec_upgrade_smithing_template"
+],
+[
+"terramity:iridium_armor_leggings"
+],
+[
+"terramity:hellspec_alloy"
+]
+]
+},
+{
+"result": "terramity:hellspec_pickaxe",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"terramity:hellspec_upgrade_smithing_template"
+],
+[
+"terramity:iridium_pickaxe"
+],
+[
+"terramity:hellspec_alloy"
+]
+]
+},
+{
+"result": "terramity:hellspec_shovel",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"terramity:hellspec_upgrade_smithing_template"
+],
+[
+"terramity:iridium_shovel"
+],
+[
+"terramity:hellspec_alloy"
+]
+]
+},
+{
+"result": "terramity:hellspec_sword",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"terramity:hellspec_upgrade_smithing_template"
+],
+[
+"terramity:iridium_sword"
+],
+[
+"terramity:hellspec_alloy"
+]
+]
+},
+{
+"result": "terramity:suppressed_advanced_pistol",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"terramity:advanced_gun_parts"
+],
+[
+"terramity:advanced_pistol"
+],
+[
+"minecraft:iron_ingot"
+]
+]
+},
+{
+"result": "terramity:virentium_axe",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"terramity:virentium_upgrade_smithing_template"
+],
+[
+"minecraft:netherite_axe"
+],
+[
+"terramity:virentium_alloy_ingot"
+]
+]
+},
+{
+"result": "terramity:virentium_armor_boots",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"terramity:virentium_upgrade_smithing_template"
+],
+[
+"minecraft:netherite_boots"
+],
+[
+"terramity:virentium_alloy_ingot"
+]
+]
+},
+{
+"result": "terramity:virentium_armor_chestplate",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"terramity:virentium_upgrade_smithing_template"
+],
+[
+"minecraft:netherite_chestplate"
+],
+[
+"terramity:virentium_alloy_ingot"
+]
+]
+},
+{
+"result": "terramity:virentium_armor_helmet",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"terramity:virentium_upgrade_smithing_template"
+],
+[
+"minecraft:netherite_helmet"
+],
+[
+"terramity:virentium_alloy_ingot"
+]
+]
+},
+{
+"result": "terramity:virentium_hoe",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"terramity:virentium_upgrade_smithing_template"
+],
+[
+"minecraft:netherite_hoe"
+],
+[
+"terramity:virentium_alloy_ingot"
+]
+]
+},
+{
+"result": "terramity:virentium_armor_leggings",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"terramity:virentium_upgrade_smithing_template"
+],
+[
+"minecraft:netherite_leggings"
+],
+[
+"terramity:virentium_alloy_ingot"
+]
+]
+},
+{
+"result": "terramity:virentium_pickaxe",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"terramity:virentium_upgrade_smithing_template"
+],
+[
+"minecraft:netherite_pickaxe"
+],
+[
+"terramity:virentium_alloy_ingot"
+]
+]
+},
+{
+"result": "terramity:virentium_shovel",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"terramity:virentium_upgrade_smithing_template"
+],
+[
+"minecraft:netherite_shovel"
+],
+[
+"terramity:virentium_alloy_ingot"
+]
+]
+},
+{
+"result": "terramity:virentium_sword",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"terramity:virentium_upgrade_smithing_template"
+],
+[
+"minecraft:netherite_sword"
+],
+[
+"terramity:virentium_alloy_ingot"
+]
+]
+},
+{
+"result": "terramity:void_axe",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"terramity:void_upgrade_smithing_template"
+],
+[
+"terramity:iridium_axe"
+],
+[
+"terramity:void_alloy"
+]
+]
+},
+{
+"result": "terramity:void_mage_boots",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"terramity:void_upgrade_smithing_template"
+],
+[
+"terramity:iridium_armor_boots"
+],
+[
+"terramity:void_alloy"
+]
+]
+},
+{
+"result": "terramity:void_mage_chestplate",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"terramity:void_upgrade_smithing_template"
+],
+[
+"terramity:iridium_armor_chestplate"
+],
+[
+"terramity:void_alloy"
+]
+]
+},
+{
+"result": "terramity:void_mage_helmet",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"terramity:void_upgrade_smithing_template"
+],
+[
+"terramity:iridium_armor_helmet"
+],
+[
+"terramity:void_alloy"
+]
+]
+},
+{
+"result": "terramity:void_hoe",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"terramity:void_upgrade_smithing_template"
+],
+[
+"terramity:iridium_hoe"
+],
+[
+"terramity:void_alloy"
+]
+]
+},
+{
+"result": "terramity:void_mage_leggings",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"terramity:void_upgrade_smithing_template"
+],
+[
+"terramity:iridium_armor_leggings"
+],
+[
+"terramity:void_alloy"
+]
+]
+},
+{
+"result": "terramity:void_pickaxe",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"terramity:void_upgrade_smithing_template"
+],
+[
+"terramity:iridium_pickaxe"
+],
+[
+"terramity:void_alloy"
+]
+]
+},
+{
+"result": "terramity:void_shovel",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"terramity:void_upgrade_smithing_template"
+],
+[
+"terramity:iridium_shovel"
+],
+[
+"terramity:void_alloy"
+]
+]
+},
+{
+"result": "terramity:void_sword",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"terramity:void_upgrade_smithing_template"
+],
+[
+"terramity:iridium_sword"
+],
+[
+"terramity:void_alloy"
+]
+]
+},
+{
+"result": "trailandtales_delight:cherry_iron_knife",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"trailandtales_delight:cherry_petal"
+],
+[
+"farmersdelight:iron_knife"
+],
+[
+"trailandtales_delight:cherry_petal"
+]
+]
+},
+{
+"result": "trailandtales_delight:sniffer_eggshell_knife",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"farmersdelight:rope"
+],
+[
+"farmersdelight:iron_knife"
+],
+[
+"trailandtales_delight:sniffer_eggshell"
+]
+]
+},
+{
+"result": "twilightdelight:teardrop_sword",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"minecraft:netherite_upgrade_smithing_template"
+],
+[
+"twilightforest:fiery_sword"
+],
+[
+"twilightdelight:experiment_110"
+]
+]
+},
+{
+"result": "ubesdelight:rolling_pin_netherite",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"minecraft:netherite_upgrade_smithing_template"
+],
+[
+"ubesdelight:rolling_pin_diamond"
+]
+]
+},
+{
+"result": "ultramarine:blue_and_white_porcelain_axe",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"ultramarine:blue_and_white_porcelain_upgrade_smithing_template"
+],
+[
+"minecraft:golden_axe"
+],
+[
+"ultramarine:blue_and_white_porcelain_piece"
+]
+]
+},
+{
+"result": "ultramarine:blue_and_white_porcelain_pickaxe",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"ultramarine:blue_and_white_porcelain_upgrade_smithing_template"
+],
+[
+"minecraft:golden_pickaxe"
+],
+[
+"ultramarine:blue_and_white_porcelain_piece"
+]
+]
+},
+{
+"result": "ultramarine:blue_and_white_porcelain_shovel",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"ultramarine:blue_and_white_porcelain_upgrade_smithing_template"
+],
+[
+"minecraft:golden_shovel"
+],
+[
+"ultramarine:blue_and_white_porcelain_piece"
+]
+]
+},
+{
+"result": "ultramarine:blue_and_white_porcelain_sword",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"ultramarine:blue_and_white_porcelain_upgrade_smithing_template"
+],
+[
+"minecraft:golden_sword"
+],
+[
+"ultramarine:blue_and_white_porcelain_piece"
+]
+]
+},
+{
+"result": "undergardendelight:forgotten_knife",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"undergarden:forgotten_upgrade_smithing_template"
+],
+[
+"undergardendelight:cloggrum_knife"
+],
+[
+"undergarden:forgotten_ingot"
+]
+]
+},
+{
+"result": "unusualend:music_disc_endstone_golem_theme",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"netherexp:music_disc_cricket",
+"netherexp:music_disc_buckshot_wonderland",
+"cataclysm:music_disc_netherite_monstrosity",
+"cataclysm:music_disc_ender_guardian",
+"cataclysm:music_disc_ignis",
+"cataclysm:music_disc_the_harbinger"
+],
+[
+"unusualend:golem_orb"
+]
+]
+},
+{
+"result": "unusualend:pearlescent_axe",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"unusualend:pearlescent_upgrade_smithing_template"
+],
+[
+"minecraft:diamond_axe"
+],
+[
+"unusualend:pearlescent_ingot"
+]
+]
+},
+{
+"result": "unusualend:pearlescent_hoe",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"unusualend:pearlescent_upgrade_smithing_template"
+],
+[
+"minecraft:diamond_hoe"
+],
+[
+"unusualend:pearlescent_ingot"
+]
+]
+},
+{
+"result": "unusualend:pearlescent_pickaxe",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"unusualend:pearlescent_upgrade_smithing_template"
+],
+[
+"minecraft:diamond_pickaxe"
+],
+[
+"unusualend:pearlescent_ingot"
+]
+]
+},
+{
+"result": "unusualend:pearlescent_shovel",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"unusualend:pearlescent_upgrade_smithing_template"
+],
+[
+"minecraft:diamond_shovel"
+],
+[
+"unusualend:pearlescent_ingot"
+]
+]
+},
+{
+"result": "unusualend:pearlescent_sword",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"unusualend:pearlescent_upgrade_smithing_template"
+],
+[
+"minecraft:diamond_sword"
+],
+[
+"unusualend:pearlescent_ingot"
+]
+]
+},
+{
+"result": "xiangcaomengjia:netherite_selling_bin",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"minecraft:netherite_upgrade_smithing_template"
+],
+[
+"xiangcaomengjia:diamond_selling_bin"
+],
+[
+"minecraft:netherite_ingot"
+]
+]
+},
+{
+"result": "youkaishomecoming:black_tea_leaves",
+"count": 1,
+"station": "youkaishomecoming:fermentation",
+"ingredients": [
+[
+"youkaishomecoming:white_tea_leaves"
+]
+]
+},
+{
+"result": "youkaishomecoming:california_roll",
+"count": 1,
+"station": "youkaishomecoming:cuisine",
+"ingredients": [
+[
+"youkaishomecoming:california"
+],
+[
+"youkaishomecoming:mayonnaise_bottle"
+],
+[
+"youkaishomecoming:cucumber_slice"
+],
+[
+"youkaishomecoming:tamagoyaki_slice"
+],
+[
+"youkaishomecoming:imitation_crab"
+]
+]
+},
+{
+"result": "farmersdelight:cod_roll",
+"count": 2,
+"station": "youkaishomecoming:cuisine",
+"ingredients": [
+[
+"youkaishomecoming:sushi"
+],
+[
+"minecraft:cod",
+"farmersdelight:cod_slice",
+"aquaculture:atlantic_cod"
+]
+]
+},
+{
+"result": "youkaishomecoming:dark_tea_leaves",
+"count": 1,
+"station": "youkaishomecoming:fermentation",
+"ingredients": [
+[
+"youkaishomecoming:green_tea_leaves"
+]
+]
+},
+{
+"result": "youkaishomecoming:egg_futomaki",
+"count": 1,
+"station": "youkaishomecoming:cuisine",
+"ingredients": [
+[
+"youkaishomecoming:futomaki"
+],
+[
+"youkaishomecoming:soy_sauce_bottle"
+],
+[
+"youkaishomecoming:tamagoyaki_slice"
+],
+[
+"youkaishomecoming:tamagoyaki_slice"
+],
+[
+"youkaishomecoming:tamagoyaki_slice"
+]
+]
+},
+{
+"result": "youkaishomecoming:egg_nigiri",
+"count": 2,
+"station": "youkaishomecoming:cuisine",
+"ingredients": [
+[
+"youkaishomecoming:sushi"
+],
+[
+"youkaishomecoming:tamagoyaki"
+],
+[
+"minecraft:dried_kelp"
+]
+]
+},
+{
+"result": "youkaishomecoming:flesh_roll",
+"count": 2,
+"station": "youkaishomecoming:cuisine",
+"ingredients": [
+[
+"youkaishomecoming:sushi"
+],
+[
+"youkaishomecoming:flesh",
+"youkaishomecoming:flesh_slice"
+],
+[
+"minecraft:dried_kelp"
+]
+]
+},
+{
+"result": "youkaishomecoming:higan_soup",
+"count": 1,
+"station": "youkaishomecoming:pot_cooking",
+"ingredients": [
+[
+"minecraft:soul_sand"
+],
+[
+"crockpot:asparagus",
+"culturaldelights:corn_cob",
+"hauntedharvest:corn",
+"crockpot:corn",
+"crockpot:eggplant",
+"dumplings_delight:eggplant"
+]
+]
+},
+{
+"result": "youkaishomecoming:hokkaido_salmon_hotpot",
+"count": 1,
+"station": "youkaishomecoming:pot_cooking",
+"ingredients": [
+[
+"youkaishomecoming:soybean"
+],
+[
+"youkaishomecoming:tofu"
+],
+[
+"minecraft:kelp"
+],
+[
+"minecraft:carrot"
+],
+[
+"minecraft:potato"
+],
+[
+"minecraft:brown_mushroom"
+],
+[
+"farmersdelight:cabbage",
+"farmersdelight:cabbage_leaf",
+"netherexp:cerebrage"
+],
+[
+"crockpot:onion",
+"biomeswevegone:oddion_bulb",
+"some_assembly_required:sliced_onion",
+"farmersdelight:onion",
+"onion_onion:onion_slice"
+],
+[
+"minecraft:salmon",
+"farmersdelight:salmon_slice",
+"aquaculture:pink_salmon",
+"aquaculture:rainbow_trout",
+"aquaculture:brown_trout"
+]
+]
+},
+{
+"result": "youkaishomecoming:kappa_maki",
+"count": 1,
+"station": "youkaishomecoming:cuisine",
+"ingredients": [
+[
+"youkaishomecoming:hosomaki"
+],
+[
+"youkaishomecoming:soy_sauce_bottle"
+],
+[
+"youkaishomecoming:cucumber_slice"
+]
+]
+},
+{
+"result": "farmersdelight:kelp_roll",
+"count": 1,
+"station": "youkaishomecoming:cuisine",
+"ingredients": [
+[
+"youkaishomecoming:hosomaki"
+],
+[
+"minecraft:carrot"
+]
+]
+},
+{
+"result": "youkaishomecoming:lorelei_nigiri",
+"count": 2,
+"station": "youkaishomecoming:cuisine",
+"ingredients": [
+[
+"youkaishomecoming:sushi"
+],
+[
+"youkaishomecoming:kabayaki"
+],
+[
+"minecraft:dried_kelp"
+]
+]
+},
+{
+"result": "youkaishomecoming:nattou",
+"count": 1,
+"station": "youkaishomecoming:fermentation",
+"ingredients": [
+[
+"youkaishomecoming:soybean"
+],
+[
+"youkaishomecoming:soybean"
+],
+[
+"youkaishomecoming:soybean"
+],
+[
+"youkaishomecoming:soybean"
+],
+[
+"youkaishomecoming:soybean"
+],
+[
+"youkaishomecoming:soybean"
+],
+[
+"farmersdelight:straw"
+]
+]
+},
+{
+"result": "youkaishomecoming:nattou",
+"count": 1,
+"station": "youkaishomecoming:fermentation",
+"ingredients": [
+[
+"youkaishomecoming:soybean"
+],
+[
+"youkaishomecoming:soybean"
+],
+[
+"youkaishomecoming:soybean"
+],
+[
+"youkaishomecoming:soybean"
+],
+[
+"youkaishomecoming:soybean"
+],
+[
+"youkaishomecoming:soybean"
+],
+[
+"farmersdelight:straw"
+]
+]
+},
+{
+"result": "youkaishomecoming:nattou",
+"count": 1,
+"station": "youkaishomecoming:fermentation",
+"ingredients": [
+[
+"youkaishomecoming:soybean"
+],
+[
+"youkaishomecoming:soybean"
+],
+[
+"youkaishomecoming:soybean"
+],
+[
+"youkaishomecoming:soybean"
+],
+[
+"youkaishomecoming:soybean"
+],
+[
+"youkaishomecoming:soybean"
+],
+[
+"farmersdelight:straw"
+]
+]
+},
+{
+"result": "youkaishomecoming:nattou",
+"count": 1,
+"station": "youkaishomecoming:fermentation",
+"ingredients": [
+[
+"youkaishomecoming:soybean"
+],
+[
+"youkaishomecoming:soybean"
+],
+[
+"youkaishomecoming:soybean"
+],
+[
+"youkaishomecoming:soybean"
+],
+[
+"youkaishomecoming:soybean"
+],
+[
+"youkaishomecoming:soybean"
+],
+[
+"farmersdelight:straw"
+]
+]
+},
+{
+"result": "youkaishomecoming:nattou",
+"count": 1,
+"station": "youkaishomecoming:fermentation",
+"ingredients": [
+[
+"youkaishomecoming:soybean"
+],
+[
+"youkaishomecoming:soybean"
+],
+[
+"youkaishomecoming:soybean"
+],
+[
+"youkaishomecoming:soybean"
+],
+[
+"youkaishomecoming:soybean"
+],
+[
+"youkaishomecoming:soybean"
+],
+[
+"farmersdelight:straw"
+]
+]
+},
+{
+"result": "youkaishomecoming:nattou",
+"count": 1,
+"station": "youkaishomecoming:fermentation",
+"ingredients": [
+[
+"youkaishomecoming:soybean"
+],
+[
+"youkaishomecoming:soybean"
+],
+[
+"youkaishomecoming:soybean"
+],
+[
+"youkaishomecoming:soybean"
+],
+[
+"youkaishomecoming:soybean"
+],
+[
+"youkaishomecoming:soybean"
+],
+[
+"farmersdelight:straw"
+]
+]
+},
+{
+"result": "youkaishomecoming:nattou_gunkan",
+"count": 2,
+"station": "youkaishomecoming:cuisine",
+"ingredients": [
+[
+"youkaishomecoming:gunkan"
+],
+[
+"youkaishomecoming:nattou"
+]
+]
+},
+{
+"result": "youkaishomecoming:otoro_nigiri",
+"count": 2,
+"station": "youkaishomecoming:cuisine",
+"ingredients": [
+[
+"youkaishomecoming:sushi"
+],
+[
+"youkaishomecoming:otoro"
+]
+]
+},
+{
+"result": "youkaishomecoming:pot_of_borscht",
+"count": 1,
+"station": "youkaishomecoming:pot_cooking",
+"ingredients": [
+[
+"youkaishomecoming:bowl_of_cream"
+],
+[
+"minecraft:beetroot"
+],
+[
+"minecraft:beetroot"
+],
+[
+"minecraft:beetroot"
+],
+[
+"crockpot:tomato",
+"some_assembly_required:tomato_slices",
+"farmersdelight:tomato",
+"kaleidoscope_cookery:tomato"
+],
+[
+"crockpot:tomato",
+"some_assembly_required:tomato_slices",
+"farmersdelight:tomato",
+"kaleidoscope_cookery:tomato"
+],
+[
+"minecraft:potato"
+],
+[
+"crockpot:onion",
+"biomeswevegone:oddion_bulb",
+"some_assembly_required:sliced_onion",
+"farmersdelight:onion",
+"onion_onion:onion_slice"
+],
+[
+"minecraft:beef",
+"farmersdelight:minced_beef",
+"alexsmobsdelight:raw_bison_meat",
+"alexsmobsdelight:raw_bison_meat_cubes",
+"immortalers_delight:raw_sniffer_steak",
+"immortalers_delight:raw_sniffer_slice"
+]
+]
+},
+{
+"result": "youkaishomecoming:pot_of_cod_stew",
+"count": 1,
+"station": "youkaishomecoming:pot_cooking",
+"ingredients": [
+[
+"minecraft:cod",
+"farmersdelight:cod_slice",
+"aquaculture:atlantic_cod"
+],
+[
+"crockpot:parrot_egg_red_blue",
+"crockpot:parrot_egg_blue",
+"crockpot:parrot_egg_green",
+"crockpot:parrot_egg_yellow_blue",
+"crockpot:parrot_egg_gray",
+"minecraft:turtle_egg"
+],
+[
+"crockpot:tomato",
+"some_assembly_required:tomato_slices",
+"farmersdelight:tomato",
+"kaleidoscope_cookery:tomato"
+],
+[
+"minecraft:potato"
+]
+]
+},
+{
+"result": "youkaishomecoming:pot_of_han_palace",
+"count": 1,
+"station": "youkaishomecoming:pot_cooking",
+"ingredients": [
+[
+"youkaishomecoming:tofu"
+],
+[
+"youkaishomecoming:tofu"
+],
+[
+"youkaishomecoming:raw_lamprey"
+]
+]
+},
+{
+"result": "youkaishomecoming:pot_of_miso_soup",
+"count": 1,
+"station": "youkaishomecoming:pot_cooking",
+"ingredients": [
+[
+"youkaishomecoming:soybean"
+],
+[
+"youkaishomecoming:tofu"
+],
+[
+"youkaishomecoming:tofu"
+],
+[
+"youkaishomecoming:tofu"
+],
+[
+"minecraft:dried_kelp"
+],
+[
+"minecraft:dried_kelp"
+],
+[
+"minecraft:brown_mushroom"
+]
+]
+},
+{
+"result": "youkaishomecoming:pot_of_mushroom_soup",
+"count": 1,
+"station": "youkaishomecoming:pot_cooking",
+"ingredients": [
+[
+"youkaishomecoming:bowl_of_cream"
+],
+[
+"minecraft:brown_mushroom"
+],
+[
+"minecraft:brown_mushroom"
+],
+[
+"minecraft:brown_mushroom"
+],
+[
+"crockpot:onion",
+"biomeswevegone:oddion_bulb",
+"some_assembly_required:sliced_onion",
+"farmersdelight:onion",
+"onion_onion:onion_slice"
+]
+]
+},
+{
+"result": "youkaishomecoming:pot_of_potato_soup",
+"count": 1,
+"station": "youkaishomecoming:pot_cooking",
+"ingredients": [
+[
+"youkaishomecoming:bowl_of_cream"
+],
+[
+"minecraft:potato"
+],
+[
+"minecraft:potato"
+],
+[
+"minecraft:potato"
+],
+[
+"minecraft:porkchop",
+"farmersdelight:bacon",
+"mynethersdelight:hoglin_sausage",
+"mynethersdelight:hoglin_loin",
+"nethersdelight:hoglin_loin",
+"alexsmobsdelight:raw_tusklin_meat"
+],
+[
+"crockpot:onion",
+"biomeswevegone:oddion_bulb",
+"some_assembly_required:sliced_onion",
+"farmersdelight:onion",
+"onion_onion:onion_slice"
+]
+]
+},
+{
+"result": "youkaishomecoming:pot_of_power_soup",
+"count": 1,
+"station": "youkaishomecoming:pot_cooking",
+"ingredients": [
+[
+"youkaishomecoming:soybean"
+],
+[
+"youkaishomecoming:raw_boarchop",
+"youkaishomecoming:raw_boarchop_bits"
+],
+[
+"delightful:venison_chops",
+"abnormals_delight:venison_shanks",
+"twilightdelight:raw_venison_rib",
+"environmental:venison",
+"naturalist:venison",
+"twilightforest:raw_venison"
+],
+[
+"minecraft:kelp"
+],
+[
+"minecraft:carrot"
+],
+[
+"crockpot:tomato",
+"some_assembly_required:tomato_slices",
+"farmersdelight:tomato",
+"kaleidoscope_cookery:tomato"
+],
+[
+"farmersdelight:cabbage",
+"farmersdelight:cabbage_leaf",
+"netherexp:cerebrage"
+],
+[
+"crockpot:onion",
+"biomeswevegone:oddion_bulb",
+"some_assembly_required:sliced_onion",
+"farmersdelight:onion",
+"onion_onion:onion_slice"
+]
+]
+},
+{
+"result": "youkaishomecoming:pot_of_seafood_miso_soup",
+"count": 1,
+"station": "youkaishomecoming:pot_cooking",
+"ingredients": [
+[
+"youkaishomecoming:soybean"
+],
+[
+"youkaishomecoming:tofu"
+],
+[
+"youkaishomecoming:tofu"
+],
+[
+"minecraft:dried_kelp"
+],
+[
+"minecraft:dried_kelp"
+],
+[
+"minecraft:brown_mushroom"
+],
+[
+"crockpot:onion",
+"biomeswevegone:oddion_bulb",
+"some_assembly_required:sliced_onion",
+"farmersdelight:onion",
+"onion_onion:onion_slice"
+],
+[
+"minecraft:salmon",
+"farmersdelight:salmon_slice",
+"aquaculture:pink_salmon",
+"aquaculture:rainbow_trout",
+"aquaculture:brown_trout"
+],
+[
+"minecraft:salmon",
+"farmersdelight:salmon_slice",
+"aquaculture:pink_salmon",
+"aquaculture:rainbow_trout",
+"aquaculture:brown_trout"
+]
+]
+},
+{
+"result": "youkaishomecoming:pot_of_shirayuki",
+"count": 1,
+"station": "youkaishomecoming:pot_cooking",
+"ingredients": [
+[
+"youkaishomecoming:tofu"
+],
+[
+"minecraft:kelp"
+],
+[
+"minecraft:beetroot",
+"some_assembly_required:chopped_beetroot",
+"minecraft:carrot",
+"some_assembly_required:chopped_carrot",
+"minecraft:potato",
+"moredelight:diced_potatoes"
+],
+[
+"minecraft:pufferfish"
+],
+[
+"youkaishomecoming:raw_lamprey",
+"youkaishomecoming:raw_lamprey_fillet"
+]
+]
+},
+{
+"result": "youkaishomecoming:pot_of_tofu_crab_stew",
+"count": 1,
+"station": "youkaishomecoming:pot_cooking",
+"ingredients": [
+[
+"youkaishomecoming:tofu"
+],
+[
+"youkaishomecoming:crab_meat"
+],
+[
+"youkaishomecoming:crab"
+]
+]
+},
+{
+"result": "youkaishomecoming:rainbow_futomaki",
+"count": 1,
+"station": "youkaishomecoming:cuisine",
+"ingredients": [
+[
+"youkaishomecoming:futomaki"
+],
+[
+"youkaishomecoming:soy_sauce_bottle"
+],
+[
+"youkaishomecoming:cucumber_slice"
+],
+[
+"minecraft:carrot",
+"minecraft:beetroot"
+],
+[
+"youkaishomecoming:tamagoyaki_slice"
+],
+[
+"youkaishomecoming:imitation_crab"
+],
+[
+"minecraft:salmon",
+"farmersdelight:salmon_slice",
+"aquaculture:pink_salmon",
+"aquaculture:rainbow_trout",
+"aquaculture:brown_trout"
+]
+]
+},
+{
+"result": "youkaishomecoming:rainbow_roll",
+"count": 1,
+"station": "youkaishomecoming:cuisine",
+"ingredients": [
+[
+"youkaishomecoming:california_roll"
+],
+[
+"youkaishomecoming:crab_roe"
+],
+[
+"minecraft:salmon",
+"farmersdelight:salmon_slice",
+"aquaculture:pink_salmon",
+"aquaculture:rainbow_trout",
+"aquaculture:brown_trout"
+],
+[
+"minecraft:cod",
+"farmersdelight:cod_slice",
+"aquaculture:atlantic_cod"
+],
+[
+"spawn:tuna_chunk",
+"aquaculture:tuna",
+"youkaishomecoming:raw_tuna",
+"youkaishomecoming:raw_tuna_slice"
+]
+]
+},
+{
+"result": "youkaishomecoming:raw_kaguya_hime",
+"count": 1,
+"station": "youkaishomecoming:cuisine",
+"ingredients": [
+[
+"youkaishomecoming:kaguya_hime"
+]
+]
+},
+{
+"result": "youkaishomecoming:raw_rice_powder_pork",
+"count": 1,
+"station": "youkaishomecoming:cuisine",
+"ingredients": [
+[
+"youkaishomecoming:rice_powder_pork"
+]
+]
+},
+{
+"result": "youkaishomecoming:raw_tutu_congee",
+"count": 1,
+"station": "youkaishomecoming:cuisine",
+"ingredients": [
+[
+"youkaishomecoming:tutu_congee"
+]
+]
+},
+{
+"result": "youkaishomecoming:roe_california_roll",
+"count": 1,
+"station": "youkaishomecoming:cuisine",
+"ingredients": [
+[
+"youkaishomecoming:california_roll"
+],
+[
+"youkaishomecoming:crab_roe"
+]
+]
+},
+{
+"result": "youkaishomecoming:salmon_futomaki",
+"count": 1,
+"station": "youkaishomecoming:cuisine",
+"ingredients": [
+[
+"youkaishomecoming:futomaki"
+],
+[
+"youkaishomecoming:soy_sauce_bottle"
+],
+[
+"youkaishomecoming:cucumber_slice"
+],
+[
+"minecraft:carrot",
+"minecraft:beetroot"
+],
+[
+"youkaishomecoming:imitation_crab"
+],
+[
+"minecraft:salmon",
+"farmersdelight:salmon_slice",
+"aquaculture:pink_salmon",
+"aquaculture:rainbow_trout",
+"aquaculture:brown_trout"
+]
+]
+},
+{
+"result": "youkaishomecoming:salmon_lover_roll",
+"count": 1,
+"station": "youkaishomecoming:cuisine",
+"ingredients": [
+[
+"youkaishomecoming:california_roll"
+],
+[
+"youkaishomecoming:crab_roe"
+],
+[
+"minecraft:salmon",
+"farmersdelight:salmon_slice",
+"aquaculture:pink_salmon",
+"aquaculture:rainbow_trout",
+"aquaculture:brown_trout"
+],
+[
+"minecraft:salmon",
+"farmersdelight:salmon_slice",
+"aquaculture:pink_salmon",
+"aquaculture:rainbow_trout",
+"aquaculture:brown_trout"
+],
+[
+"minecraft:salmon",
+"farmersdelight:salmon_slice",
+"aquaculture:pink_salmon",
+"aquaculture:rainbow_trout",
+"aquaculture:brown_trout"
+]
+]
+},
+{
+"result": "farmersdelight:salmon_roll",
+"count": 2,
+"station": "youkaishomecoming:cuisine",
+"ingredients": [
+[
+"youkaishomecoming:sushi"
+],
+[
+"minecraft:salmon",
+"farmersdelight:salmon_slice",
+"aquaculture:pink_salmon",
+"aquaculture:rainbow_trout",
+"aquaculture:brown_trout"
+]
+]
+},
+{
+"result": "youkaishomecoming:seagrass_gunkan",
+"count": 2,
+"station": "youkaishomecoming:cuisine",
+"ingredients": [
+[
+"youkaishomecoming:gunkan"
+],
+[
+"minecraft:seagrass"
+]
+]
+},
+{
+"result": "youkaishomecoming:shinnko_maki",
+"count": 1,
+"station": "youkaishomecoming:cuisine",
+"ingredients": [
+[
+"youkaishomecoming:hosomaki"
+],
+[
+"youkaishomecoming:soy_sauce_bottle"
+],
+[
+"minecraft:beetroot"
+]
+]
+},
+{
+"result": "youkaishomecoming:signature_mushroom_stew",
+"count": 1,
+"station": "youkaishomecoming:pot_cooking",
+"ingredients": [
+[
+"minecraft:red_mushroom"
+],
+[
+"minecraft:brown_mushroom"
+],
+[
+"delighto_flight:clear_cloudshroom",
+"delighto_flight:rainy_cloudshroom",
+"delighto_flight:thunder_cloudshroom",
+"biomeswevegone:green_mushroom",
+"biomeswevegone:weeping_milkcap",
+"biomeswevegone:wood_blewit"
+]
+]
+},
+{
+"result": "youkaishomecoming:tekka_maki",
+"count": 1,
+"station": "youkaishomecoming:cuisine",
+"ingredients": [
+[
+"youkaishomecoming:hosomaki"
+],
+[
+"youkaishomecoming:soy_sauce_bottle"
+],
+[
+"spawn:tuna_chunk",
+"aquaculture:tuna",
+"youkaishomecoming:raw_tuna",
+"youkaishomecoming:raw_tuna_slice"
+]
+]
+},
+{
+"result": "youkaishomecoming:tobiko_gunkan",
+"count": 2,
+"station": "youkaishomecoming:cuisine",
+"ingredients": [
+[
+"youkaishomecoming:gunkan"
+],
+[
+"youkaishomecoming:roe"
+]
+]
+},
+{
+"result": "youkaishomecoming:tuna_nigiri",
+"count": 2,
+"station": "youkaishomecoming:cuisine",
+"ingredients": [
+[
+"youkaishomecoming:sushi"
+],
+[
+"spawn:tuna_chunk",
+"aquaculture:tuna",
+"youkaishomecoming:raw_tuna",
+"youkaishomecoming:raw_tuna_slice"
+]
+]
+},
+{
+"result": "youkaishomecoming:volcano_roll",
+"count": 1,
+"station": "youkaishomecoming:cuisine",
+"ingredients": [
+[
+"youkaishomecoming:california_roll"
+],
+[
+"youkaishomecoming:soy_sauce_bottle"
+],
+[
+"spawn:tuna_chunk",
+"aquaculture:tuna",
+"youkaishomecoming:raw_tuna",
+"youkaishomecoming:raw_tuna_slice"
+],
+[
+"youkaishomecoming:otoro"
+],
+[
+"spawn:tuna_chunk",
+"aquaculture:tuna",
+"youkaishomecoming:raw_tuna",
+"youkaishomecoming:raw_tuna_slice"
+]
+]
+},
+{
+"result": "youkaishomecoming:pot_of_tofu_crab_stew",
+"count": 1,
+"station": "youkaishomecoming:pot_cooking",
+"ingredients": [
+[
+"youkaishomecoming:tofu"
+],
+[
+"youkaishomecoming:crab_meat"
+],
+[
+"crabbersdelight:crab"
+]
+]
+},
+{
+"result": "composite_material:allay_steel_sword_reinforced",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"extrameat:allay_goop"
+],
+[
+"composite_material:allay_steel_sword"
+],
+[
+"minecraft:nether_star"
+]
+]
+},
+{
+"result": "composite_material:obsidian_sword_reinforced",
+"count": 1,
+"station": "minecraft:smithing",
+"ingredients": [
+[
+"composite_material:evolutium"
+],
+[
+"composite_material:obsidian_sword"
+],
+[
+"dragonloot:dragon_scale"
+]
+]
+}
+]

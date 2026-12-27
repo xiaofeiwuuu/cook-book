@@ -1,0 +1,242 @@
+{
+"minecraft:acacia_leaves": [
+"biomes:savanna,savanna_plateau,windswept_savanna"
+],
+"minecraft:acacia_log": [
+"biomes:savanna,savanna_plateau,windswept_savanna"
+],
+"minecraft:acacia_sapling": [
+"biomes:savanna,savanna_plateau,windswept_savanna"
+],
+"minecraft:allium": [
+"biomes:meadow,flower_forest"
+],
+"minecraft:azalea_leaves": [
+"biomes:lush_caves"
+],
+"minecraft:azure_bluet": [
+"biomes:plains,sunflower_plains,meadow,flower_forest"
+],
+"minecraft:bamboo": [
+"biomes:jungle,bamboo_jungle"
+],
+"minecraft:big_dripleaf": [
+"biomes:lush_caves"
+],
+"minecraft:birch_leaves": [
+"biomes:meadow,forest,flower_forest,birch_forest,old_growth_birch_forest,dark_forest"
+],
+"minecraft:birch_log": [
+"biomes:meadow,forest,flower_forest,birch_forest,old_growth_birch_forest,dark_forest"
+],
+"minecraft:birch_sapling": [
+"biomes:meadow,forest,flower_forest,birch_forest,old_growth_birch_forest,dark_forest"
+],
+"minecraft:blue_orchid": [
+"biomes:swamp"
+],
+"minecraft:brown_mushroom": [
+"biomes:plains,sunflower_plains,forest,flower_forest,birch_forest,old_growth_birch_forest,dark_forest,taiga,old_growth_pine_taiga,old_growth_spruce_taiga,snowy_taiga,snowy_plains,savanna,savanna_plateau,windswept_savanna,windswept_hills,windswept_forest,windswept_gravelly_hills,jungle,bamboo_jungle,sparse_jungle,swamp,desert,badlands,eroded_badlands,wooded_badlands,ice_spikes,basalt_deltas,crimson_forest,nether_wastes,warped_forest"
+],
+"minecraft:cactus": [
+"biomes:desert,badlands,eroded_badlands,wooded_badlands"
+],
+"minecraft:cherry_leaves": [
+"biomes:cherry_grove"
+],
+"minecraft:cherry_log": [
+"biomes:cherry_grove"
+],
+"minecraft:cherry_sapling": [
+"biomes:cherry_grove"
+],
+"minecraft:chorus_flower": [
+"biomes:end_highlands"
+],
+"minecraft:cocoa_beans": [
+"biomes:jungle,sparse_jungle"
+],
+"minecraft:cornflower": [
+"biomes:plains,sunflower_plains,meadow,flower_forest"
+],
+"minecraft:crimson_roots": [
+"biomes:crimson_forest,soul_sand_valley,warped_forest"
+],
+"minecraft:dandelion": [
+"biomes:plains,sunflower_plains,meadow,forest,flower_forest,birch_forest,old_growth_birch_forest,dark_forest,taiga,old_growth_pine_taiga,old_growth_spruce_taiga,snowy_taiga,snowy_plains,savanna,savanna_plateau,windswept_savanna,windswept_hills,windswept_forest,windswept_gravelly_hills,jungle,bamboo_jungle,sparse_jungle,desert,ice_spikes"
+],
+"minecraft:dark_oak_leaves": [
+"biomes:dark_forest"
+],
+"minecraft:dark_oak_log": [
+"biomes:dark_forest"
+],
+"minecraft:dark_oak_sapling": [
+"biomes:dark_forest"
+],
+"minecraft:dripstone_block": [
+"biomes:dripstone_caves"
+],
+"minecraft:fern": [
+"biomes:taiga,old_growth_pine_taiga,old_growth_spruce_taiga,snowy_taiga,jungle,bamboo_jungle,sparse_jungle"
+],
+"minecraft:flowering_azalea_leaves": [
+"biomes:lush_caves"
+],
+"minecraft:glow_berries": [
+"biomes:lush_caves"
+],
+"minecraft:grass": [
+"biomes:plains,sunflower_plains,meadow,forest,flower_forest,birch_forest,old_growth_birch_forest,dark_forest,cherry_grove,taiga,old_growth_pine_taiga,old_growth_spruce_taiga,snowy_taiga,snowy_plains,savanna,savanna_plateau,windswept_savanna,windswept_hills,windswept_forest,windswept_gravelly_hills,jungle,bamboo_jungle,sparse_jungle,swamp,mangrove_swamp,desert,badlands,eroded_badlands,wooded_badlands,ice_spikes,lush_caves"
+],
+"minecraft:jungle_leaves": [
+"biomes:jungle,bamboo_jungle,sparse_jungle"
+],
+"minecraft:jungle_log": [
+"biomes:jungle,bamboo_jungle,sparse_jungle"
+],
+"minecraft:jungle_sapling": [
+"biomes:jungle,bamboo_jungle,sparse_jungle"
+],
+"minecraft:kelp": [
+"biomes:cold_ocean,deep_cold_ocean,deep_lukewarm_ocean,deep_ocean,lukewarm_ocean,ocean"
+],
+"minecraft:large_fern": [
+"biomes:taiga,old_growth_pine_taiga,old_growth_spruce_taiga,snowy_taiga"
+],
+"minecraft:lilac": [
+"biomes:forest,flower_forest,birch_forest,old_growth_birch_forest,dark_forest"
+],
+"minecraft:lily_of_the_valley": [
+"biomes:forest,flower_forest,birch_forest,old_growth_birch_forest,dark_forest"
+],
+"minecraft:lily_pad": [
+"biomes:swamp,mangrove_swamp"
+],
+"minecraft:mangrove_leaves": [
+"biomes:mangrove_swamp"
+],
+"minecraft:mangrove_log": [
+"biomes:mangrove_swamp"
+],
+"minecraft:mangrove_propagule": [
+"biomes:mangrove_swamp"
+],
+"minecraft:melon": [
+"biomes:jungle,bamboo_jungle,sparse_jungle"
+],
+"minecraft:moss_block": [
+"biomes:lush_caves"
+],
+"minecraft:nether_sprouts": [
+"biomes:warped_forest"
+],
+"minecraft:oak_leaves": [
+"biomes:plains,sunflower_plains,meadow,forest,flower_forest,dark_forest,savanna,savanna_plateau,windswept_savanna,windswept_hills,windswept_forest,windswept_gravelly_hills,jungle,bamboo_jungle,sparse_jungle,swamp,wooded_badlands"
+],
+"minecraft:oak_log": [
+"biomes:plains,sunflower_plains,meadow,forest,flower_forest,dark_forest,savanna,savanna_plateau,windswept_savanna,windswept_hills,windswept_forest,windswept_gravelly_hills,jungle,bamboo_jungle,sparse_jungle,swamp,wooded_badlands,lush_caves"
+],
+"minecraft:oak_sapling": [
+"biomes:plains,sunflower_plains,meadow,forest,flower_forest,dark_forest,savanna,savanna_plateau,windswept_savanna,windswept_hills,windswept_forest,windswept_gravelly_hills,jungle,bamboo_jungle,sparse_jungle,swamp,wooded_badlands"
+],
+"minecraft:orange_tulip": [
+"biomes:plains,sunflower_plains,flower_forest"
+],
+"minecraft:oxeye_daisy": [
+"biomes:plains,sunflower_plains,meadow,flower_forest"
+],
+"minecraft:peony": [
+"biomes:forest,flower_forest,birch_forest,old_growth_birch_forest,dark_forest"
+],
+"minecraft:pink_petals": [
+"biomes:cherry_grove"
+],
+"minecraft:pink_tulip": [
+"biomes:plains,sunflower_plains,flower_forest"
+],
+"minecraft:pointed_dripstone": [
+"biomes:dripstone_caves"
+],
+"minecraft:poppy": [
+"biomes:plains,sunflower_plains,meadow,forest,flower_forest,birch_forest,old_growth_birch_forest,dark_forest,taiga,old_growth_pine_taiga,old_growth_spruce_taiga,snowy_taiga,snowy_plains,savanna,savanna_plateau,windswept_savanna,windswept_hills,windswept_forest,windswept_gravelly_hills,jungle,bamboo_jungle,sparse_jungle,desert,ice_spikes"
+],
+"minecraft:pumpkin": [
+"biomes:plains,sunflower_plains,forest,flower_forest,birch_forest,old_growth_birch_forest,dark_forest,taiga,old_growth_pine_taiga,old_growth_spruce_taiga,snowy_taiga,snowy_plains,savanna,savanna_plateau,windswept_savanna,windswept_hills,windswept_forest,windswept_gravelly_hills,jungle,bamboo_jungle,sparse_jungle,swamp,desert,badlands,eroded_badlands,wooded_badlands,grove,snowy_slopes,ice_spikes"
+],
+"minecraft:red_mushroom": [
+"biomes:plains,sunflower_plains,forest,flower_forest,birch_forest,old_growth_birch_forest,dark_forest,taiga,old_growth_pine_taiga,old_growth_spruce_taiga,snowy_taiga,snowy_plains,savanna,savanna_plateau,windswept_savanna,windswept_hills,windswept_forest,windswept_gravelly_hills,jungle,bamboo_jungle,sparse_jungle,swamp,desert,badlands,eroded_badlands,wooded_badlands,ice_spikes,basalt_deltas,crimson_forest,nether_wastes,warped_forest"
+],
+"minecraft:red_sand": [
+"biomes:badlands,eroded_badlands,wooded_badlands"
+],
+"minecraft:red_tulip": [
+"biomes:plains,sunflower_plains,flower_forest"
+],
+"minecraft:rose_bush": [
+"biomes:forest,flower_forest,birch_forest,old_growth_birch_forest,dark_forest"
+],
+"minecraft:sculk": [
+"biomes:deep_dark"
+],
+"minecraft:sculk_catalyst": [
+"biomes:deep_dark"
+],
+"minecraft:sculk_shrieker": [
+"biomes:deep_dark"
+],
+"minecraft:sculk_vein": [
+"biomes:deep_dark"
+],
+"minecraft:sea_pickle": [
+"biomes:warm_ocean"
+],
+"minecraft:small_dripleaf": [
+"biomes:lush_caves"
+],
+"minecraft:spore_blossom": [
+"biomes:lush_caves"
+],
+"minecraft:spruce_leaves": [
+"biomes:taiga,old_growth_pine_taiga,old_growth_spruce_taiga,snowy_taiga,snowy_plains,windswept_hills,windswept_forest,windswept_gravelly_hills,grove,ice_spikes"
+],
+"minecraft:spruce_log": [
+"biomes:taiga,old_growth_pine_taiga,old_growth_spruce_taiga,snowy_taiga,snowy_plains,windswept_hills,windswept_forest,windswept_gravelly_hills,grove,ice_spikes"
+],
+"minecraft:spruce_sapling": [
+"biomes:taiga,old_growth_pine_taiga,old_growth_spruce_taiga,snowy_taiga,snowy_plains,windswept_hills,windswept_forest,windswept_gravelly_hills,grove,ice_spikes"
+],
+"minecraft:sugar_cane": [
+"biomes:plains,sunflower_plains,forest,flower_forest,birch_forest,old_growth_birch_forest,dark_forest,taiga,old_growth_pine_taiga,old_growth_spruce_taiga,snowy_taiga,snowy_plains,savanna,savanna_plateau,windswept_savanna,windswept_hills,windswept_forest,windswept_gravelly_hills,jungle,bamboo_jungle,sparse_jungle,swamp,desert,badlands,eroded_badlands,wooded_badlands,grove,snowy_slopes,ice_spikes"
+],
+"minecraft:sunflower": [
+"biomes:sunflower_plains"
+],
+"minecraft:sweet_berries": [
+"biomes:taiga,old_growth_pine_taiga,old_growth_spruce_taiga,snowy_taiga"
+],
+"minecraft:sweet_berry_bush": [
+"biomes:taiga,old_growth_pine_taiga,old_growth_spruce_taiga,snowy_taiga"
+],
+"minecraft:tall_grass": [
+"biomes:plains,sunflower_plains,meadow,cherry_grove,savanna,savanna_plateau,lush_caves"
+],
+"minecraft:turtle_egg": [
+"biomes:beach"
+],
+"minecraft:twisting_vines": [
+"biomes:warped_forest"
+],
+"minecraft:vine": [
+"biomes:jungle,bamboo_jungle,sparse_jungle,swamp,mangrove_swamp,lush_caves"
+],
+"minecraft:warped_roots": [
+"biomes:warped_forest"
+],
+"minecraft:weeping_vines": [
+"biomes:crimson_forest"
+],
+"minecraft:white_tulip": [
+"biomes:plains,sunflower_plains,flower_forest"
+]
+}

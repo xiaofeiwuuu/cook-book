@@ -1,0 +1,374 @@
+{
+"starcatcher:agave_bream": [
+"catch:in=#starcatcher:is_warm_lake;y=50:100;time=night;weather=clear"
+],
+"starcatcher:amethyst_hook": [
+"catch:y=:0"
+],
+"starcatcher:amethystback": [
+"catch:y=-40:-20"
+],
+"starcatcher:aquamarine_pike": [
+"catch:y=:0"
+],
+"starcatcher:aurora": [
+"catch:in=#starcatcher:is_cold_lake;y=50:100;bait=starcatcher:legendary_bait"
+],
+"starcatcher:azure_crystalback_minnow": [
+"catch:in=#starcatcher:is_cold_river;y=50:100;time=midnight;bait=starcatcher:legendary_bait"
+],
+"starcatcher:bamboo_skin_smithing_template": [
+"catch:in=minecraft:bamboo_jungle;y=50:100"
+],
+"starcatcher:bigeye_tuna": [
+"catch:in=#starcatcher:is_deep_ocean;y=50:100;time=night"
+],
+"starcatcher:black_eel": [
+"catch:y=0:50"
+],
+"starcatcher:blossomfish": [
+"catch:in=#starcatcher:is_cherry_grove;y=50:;bait=starcatcher:cherry_bait;weather=clear"
+],
+"starcatcher:blue_crystal_fin": [
+"catch:in=#starcatcher:is_cold_river;y=50:100;time=day"
+],
+"starcatcher:blue_herring": [
+"catch:in=#starcatcher:is_ocean;y=50:100;time=day"
+],
+"starcatcher:bluegigi": [
+"catch:in=#starcatcher:is_river;y=50:100;time=day"
+],
+"starcatcher:boner_skin_smithing_template": [
+"catch:dim=the_nether;in=#starcatcher:is_soul_sand_valley;fluid=lava"
+],
+"starcatcher:boot": [
+"catch:not=#starcatcher:is_ocean,#starcatcher:is_river,#starcatcher:is_mushroom_fields;y=50:100"
+],
+"starcatcher:boreal": [
+"catch:in=#starcatcher:is_cold_lake;y=100:;bait=starcatcher:legendary_bait"
+],
+"starcatcher:bright_amethyst_snapper": [
+"catch:y=:0"
+],
+"starcatcher:burning_bottle": [
+"catch:y=50:;fluid=lava"
+],
+"starcatcher:cactifish": [
+"catch:in=#starcatcher:is_warm_lake;y=50:100;time=day"
+],
+"starcatcher:carpenjoe": [
+"catch:in=#starcatcher:is_river;y=50:100"
+],
+"starcatcher:cerberay": [
+"catch:dim=the_nether;fluid=lava;bait=starcatcher:legendary_bait"
+],
+"starcatcher:charfish": [
+"catch:dim=the_end"
+],
+"starcatcher:chorus_crab": [
+"catch:dim=the_end"
+],
+"starcatcher:cinder_squid": [
+"catch:dim=the_nether;fluid=lava"
+],
+"starcatcher:clam": [
+"catch:in=#starcatcher:is_beach;y=50:100"
+],
+"starcatcher:conch": [
+"catch:in=#starcatcher:is_beach;y=50:100"
+],
+"starcatcher:crystalback_boreal": [
+"catch:in=#starcatcher:is_cold_lake;y=100:"
+],
+"starcatcher:crystalback_minnow": [
+"catch:in=#starcatcher:is_cold_river;y=50:100;time=night"
+],
+"starcatcher:crystalback_sturgeon": [
+"catch:in=#starcatcher:is_cold_lake;y=100:"
+],
+"starcatcher:crystalback_trout": [
+"catch:in=#starcatcher:is_cold_lake;y=50:100"
+],
+"starcatcher:dark_amethyst_snapper": [
+"catch:y=:0"
+],
+"starcatcher:deepjaw_herring": [
+"catch:in=#starcatcher:is_ocean;y=50:100"
+],
+"starcatcher:deepslatefish": [
+"catch:y=:0"
+],
+"starcatcher:downfall_bream": [
+"catch:in=#starcatcher:is_river;y=50:100;time=night;weather=rain"
+],
+"starcatcher:dried_seaweed": [
+"catch:in=#starcatcher:is_river;y=50:100"
+],
+"starcatcher:driftfin": [
+"catch:not=#starcatcher:is_ocean,#starcatcher:is_river,#starcatcher:is_mushroom_fields;y=50:100;weather=clear"
+],
+"starcatcher:drifting_bream": [
+"catch:in=#starcatcher:is_river;y=50:100;time=night"
+],
+"starcatcher:drifting_waterlogged_bottle": [
+"catch:y=50:"
+],
+"starcatcher:dripfin": [
+"catch:in=minecraft:dripstone_caves;y=:0;bait=starcatcher:dripstone_bait"
+],
+"starcatcher:dusktail_snapper": [
+"catch:in=#starcatcher:is_ocean;y=50:100"
+],
+"starcatcher:elderscale": [
+"catch:not=#starcatcher:is_ocean,#starcatcher:is_river,#starcatcher:is_mushroom_fields;y=50:100"
+],
+"starcatcher:embergill": [
+"catch:dim=the_nether;fluid=lava"
+],
+"starcatcher:end_glow": [
+"catch:dim=the_end"
+],
+"starcatcher:fossilized_angelfish": [
+"catch:in=minecraft:dripstone_caves;y=:0;bait=starcatcher:dripstone_bait"
+],
+"starcatcher:frog_smithing_template": [
+"catch:in=#starcatcher:is_swamp;y=50:;bait=starcatcher:murkwater_bait"
+],
+"starcatcher:frostgill_chub": [
+"catch:in=#starcatcher:is_cold_river;y=50:100"
+],
+"starcatcher:frostjaw_trout": [
+"catch:in=#starcatcher:is_cold_lake;y=50:100"
+],
+"starcatcher:garnet_mackerel": [
+"catch:y=:0"
+],
+"starcatcher:geode_eel": [
+"catch:y=:50"
+],
+"starcatcher:ghostly_pike": [
+"catch:y=:0"
+],
+"starcatcher:glowing_dark": [
+"catch:in=minecraft:deep_dark;y=:50;bait=starcatcher:sculk_bait"
+],
+"starcatcher:glowstone_pufferfish": [
+"catch:dim=the_nether;fluid=lava"
+],
+"starcatcher:glowstone_seeker": [
+"catch:dim=the_nether;fluid=lava"
+],
+"starcatcher:gold_fan": [
+"catch:y=:50"
+],
+"starcatcher:hollowbelly_darter": [
+"catch:in=#starcatcher:is_river;y=50:100"
+],
+"starcatcher:hopeful_bottle": [
+"catch:y=50:"
+],
+"starcatcher:hopeless_bottle": [
+"catch:y=50:"
+],
+"starcatcher:humble_skin_smithing_template": [
+"catch:in=#starcatcher:is_river;y=50:100"
+],
+"starcatcher:icetooth_sturgeon": [
+"catch:in=#starcatcher:is_cold_lake;y=100:"
+],
+"starcatcher:ironjaw_herring": [
+"catch:in=#starcatcher:is_ocean;y=50:100"
+],
+"starcatcher:joel": [
+"catch:in=#starcatcher:is_ocean;y=50:100;bait=starcatcher:legendary_bait"
+],
+"starcatcher:lava_crab": [
+"catch:dim=the_nether;fluid=lava"
+],
+"starcatcher:lava_crab_claw": [
+"catch:dim=the_nether;fluid=lava"
+],
+"starcatcher:lightning_bass": [
+"catch:not=#starcatcher:is_ocean,#starcatcher:is_river,#starcatcher:is_mushroom_fields;y=50:100;weather=thunder"
+],
+"starcatcher:lily_snapper": [
+"catch:in=#starcatcher:is_swamp;y=50:;bait=starcatcher:murkwater_bait"
+],
+"starcatcher:lush_glowberry_skin_smithing_template": [
+"catch:in=minecraft:lush_caves;y=:50;bait=starcatcher:lush_bait"
+],
+"starcatcher:lush_pike": [
+"catch:in=minecraft:lush_caves;y=:50;bait=starcatcher:lush_bait,starcatcher:legendary_bait"
+],
+"starcatcher:magma_fish": [
+"catch:dim=the_nether;fluid=lava"
+],
+"starcatcher:magmaforged_skin_smithing_template": [
+"catch:dim=the_nether;in=#starcatcher:is_basalt_deltas;fluid=lava"
+],
+"starcatcher:mirage_carp": [
+"catch:in=#starcatcher:is_warm_lake;y=50:100;time=day;weather=clear"
+],
+"starcatcher:mistback_chub": [
+"catch:in=#starcatcher:is_river;y=50:100;time=day"
+],
+"starcatcher:molten_deepslate_crab": [
+"catch:y=:0;fluid=lava"
+],
+"starcatcher:molten_shrimp": [
+"catch:y=:50;fluid=lava"
+],
+"starcatcher:morganite": [
+"catch:not=#starcatcher:is_ocean,#starcatcher:is_river,#starcatcher:is_mushroom_fields;y=50:100;weather=rain"
+],
+"starcatcher:mossy_boot": [
+"catch:in=#starcatcher:is_swamp;y=50:;bait=starcatcher:murkwater_bait"
+],
+"starcatcher:naturalist_skin_smithing_template": [
+"catch:in=#minecraft:is_forest;y=50:"
+],
+"starcatcher:obidontiee": [
+"catch:not=#starcatcher:is_ocean,#starcatcher:is_river,#starcatcher:is_mushroom_fields;y=50:100"
+],
+"starcatcher:obsidian_crab": [
+"catch:y=:50;fluid=lava"
+],
+"starcatcher:obsidian_eel": [
+"catch:y=50:;fluid=lava;weather=rain;bait=starcatcher:legendary_bait"
+],
+"starcatcher:obsidian_skin_smithing_template": [
+"catch:y=50:;fluid=lava;weather=rain"
+],
+"starcatcher:pale_carp": [
+"catch:in=#starcatcher:is_dark_forest;y=50:;time=day"
+],
+"starcatcher:pale_pinfish": [
+"catch:in=#starcatcher:is_dark_forest;y=50:;time=midnight"
+],
+"starcatcher:peakdweller": [
+"catch:not=#starcatcher:is_ocean,#starcatcher:is_river,#starcatcher:is_mushroom_fields;y=100:"
+],
+"starcatcher:petaldrift_carp": [
+"catch:in=#starcatcher:is_cherry_grove;y=50:;bait=starcatcher:cherry_bait;weather=rain"
+],
+"starcatcher:pinfish": [
+"catch:in=#starcatcher:is_dark_forest;y=50:;time=night"
+],
+"starcatcher:pink_koi": [
+"catch:in=#starcatcher:is_cherry_grove;y=50:;bait=starcatcher:cherry_bait;weather=rain"
+],
+"starcatcher:pyrotrout": [
+"catch:y=50:;fluid=lava"
+],
+"starcatcher:redscaled_tuna": [
+"catch:in=#starcatcher:is_ocean;y=50:100;time=night"
+],
+"starcatcher:rockgill": [
+"catch:not=#starcatcher:is_ocean,#starcatcher:is_river,#starcatcher:is_mushroom_fields;y=100:"
+],
+"starcatcher:rose_siamese_fish": [
+"catch:in=#starcatcher:is_cherry_grove;y=50:;bait=starcatcher:cherry_bait;time=day;weather=rain"
+],
+"starcatcher:sage_catfish": [
+"catch:in=#starcatcher:is_swamp;y=50:;bait=starcatcher:murkwater_bait;time=night;weather=clear"
+],
+"starcatcher:sandtail": [
+"catch:in=#starcatcher:is_warm_lake;y=50:100;time=night"
+],
+"starcatcher:scalding_bottle": [
+"catch:y=50:;fluid=lava"
+],
+"starcatcher:scalding_pike": [
+"catch:dim=the_nether;fluid=lava"
+],
+"starcatcher:scorched_bloodsucker": [
+"catch:y=:0;fluid=lava"
+],
+"starcatcher:scorchfish": [
+"catch:in=#starcatcher:is_warm_lake;y=50:100;weather=clear"
+],
+"starcatcher:sculkfish": [
+"catch:in=minecraft:deep_dark;y=:50;bait=starcatcher:sculk_bait"
+],
+"starcatcher:sea_bass": [
+"catch:in=#starcatcher:is_ocean;y=50:100;time=day"
+],
+"starcatcher:sharktooth_skin_smithing_template": [
+"catch:in=#starcatcher:is_river;y=50:100"
+],
+"starcatcher:shroomfish": [
+"catch:in=#starcatcher:is_mushroom_fields;y=50:100;bait=starcatcher:legendary_bait"
+],
+"starcatcher:silverfin_pike": [
+"catch:in=#starcatcher:is_river;y=50:100"
+],
+"starcatcher:silverveil_perch": [
+"catch:not=#starcatcher:is_ocean,#starcatcher:is_river,#starcatcher:is_mushroom_fields;y=50:100"
+],
+"starcatcher:sky_skin_smithing_template": [
+"catch:y=100:"
+],
+"starcatcher:slimed_skin_smithing_template": [
+"catch:in=#starcatcher:is_swamp;y=50:;bait=starcatcher:murkwater_bait"
+],
+"starcatcher:sludge_catfish": [
+"catch:in=#starcatcher:is_swamp;y=50:;bait=starcatcher:murkwater_bait"
+],
+"starcatcher:sporefish": [
+"catch:in=#starcatcher:is_mushroom_fields;y=50:100"
+],
+"starcatcher:stonefish": [
+"catch:y=0:50"
+],
+"starcatcher:sun_seeking_carp": [
+"catch:not=#starcatcher:is_ocean,#starcatcher:is_river,#starcatcher:is_mushroom_fields;y=100:;time=noon"
+],
+"starcatcher:suneater": [
+"catch:y=50:;fluid=lava"
+],
+"starcatcher:sunny_sturgeon": [
+"catch:not=#starcatcher:is_ocean,#starcatcher:is_river,#starcatcher:is_mushroom_fields;y=100:;time=day"
+],
+"starcatcher:the_quarrish": [
+"catch:in=minecraft:lush_caves,#minecraft:is_jungle;y=:50"
+],
+"starcatcher:thunder_bass": [
+"catch:not=#starcatcher:is_ocean,#starcatcher:is_river,#starcatcher:is_mushroom_fields;y=50:100;weather=thunder"
+],
+"starcatcher:true_blue_bottle": [
+"catch:y=50:"
+],
+"starcatcher:twilight_koi": [
+"catch:not=#starcatcher:is_ocean,#starcatcher:is_river,#starcatcher:is_mushroom_fields;y=50:100;time=midnight;weather=rain"
+],
+"starcatcher:vesani": [
+"catch:in=#starcatcher:is_cherry_grove;y=50:;bait=starcatcher:cherry_bait"
+],
+"starcatcher:vivid_moss": [
+"catch:in=minecraft:lush_caves;y=:50;bait=starcatcher:lush_bait"
+],
+"starcatcher:voidbiter": [
+"catch:dim=the_end;in=#minecraft:is_end;not=minecraft:the_end;bait=starcatcher:legendary_bait"
+],
+"starcatcher:ward": [
+"catch:in=minecraft:deep_dark;y=:50;bait=starcatcher:sculk_bait,starcatcher:legendary_bait"
+],
+"starcatcher:whiteveil": [
+"catch:y=0:50"
+],
+"starcatcher:willish": [
+"catch:dim=the_nether;in=#starcatcher:is_basalt_deltas;fluid=lava"
+],
+"starcatcher:willow_bream": [
+"catch:in=#starcatcher:is_river;y=50:100;time=night"
+],
+"starcatcher:wintery_pike": [
+"catch:in=#starcatcher:is_cold_lake;y=50:100"
+],
+"starcatcher:withered_bottle": [
+"catch:bait=minecraft:wither_skeleton_skull"
+],
+"starcatcher:yellowstone_fish": [
+"catch:in=minecraft:dripstone_caves;y=:0;bait=starcatcher:dripstone_bait"
+]
+}

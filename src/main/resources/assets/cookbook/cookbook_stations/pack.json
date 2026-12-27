@@ -1,0 +1,142 @@
+{
+ "farmersdelight:cooking": [
+  "farmersdelight:cooking_pot"
+ ],
+ "farmersdelight:cutting": [
+  "farmersdelight:cutting_board"
+ ],
+ "brewinandchewin:keg_pouring": [
+  "brewinandchewin:keg"
+ ],
+ "brewinandchewin:fermenting": [
+  "brewinandchewin:keg"
+ ],
+ "crockpot:crock_pot_cooking": [
+  "crockpot:crock_pot"
+ ],
+ "dungeonsdelight:monster_cooking": [
+  "dungeonsdelight:monster_pot"
+ ],
+ "farmersrespite:kettle_pouring": [
+  "farmersrespite:kettle"
+ ],
+ "ubesdelight:baking_mat": [
+  "ubesdelight:baking_mat",
+  "ubesdelight:baking_mat_bamboo"
+ ],
+ "farm_and_charm:pot_cooking": [
+  "farm_and_charm:cooking_pot",
+  "farm_and_charm:pot"
+ ],
+ "farm_and_charm:stove": [
+  "farm_and_charm:stove"
+ ],
+ "farm_and_charm:roaster": [
+  "farm_and_charm:roaster"
+ ],
+ "farm_and_charm:crafting_bowl": [
+  "farm_and_charm:crafting_bowl"
+ ],
+ "farm_and_charm:mincer": [
+  "farm_and_charm:mincer"
+ ],
+ "youkaishomecoming:cuisine": [
+  "youkaishomecoming:cuisine_board"
+ ],
+ "youkaishomecoming:steaming": [
+  "youkaishomecoming:steamer_pot",
+  "youkaishomecoming:steamer"
+ ],
+ "youkaishomecoming:pot_cooking": [
+  "youkaishomecoming:stockpot",
+  "youkaishomecoming:short_iron_pot"
+ ],
+ "youkaishomecoming:moka_pot": [
+  "youkaishomecoming:moka_pot"
+ ],
+ "youkaishomecoming:drying_rack": [
+  "youkaishomecoming:drying_rack"
+ ],
+ "kitchenkarrot:air_compressing": [
+  "kitchenkarrot:air_compressor"
+ ],
+ "kitchenkarrot:brewing_barrel": [
+  "kitchenkarrot:brewing_barrel"
+ ],
+ "kitchenkarrot:plate": [
+  "kitchenkarrot:plate"
+ ],
+ "brewery:brewing": [
+  "brewery:brew_kettle",
+  "brewery:brew_oven"
+ ],
+ "meadow:cooking": [
+  "meadow:wooden_cauldron"
+ ],
+ "barbequesdelight:grilling": [
+  "barbequesdelight:grill"
+ ],
+ "beachparty:tiki_bar_mixing": [
+  "beachparty:tiki_bar"
+ ],
+ "beachparty:mini_fridge_mixing": [
+  "beachparty:mini_fridge"
+ ],
+ "drinkbeer:brewing": [
+  "drinkbeer:beer_barrel"
+ ],
+ "herbalbrews:kettle_brewing": [
+  "herbalbrews:tea_kettle"
+ ],
+ "herbalbrews:cauldron_brewing": [
+  "herbalbrews:cauldron"
+ ],
+ "bakery:baking_station": [
+  "bakery:baker_station"
+ ],
+ "bosses_delight:soul_cooking": [
+  "bosses_delight:soul_cooking_pot"
+ ],
+ "kaleidoscope_cookery:pot": [
+  "kaleidoscope_cookery:pot"
+ ],
+ "kaleidoscope_cookery:stockpot": [
+  "kaleidoscope_cookery:stockpot"
+ ],
+ "kaleidoscope_cookery:millstone": [
+  "kaleidoscope_cookery:millstone"
+ ],
+ "butchercraft:butcher_block": [
+  "butchercraft:butcher_block"
+ ],
+ "butchercraft:grinder": [
+  "butchercraft:grinder"
+ ],
+ "cataclysm:amethyst_bless": [
+  "cataclysm:altar_of_amethyst"
+ ],
+ "immortalers_delight:enchantal_cooler": [
+  "immortalers_delight:enchantal_cooler"
+ ],
+ "ltc2:latiao_oven": [
+  "ltc2:latiao_oven"
+ ],
+ "kaleidoscope_world_liquor:freezer": [
+  "kaleidoscope_world_liquor:freezer"
+ ],
+ "vinery:apple_mashing": [
+  "vinery:apple_press"
+ ],
+ "youkaishomecoming:fermentation": [
+  "youkaishomecoming:fermentation_tank"
+ ],
+ "vinery:wine_fermentation": [
+  "vinery:fermentation_barrel"
+ ],
+ "vinery:apple_fermenting": [
+  "vinery:fermentation_barrel"
+ ],
+ "ltc2:extra_spice_custom": [
+  "ltc2:flavouring_table"
+ ]
+}

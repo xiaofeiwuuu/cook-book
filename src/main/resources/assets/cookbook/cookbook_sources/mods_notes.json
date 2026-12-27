@@ -1,0 +1,416 @@
+{
+"alexscaves:acid_bucket": [
+"note:手持铁桶右键酸液源方块装取"
+],
+"alexscaves:candy_cane": [
+"note:在糖果洞穴的拐杖糖方块上采集"
+],
+"alexscaves:dusk_anemone": [
+"note:在深渊裂谷海底采集薄暮海葵"
+],
+"alexscaves:jelly_bean": [
+"note:软糖熊冬眠后在甘草糖上蹭痒时掉落"
+],
+"alexscaves:marine_snow": [
+"note:喂食海猪后从海猪排泄物中获得"
+],
+"alexscaves:midnight_anemone": [
+"note:在深渊裂谷海底采集子夜海葵"
+],
+"alexscaves:mussel": [
+"note:在深渊裂谷海底采集贻贝"
+],
+"alexscaves:ping_pong_sponge": [
+"note:在深渊裂谷海底采集乒乓球树海绵"
+],
+"alexscaves:sprinkles": [
+"note:在糖果洞穴的彩针糖堆上采集"
+],
+"alexscaves:sweetish_fish_blue": [
+"note:击杀蓝色软糖鱼掉落"
+],
+"alexscaves:sweetish_fish_green": [
+"note:击杀绿色软糖鱼掉落"
+],
+"alexscaves:sweetish_fish_pink": [
+"note:击杀粉红色软糖鱼掉落"
+],
+"alexscaves:sweetish_fish_yellow": [
+"note:击杀黄色软糖鱼掉落"
+],
+"alexscaves:tube_worm": [
+"note:在深渊裂谷海底采集管蠕虫"
+],
+"alexscaves:twilight_anemone": [
+"note:在深渊裂谷海底采集曙光海葵"
+],
+"alexsmobsdelight:cockroach": [
+"note:击杀蟑螂掉落"
+],
+"alexsmobsdelight:raw_centipede_body": [
+"note:击杀洞穴蜈蚣头部掉落，每次4到6个"
+],
+"alexsmobsdelight:raw_crocodile_claw": [
+"note:手持厨刀击杀鳄鱼掉落，每次2到4个"
+],
+"alexsmobsdelight:raw_crocodile_tail": [
+"note:手持厨刀击杀鳄鱼掉落"
+],
+"alexsmobsdelight:raw_seagull": [
+"note:击杀海鸥掉落"
+],
+"alexsmobsdelight:raw_tarantula_hawk_abdomen": [
+"note:击杀狼蛛鹰掉落"
+],
+"cosmopolitan:arbutus_berries": [
+"note:破坏杜鹃花叶或开花杜鹃花叶，有概率掉落杜鹃莓"
+],
+"cosmopolitan:arid_gulime": [
+"note:可在沙漠村庄的房屋箱子里找到，也可在沙漠类群系让果莱姆复原"
+],
+"cosmopolitan:arid_gulime_small": [
+"note:食用干旱果莱姆后会分裂成四份小型干旱果莱姆"
+],
+"cosmopolitan:boilberry": [
+"note:在猩红森林击杀生物时有概率掉落疖莓"
+],
+"cosmopolitan:chard": [
+"note:收获成熟的甜菜根时额外掉落1到2片甜菜叶"
+],
+"cosmopolitan:emerald_candy": [
+"note:可在各类村庄房屋的箱子里找到"
+],
+"cosmopolitan:enchanted_cosmopolitan_cocktail": [
+"note:击败沙丘哨兵、霜咬魔像、被附身的圣骑士、远古守卫者或命运女士时掉落"
+],
+"cosmopolitan:enchanted_golden_arbutus_berries": [
+"note:可在废弃矿井、远古城市和要塞图书馆的箱子里找到"
+],
+"cosmopolitan:funguis_bottle": [
+"note:对菌光体使用玻璃瓶即可取得下界菌脂瓶"
+],
+"cosmopolitan:geode_bread": [
+"note:可在废弃矿井和远古城市的箱子里找到"
+],
+"cosmopolitan:llama_marshmallow_trader": [
+"note:向流浪商人交易购买"
+],
+"cosmopolitan:spinalberry": [
+"note:在诡异森林击杀生物时有概率掉落髓莓"
+],
+"cosmopolitan:taiga_gulime": [
+"note:可在针叶林村庄的房屋箱子里找到，也可在针叶林让果莱姆复原"
+],
+"cosmopolitan:wandering_gelato": [
+"note:向流浪商人交易购买"
+],
+"cosmopolitan:warped_gulime_small": [
+"note:食用诡异果莱姆后会分裂成四份小型诡异果莱姆"
+],
+"cosmopolitan:wattleseeds": [
+"note:破坏金合欢树叶有概率掉落，也可在热带草原村庄房屋箱子里找到"
+],
+"cosmopolitan:wheatgrass": [
+"note:收获生长到中后期的小麦，或在平原村庄房屋箱子里找到小麦草"
+],
+"immortalers_delight:a_bush": [
+"note:让嗅探兽在下界荒地挖掘获得"
+],
+"immortalers_delight:ancient_fiber": [
+"note:用古制刀切白垩玉黍，或用斧子劈特定原木获得"
+],
+"immortalers_delight:bei_dou_latiao": [
+"note:打开千古辣条福袋获得"
+],
+"immortalers_delight:douger_latiao": [
+"note:打开千古辣条福袋获得"
+],
+"immortalers_delight:hako_latiao": [
+"note:打开千古辣条福袋获得"
+],
+"immortalers_delight:ka_qko_latiao": [
+"note:打开千古辣条福袋获得"
+],
+"immortalers_delight:ku_mesh_non_slice": [
+"craftnote:用刀切开熔烬烤馕"
+],
+"immortalers_delight:large_column_slice": [
+"craftnote:用斧子劈开古苜蓿大列巴"
+],
+"immortalers_delight:lyz_delight_latiao": [
+"note:打开千古辣条福袋获得"
+],
+"immortalers_delight:moaswies_latiao": [
+"note:打开千古辣条福袋获得"
+],
+"immortalers_delight:oxygrape": [
+"note:在海洋中采摘，或持古制刀击杀远古守卫者获得"
+],
+"immortalers_delight:pearlipearl": [
+"note:让嗅探兽在丛林挖掘获得"
+],
+"immortalers_delight:pod_shell_burger_meat_cube": [
+"craftnote:用刀切开荚壳汉堡肉"
+],
+"immortalers_delight:renyigesai_latiao": [
+"note:打开千古辣条福袋获得"
+],
+"immortalers_delight:sealed_ancient_rations": [
+"note:在古陵的稀有箱子里找到"
+],
+"immortalers_delight:tellurium_latiao": [
+"note:打开千古辣条福袋获得"
+],
+"immortalers_delight:windy_narrator_latiao": [
+"note:打开千古辣条福袋获得"
+],
+"immortalers_delight:xiaosuhuaji_latiao": [
+"note:打开千古辣条福袋获得"
+],
+"lendersdelight:berserker": [
+"note:击杀炽燃狂魂掉落"
+],
+"lendersdelight:cindaria_hat": [
+"note:击败水母莉亚必定掉落"
+],
+"lendersdelight:coral_golem_meat": [
+"note:击杀珊瑚傀儡掉落"
+],
+"lendersdelight:crab_legs": [
+"note:击杀巨钳守卫掉落"
+],
+"lendersdelight:ender_golem_meat": [
+"note:击杀末影傀儡掉落"
+],
+"lendersdelight:ender_guardian_crystal": [
+"note:击杀末影守卫掉落"
+],
+"lendersdelight:hippocamtus": [
+"note:击杀沧溟巡守掉落"
+],
+"lendersdelight:ignis": [
+"note:击杀焰魔掉落"
+],
+"lendersdelight:koboleton_meat": [
+"note:击杀骸龙或骸龙斗士掉落"
+],
+"lendersdelight:leviathan": [
+"note:击杀利维坦掉落"
+],
+"lendersdelight:maledictus_heart": [
+"note:击杀咒翼灵骸掉落"
+],
+"lendersdelight:netherite_monstrosity_meat": [
+"note:击杀下界合金巨兽掉落"
+],
+"lendersdelight:raw_brute_deepling_meat": [
+"note:击杀渊灵蛮兵掉落"
+],
+"lendersdelight:raw_deepling_meat": [
+"note:击杀渊灵、渊灵垂钓者、渊灵祭司掉落"
+],
+"lendersdelight:raw_warlock_deepling_meat": [
+"note:击杀渊灵术士掉落"
+],
+"lendersdelight:scylla_snake": [
+"note:击杀斯库拉掉落"
+],
+"lendersdelight:symbiocto_tentacle": [
+"note:击杀章鱼共生体掉落"
+],
+"lendersdelight:urchinkin": [
+"note:击杀小海胆必定掉落"
+],
+"lendersdelight:watcher_heart": [
+"note:击杀观测者掉落"
+],
+"ltc2:chirencqr_latiao": [
+"note:无法合成，只能打开辣条福袋X获得（福袋在废弃矿井、地牢、堡垒遗迹藏宝室、疣猪兽棚的箱子里找到）"
+],
+"ltc2:cwqs_latiao": [
+"note:无法合成，只能打开辣条福袋X获得（福袋在废弃矿井、地牢、堡垒遗迹藏宝室、疣猪兽棚的箱子里找到）"
+],
+"ltc2:duplishape_latiao": [
+"note:无法合成，只能打开辣条福袋Z获得（福袋在远古城市、堡垒遗迹藏宝室、末地城的箱子里找到）"
+],
+"ltc2:enchanted_copper_latiao": [
+"note:无法合成，只能打开辣条福袋Y获得（福袋在丛林神庙、沙漠神殿、堡垒遗迹桥、埋藏的宝藏的箱子里找到）"
+],
+"ltc2:enchanted_diamond_latiao": [
+"note:无法合成，只能打开辣条福袋Y获得（福袋在丛林神庙、沙漠神殿、堡垒遗迹桥、埋藏的宝藏的箱子里找到）"
+],
+"ltc2:enchanted_netherite_latiao": [
+"note:无法合成，只能打开辣条福袋Y获得（福袋在丛林神庙、沙漠神殿、堡垒遗迹桥、埋藏的宝藏的箱子里找到）"
+],
+"ltc2:enchanter_latiao": [
+"note:无法合成，只能打开辣条福袋Z获得（福袋在远古城市、堡垒遗迹藏宝室、末地城的箱子里找到）"
+],
+"ltc2:evil_latiao": [
+"note:无法合成，只能打开辣条福袋Z获得（福袋在远古城市、堡垒遗迹藏宝室、末地城的箱子里找到）"
+],
+"ltc2:gingermeow_latiao": [
+"note:无法合成，只能打开辣条福袋X获得（福袋在废弃矿井、地牢、堡垒遗迹藏宝室、疣猪兽棚的箱子里找到）"
+],
+"ltc2:pepper_jalapeno": [
+"note:对野生红辣椒或成熟红辣椒植株使用火药，有60%概率收获"
+],
+"ltc2:plr_latiao": [
+"note:无法合成，只能打开辣条福袋X获得（福袋在废弃矿井、地牢、堡垒遗迹藏宝室、疣猪兽棚的箱子里找到）"
+],
+"ltc2:poseidon_latiao": [
+"note:无法合成，只能打开辣条福袋Z获得（福袋在远古城市、堡垒遗迹藏宝室、末地城的箱子里找到）"
+],
+"ltc2:sjkd_latiao": [
+"note:无法合成，只能打开辣条福袋X获得（福袋在废弃矿井、地牢、堡垒遗迹藏宝室、疣猪兽棚的箱子里找到）"
+],
+"ltc2:thmy_latiao": [
+"note:无法合成，只能打开辣条福袋X获得（福袋在废弃矿井、地牢、堡垒遗迹藏宝室、疣猪兽棚的箱子里找到）"
+],
+"ltc2:time_latiao": [
+"note:无法合成，只能打开辣条福袋Z获得（福袋在远古城市、堡垒遗迹藏宝室、末地城的箱子里找到）"
+],
+"ltc2:treasure_cleanse_latiao": [
+"note:无法合成，只能打开辣条福袋Y获得（福袋在丛林神庙、沙漠神殿、堡垒遗迹桥、埋藏的宝藏的箱子里找到）"
+],
+"ltc2:treasure_latiao": [
+"note:无法合成，只能打开辣条福袋Y获得（福袋在丛林神庙、沙漠神殿、堡垒遗迹桥、埋藏的宝藏的箱子里找到）"
+],
+"ltc2:treasure_pepper_black_latiao": [
+"note:无法合成，只能打开辣条福袋Y获得（福袋在丛林神庙、沙漠神殿、堡垒遗迹桥、埋藏的宝藏的箱子里找到）"
+],
+"ltc2:treasure_pepper_bloody_latiao": [
+"note:无法合成，只能打开辣条福袋Y获得（福袋在丛林神庙、沙漠神殿、堡垒遗迹桥、埋藏的宝藏的箱子里找到）"
+],
+"ltc2:treasure_pepper_complained_latiao": [
+"note:无法合成，只能打开辣条福袋Y获得（福袋在丛林神庙、沙漠神殿、堡垒遗迹桥、埋藏的宝藏的箱子里找到）"
+],
+"ltc2:treasure_pepper_endbond_latiao": [
+"note:无法合成，只能打开辣条福袋Y获得（福袋在丛林神庙、沙漠神殿、堡垒遗迹桥、埋藏的宝藏的箱子里找到）"
+],
+"ltc2:treasure_pepper_frost_latiao": [
+"note:无法合成，只能打开辣条福袋Y获得（福袋在丛林神庙、沙漠神殿、堡垒遗迹桥、埋藏的宝藏的箱子里找到）"
+],
+"ltc2:treasure_pepper_green_latiao": [
+"note:无法合成，只能打开辣条福袋Y获得（福袋在丛林神庙、沙漠神殿、堡垒遗迹桥、埋藏的宝藏的箱子里找到）"
+],
+"ltc2:treasure_pepper_jalapeno_latiao": [
+"note:无法合成，只能打开辣条福袋Y获得（福袋在丛林神庙、沙漠神殿、堡垒遗迹桥、埋藏的宝藏的箱子里找到）"
+],
+"ltc2:treasure_pepper_jolokia_latiao": [
+"note:无法合成，只能打开辣条福袋Y获得（福袋在丛林神庙、沙漠神殿、堡垒遗迹桥、埋藏的宝藏的箱子里找到）"
+],
+"ltc2:treasure_pepper_red_latiao": [
+"note:无法合成，只能打开辣条福袋Y获得（福袋在丛林神庙、沙漠神殿、堡垒遗迹桥、埋藏的宝藏的箱子里找到）"
+],
+"ltc2:treasure_pepper_sahara_latiao": [
+"note:无法合成，只能打开辣条福袋Y获得（福袋在丛林神庙、沙漠神殿、堡垒遗迹桥、埋藏的宝藏的箱子里找到）"
+],
+"ltc2:treasure_pepper_sweet_latiao": [
+"note:无法合成，只能打开辣条福袋Y获得（福袋在丛林神庙、沙漠神殿、堡垒遗迹桥、埋藏的宝藏的箱子里找到）"
+],
+"ltc2:treasure_pepper_umbrvol_latiao": [
+"note:无法合成，只能打开辣条福袋Y获得（福袋在丛林神庙、沙漠神殿、堡垒遗迹桥、埋藏的宝藏的箱子里找到）"
+],
+"ltc2:treasure_pepper_white_latiao": [
+"note:无法合成，只能打开辣条福袋Y获得（福袋在丛林神庙、沙漠神殿、堡垒遗迹桥、埋藏的宝藏的箱子里找到）"
+],
+"ltc2:treasure_pepper_yellow_latiao": [
+"note:无法合成，只能打开辣条福袋Y获得（福袋在丛林神庙、沙漠神殿、堡垒遗迹桥、埋藏的宝藏的箱子里找到）"
+],
+"ltc2:treasure_underground_oil_latiao": [
+"note:无法合成，只能打开辣条福袋Y获得（福袋在丛林神庙、沙漠神殿、堡垒遗迹桥、埋藏的宝藏的箱子里找到）"
+],
+"ltc2:undying_latiao": [
+"note:无法合成，只能打开辣条福袋Z获得（福袋在远古城市、堡垒遗迹藏宝室、末地城的箱子里找到）"
+],
+"ltc2:volcanic_mustard": [
+"note:击杀炽足兽掉落1至3个，抢夺附魔可增加"
+],
+"ltc2:xishenxudong_latiao": [
+"note:无法合成，只能打开辣条福袋X获得（福袋在废弃矿井、地牢、堡垒遗迹藏宝室、疣猪兽棚的箱子里找到）"
+],
+"miners_delight:arthropod": [
+"note:用刀具击杀蜘蛛、洞穴蜘蛛或蠹虫获得"
+],
+"miners_delight:bat_wing": [
+"note:用刀具击杀蝙蝠必掉2个，不用刀具击杀有概率掉落"
+],
+"miners_delight:tentacles": [
+"note:不用刀具击杀鱿鱼或发光鱿鱼，掉落1至3个"
+],
+"more_critters:bounceberry": [
+"note:在丛林中发现弹弹莓丛并采摘"
+],
+"more_critters:ramchu_oil_bottle": [
+"note:打碎撞金鱼额头的石层，取出其中的油"
+],
+"pasterdream:flower_14": [
+"note:自然生成于染梦世界的染梦蘑菇林和染梦雪原"
+],
+"pasterdream:flower_18": [
+"note:自然生成于风之旅途世界的风泊群岛"
+],
+"pasterdream:grass_13": [
+"note:自然生成于风之旅途世界的风泊群岛"
+],
+"pasterdream:grass_14": [
+"note:自然生成于风之旅途世界的风泊群岛"
+],
+"pasterdream:grass_15": [
+"note:自然生成于风之旅途世界的风泊群岛"
+],
+"pasterdream:grass_7": [
+"note:自然生成于染梦世界的染梦平原和染梦蘑菇林"
+],
+"pasterdream:meltdream_crystal_0": [
+"note:在染梦世界的结构中开启融梦水晶箱获得"
+],
+"pasterdream:vine_0": [
+"note:自然生成于染梦世界的各个染梦群系"
+],
+"smc:blue_ice_frostium_ore": [
+"note:在冻洋群系中找到并开采这种矿石"
+],
+"smc:lucky_clover": [
+"note:让嗅探兽挖掘可获得"
+],
+"smc:pure_fox_fur": [
+"note:叼着云方块的狐狸穿过甜浆果丛时有概率掉落"
+],
+"smc:rainbow_chip": [
+"note:雨后在玩家头顶云层高度附近生成，雷雨后更多"
+],
+"youkaishomecoming:cornflower_tea": [
+"craftnote:在茶壶中用四朵矢车菊煮成"
+],
+"youkaishomecoming:crab_roe": [
+"craftnote:用刀在砧板上切开桶装螃蟹获得"
+],
+"youkaishomecoming:genmai_tea": [
+"craftnote:在茶壶中用绿茶叶和稻米煮成"
+],
+"youkaishomecoming:green_water": [
+"craftnote:在茶壶中用四份卷心菜类蔬菜煮成"
+],
+"youkaishomecoming:moon_rocket": [
+"craftnote:在茶壶中用柠檬片和糖煮成"
+],
+"youkaishomecoming:otoro": [
+"note:手持刀具击杀金枪鱼时掉落"
+],
+"youkaishomecoming:roe": [
+"craftnote:用刀在砧板上切开桶装鲑鱼获得"
+],
+"youkaishomecoming:sakura_honey_tea": [
+"craftnote:在茶壶中用樱花树叶和蜂蜜瓶煮成"
+],
+"youkaishomecoming:scarlet_tea": [
+"craftnote:在茶壶中用红茶叶和瓶装血液煮成"
+],
+"youkaishomecoming:tea_mocha": [
+"craftnote:在茶壶中用红茶叶、可可豆和奶瓶煮成"
+],
+"youkaishomecoming:white_tea": [
+"craftnote:在茶壶中用四份白茶叶煮成"
+]
+}
