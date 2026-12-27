@@ -38,6 +38,7 @@ final class RecipeIndex {
     private static final List<String> ORDER = List.of("minecraft:crafting", "minecraft:smelting", "minecraft:smoking", "minecraft:campfire_cooking", "minecraft:blasting");
 
     private static RecipeManager builtFor;
+    private static int version;
     private static Map<Item, List<Entry>> byResult = Map.of();
     /** For each ingredient, what can be made with it: the results of every recipe that lists it among the items that will do. */
     private static Map<Item, java.util.Set<Item>> usedIn = Map.of();
@@ -50,6 +51,12 @@ final class RecipeIndex {
     static List<Entry> recipesFor(Item item) {
         refresh();
         return byResult.getOrDefault(item, List.of());
+    }
+
+    /** Goes up each time the recipes are read again (another world, a server reload): what was worked out from them is then stale. */
+    static int version() {
+        refresh();
+        return version;
     }
 
     private static RawExpander<Item> expander;
@@ -108,6 +115,7 @@ final class RecipeIndex {
             return;
         }
         builtFor = manager;
+        version++;
         expander = null;
         RegistryAccess access = mc.level.registryAccess();
         Map<Item, List<Entry>> index = new HashMap<>();

@@ -26,7 +26,8 @@ final class GrayIcons {
     private record Icon(ResourceLocation texture, int width, int height) {
     }
 
-    private static final Map<Item, Icon> CACHE = new HashMap<>();
+    /** An empty value is an item that was tried and has no grey icon: it is not tried again every frame. */
+    private static final Map<Item, Optional<Icon>> CACHE = new HashMap<>();
     private static int counter;
 
     private GrayIcons() {
@@ -35,17 +36,15 @@ final class GrayIcons {
     /** Forget every grey icon: the textures may have changed (a resource pack, a reload). */
     static void clear() {
         Minecraft mc = Minecraft.getInstance();
-        for (Icon icon : CACHE.values()) {
-            if (icon != null) {
-                mc.getTextureManager().release(icon.texture());
-            }
+        for (Optional<Icon> icon : CACHE.values()) {
+            icon.ifPresent(i -> mc.getTextureManager().release(i.texture()));
         }
         CACHE.clear();
     }
 
     /** Draws the grey icon 16 x 16 at x, y. @return false if there is none, so the caller must draw the item some other way */
     static boolean draw(GuiGraphics g, Item item, int x, int y) {
-        Icon icon = CACHE.computeIfAbsent(item, GrayIcons::make);
+        Icon icon = CACHE.computeIfAbsent(item, i -> Optional.ofNullable(make(i))).orElse(null);
         if (icon == null) {
             return false;
         }

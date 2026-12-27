@@ -26,6 +26,7 @@ final class ClientSetup {
             RecipeStations.clear();
             PinyinTable.clear();
             GrayIcons.clear();
+            FoodCatalog.clear();
         });
     }
 }

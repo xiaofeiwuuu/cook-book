@@ -11,6 +11,7 @@ import java.util.Map;
 enum FoodCategory {
     ALL, STAPLE, BAKED, SOUP, MEAT, SEAFOOD, PRODUCE, SWEET, DRINK, SEASONING, LATIAO, OTHER;
 
+    private static final String[] LATIAO_WORDS = {"latiao"};
     private static final String[] DRINK_WORDS = {"tea", "coffee", "wine", "beer", "juice", "cocktail", "whisk", "vodka", "rum", "liquor", "cider", "soda",
             "smoothie", "latte", "mead", "kvass", "milkshake", "lager", "stout", "espresso", "americano", "mocha", "cola", "lemonade"};
     private static final String[] SOUP_WORDS = {"soup", "stew", "broth", "chowder", "hotpot", "bisque", "gumbo", "goulash", "curry"};
@@ -36,7 +37,7 @@ enum FoodCategory {
         }
         String path = id.substring(id.indexOf(':') + 1).toLowerCase(Locale.ROOT);
         String[] words = path.split("_");
-        if (hasAny(words, new String[]{"latiao"})) {
+        if (hasAny(words, LATIAO_WORDS)) {
             return LATIAO;
         }
         if (hasAny(words, DRINK_WORDS)) {
@@ -73,7 +74,8 @@ enum FoodCategory {
     private static boolean hasAny(String[] idWords, String[] wanted) {
         for (String w : idWords) {
             for (String x : wanted) {
-                if (w.equals(x) || w.equals(x + "s") || w.equals(x + "es")) {
+                if (w.startsWith(x) && (w.length() == x.length() || w.length() == x.length() + 1 && w.endsWith("s")
+                        || w.length() == x.length() + 2 && w.endsWith("es"))) {
                     return true;
                 }
             }

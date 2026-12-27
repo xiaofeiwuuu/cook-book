@@ -18,12 +18,25 @@ final class FoodCatalog {
 
     /** One food, with the strings the search looks at. */
     record Entry(Item item, String name, String nameLower, String idLower, boolean eatable, FoodCategory category, Pinyin.Keys pinyin) {
-        Entry(Item item, String name, String nameLower, String idLower, boolean eatable, FoodCategory category) {
-            this(item, name, nameLower, idLower, eatable, category, null);
+        /** True if the search finds this food; {@code query} is from {@link FoodSearch#query}. */
+        boolean matches(String query) {
+            return FoodSearch.matches(query, nameLower, idLower, pinyin);
         }
     }
 
+    // Working these lists out means going through every item of the game, so they are kept: the first until the resources
+    // reload (names, shelves and spellings come from them), the second also until the recipes change.
+    private static List<Entry> all;
+    private static List<Entry> made;
+    private static int madeForRecipes = -1;
+
     private FoodCatalog() {
+    }
+
+    /** Forget the lists: a language, a resource pack or one of the book's tables changed. */
+    static void clear() {
+        all = null;
+        made = null;
     }
 
     /** One item as an entry of the book, for the ones that are not on the list of foods: an ingredient such as wheat. */
@@ -34,8 +47,14 @@ final class FoodCatalog {
         return new Entry(item, name, name.toLowerCase(Locale.ROOT), id, false, FoodCategory.OTHER, Pinyin.keys(name, PinyinTable.get()));
     }
 
-    /** Everything that can be eaten, in registry order: the vanilla ones first, then each mod's own. Cake is a block, so it is added by hand. */
+    /**
+     * Everything that can be eaten, in registry order: the vanilla ones first, then each mod's own. Cake is a block, so it is
+     * added by hand. The list is shared and cannot be changed.
+     */
     static List<Entry> all() {
+        if (all != null) {
+            return all;
+        }
         List<Entry> list = new ArrayList<>();
         for (Item item : BuiltInRegistries.ITEM) {
             ItemStack stack = new ItemStack(item);
@@ -50,7 +69,8 @@ final class FoodCatalog {
                 list.add(new Entry(item, name, name.toLowerCase(Locale.ROOT), id, item != Items.CAKE, category, Pinyin.keys(name, PinyinTable.get())));
             }
         }
-        return list;
+        all = List.copyOf(list);
+        return all;
     }
 
     /**
@@ -59,16 +79,22 @@ final class FoodCatalog {
      * Raw beef, raw cod and apples have none, so they are left out; they still show up as ingredients, one click away.
      */
     static List<Entry> listed(boolean hideRaw) {
-        List<Entry> all = all();
+        List<Entry> every = all();
         if (!hideRaw) {
-            return all;
+            return every;
         }
-        List<Entry> made = new ArrayList<>();
-        for (Entry e : all) {
+        int recipes = RecipeIndex.version();
+        if (made != null && madeForRecipes == recipes) {
+            return made;
+        }
+        List<Entry> list = new ArrayList<>();
+        for (Entry e : every) {
             if (!RecipeIndex.recipesFor(e.item()).isEmpty() || SourceTable.madeByHand(e.item())) {
-                made.add(e);
+                list.add(e);
             }
         }
+        made = List.copyOf(list);
+        madeForRecipes = recipes;
         return made;
     }
 
@@ -88,16 +114,24 @@ final class FoodCatalog {
     }
 
     static boolean isFood(Item item) {
-        return new ItemStack(item).isEdible() || item == Items.CAKE;
+        return item.isEdible() || item == Items.CAKE;
     }
 
     /** From the statistics the game already keeps, so it is right for a world that was started long ago. */
     static FoodStatus status(StatsCounter stats, Entry entry) {
-        Item item = entry.item();
+        return status(stats, entry.item(), entry.eatable());
+    }
+
+    /** The same for any food, on the list or not (a raw one reached through a recipe). */
+    static FoodStatus status(StatsCounter stats, Item item) {
+        return status(stats, item, item != Items.CAKE);
+    }
+
+    private static FoodStatus status(StatsCounter stats, Item item, boolean eatable) {
         return FoodStatus.of(
                 stats.getValue(Stats.ITEM_USED.get(item)),
                 stats.getValue(Stats.ITEM_CRAFTED.get(item)),
                 stats.getValue(Stats.ITEM_PICKED_UP.get(item)),
-                entry.eatable());
+                eatable);
     }
 }
